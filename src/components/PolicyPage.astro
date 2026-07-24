@@ -1,0 +1,161 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import PageHero from './PageHero.astro';
+import ContentSections from './ContentSections.astro';
+import RichText from './RichText.astro';
+import { getPolicy } from '../data/policies';
+import { policyLinks } from '../data/nav';
+import { site } from '../config/site';
+import { breadcrumbSchema, graph, organizationSchema, webPageSchema } from '../lib/schema';
+
+export interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props;
+const policy = getPolicy(slug);
+
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: policy.title, path: policy.path },
+];
+
+const jsonLd = graph([
+  organizationSchema(),
+  webPageSchema({
+    path: policy.path,
+    name: policy.h1,
+    description: policy.seo.description,
+    dateModified: site.policiesUpdated,
+  }),
+  breadcrumbSchema(crumbs),
+]);
+
+const updated = new Date(`${site.policiesUpdated}T00:00:00Z`).toLocaleDateString('en-US', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+  timeZone: 'UTC',
+});
+---
+
+<BaseLayout
+  title={policy.seo.title}
+  description={policy.seo.description}
+  path={policy.path}
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs crumbs={crumbs} />
+  <PageHero eyebrow="Policy" title={policy.h1}>
+    <RichText paragraphs={policy.intro} class="lead" />
+    <p class="policy-date">
+      Last reviewed <time datetime={site.policiesUpdated}>{updated}</time>
+    </p>
+  </PageHero>
+
+  <div class="section">
+    <div class="wrap policy-layout">
+      <article class="policy-main">
+        <ContentSections sections={policy.sections} />
+      </article>
+
+      <aside class="policy-aside">
+        <nav aria-label="Other policies">
+          <h2>Other policies</h2>
+          <ul>
+            {
+              policyLinks
+                .filter((link) => link.href !== policy.path)
+                .map((link) => (
+                  <li>
+                    <a href={link.href}>{link.label}</a>
+                  </li>
+                ))
+            }
+          </ul>
+        </nav>
+        <div class="policy-aside__note">
+          <p>
+            Questions about any of this are best sent through the
+            <a href="/contact/">contact page</a>.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .policy-date {
+    font-family: var(--font-mono-stack);
+    font-size: 0.74rem;
+    color: var(--ink-muted);
+    margin: 1.25rem 0 0;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+  }
+
+  .policy-layout {
+    display: grid;
+    gap: clamp(2rem, 1.5rem + 2vw, 3.5rem);
+    align-items: start;
+  }
+  .policy-main {
+    max-width: 74ch;
+  }
+
+  .policy-aside h2 {
+    font-family: var(--font-mono-stack);
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 0.85rem;
+  }
+  .policy-aside ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+  }
+  .policy-aside li {
+    margin: 0;
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .policy-aside a {
+    display: block;
+    padding: 0.6rem 0;
+    font-size: 0.86rem;
+    color: var(--navy-700);
+    text-decoration: none;
+  }
+  .policy-aside a:hover {
+    color: var(--teal-600);
+    text-decoration: underline;
+  }
+  .policy-aside__note {
+    margin-top: 1.5rem;
+    padding: 1rem 1.15rem;
+    background: var(--surface-alt);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  .policy-aside__note p {
+    margin: 0;
+    font-size: 0.83rem;
+    color: var(--ink-soft);
+    line-height: 1.55;
+  }
+
+  @media (min-width: 1000px) {
+    .policy-layout {
+      grid-template-columns: minmax(0, 1fr) 250px;
+    }
+    .policy-aside {
+      position: sticky;
+      top: 96px;
+    }
+  }
+</style>

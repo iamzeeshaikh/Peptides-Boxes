@@ -1,0 +1,54 @@
+---
+import { analytics } from '../config/site';
+
+/**
+ * Analytics integration point.
+ *
+ * Nothing is loaded and no measurement ID is present. To enable analytics:
+ *
+ *  1. Set PUBLIC_ANALYTICS_PROVIDER and PUBLIC_ANALYTICS_SITE_ID in the
+ *     deployment environment (see .env.example).
+ *  2. Add the loader below, keeping the consent gate in place where
+ *     non-essential tracking requires consent in the visitor's jurisdiction.
+ *  3. Extend the Content-Security-Policy in vercel.json to allow the
+ *     provider's script and connect origins — the policy is deliberately
+ *     strict and will block anything not listed.
+ *
+ * The consent signal is read from localStorage key `pb-consent` with the
+ * value `granted`. No consent UI is shipped, because no tracking is shipped.
+ */
+const enabled = Boolean(analytics.provider && analytics.siteId);
+---
+
+{
+  enabled && (
+    <script
+      is:inline
+      define:vars={{
+        provider: analytics.provider,
+        siteId: analytics.siteId,
+        requireConsent: analytics.requireConsent,
+      }}
+    >
+      (function () {
+        function start() {
+          // Provider loader goes here. Left unimplemented on purpose so the
+          // site never ships an unconfigured or placeholder tracking tag.
+          window.dispatchEvent(
+            new CustomEvent('analytics:ready', { detail: { provider: provider, siteId: siteId } }),
+          );
+        }
+        if (!requireConsent) {
+          start();
+          return;
+        }
+        try {
+          if (localStorage.getItem('pb-consent') === 'granted') start();
+          else window.addEventListener('pb-consent-granted', start, { once: true });
+        } catch (error) {
+          /* Storage unavailable — stay off. */
+        }
+      })();
+    </script>
+  )
+}

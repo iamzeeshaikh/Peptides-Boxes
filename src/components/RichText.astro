@@ -1,0 +1,16 @@
+---
+import { renderRich } from '../lib/rich-text';
+
+export interface Props {
+  /** Authored paragraphs using the inline link and bold syntax. */
+  paragraphs: string[];
+  class?: string;
+}
+const { paragraphs, class: className } = Astro.props;
+---
+
+{
+  paragraphs.map((paragraph) => (
+    <p class={className} set:html={renderRich(paragraph)} />
+  ))
+}

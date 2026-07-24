@@ -1,0 +1,157 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import PageHero from '../components/PageHero.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import EmailLink from '../components/EmailLink.astro';
+import { site } from '../config/site';
+import { breadcrumbSchema, graph, organizationSchema, webPageSchema } from '../lib/schema';
+
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Request a Quote', path: '/request-a-quote/' },
+];
+
+const jsonLd = graph([
+  organizationSchema(),
+  webPageSchema({
+    path: '/request-a-quote/',
+    name: 'Request a packaging quote',
+    description:
+      'Send your vial dimensions, count and quantity and we will return a structure, an insert recommendation and a price.',
+  }),
+  breadcrumbSchema(crumbs),
+]);
+---
+
+<BaseLayout
+  title="Request a Quote | Custom Peptide Packaging"
+  description="Tell us your vial size, count and quantity and we will return a packaging specification, an insert recommendation and a price. No obligation."
+  path="/request-a-quote/"
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs crumbs={crumbs} />
+  <PageHero
+    eyebrow="Get a specification"
+    title="Request a packaging quote"
+    lead={[
+      'The more of this form you can fill in, the more precise the answer. If you only know the vial and roughly how many you need, that is genuinely enough to start — we will fill in the rest.',
+    ]}
+  />
+
+  <section class="section section--tight">
+    <div class="wrap quote-layout">
+      <div class="quote-layout__form">
+        <QuoteForm />
+      </div>
+
+      <aside class="quote-layout__aside">
+        <div class="aside-block">
+          <h2>What happens next</h2>
+          <ol>
+            <li>We read it and come back with questions if anything is ambiguous.</li>
+            <li>You receive a proposed structure, insert and material, with a price.</li>
+            <li>If it looks right, we issue a die line and make a sample.</li>
+          </ol>
+        </div>
+
+        <div class="aside-block">
+          <h2>What we need most</h2>
+          <ul>
+            <li><strong>The vial.</strong> A physical sample beats any measurement.</li>
+            <li><strong>The count.</strong> How many vials share one box.</li>
+            <li><strong>The journey.</strong> Does the box ship alone or inside a case?</li>
+          </ul>
+          <p>
+            Those three answers decide most of the specification. Everything else is refinement.
+          </p>
+        </div>
+
+        <div class="aside-block aside-block--muted">
+          <h2>Prefer to email?</h2>
+          <p>
+            Write to <EmailLink channel={site.email.quotes} /> with the same information. Artwork
+            files are usually easier to send by email once we have replied.
+          </p>
+          <p class="aside-block__small">
+            We use the details you provide to answer your enquiry. See our
+            <a href="/privacy-policy/">privacy policy</a>.
+          </p>
+        </div>
+
+        <div class="aside-block aside-block--muted">
+          <h2>What we do not supply</h2>
+          <p>
+            Peptides Boxes manufactures empty packaging. We do not supply peptides, medications,
+            vials, closures, coolant or vial contents of any kind, and packaging does not make a
+            product compliant with any regulation.
+          </p>
+          <p class="aside-block__small">
+            Full scope on the <a href="/packaging-disclaimer/">packaging disclaimer</a> page.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .quote-layout {
+    display: grid;
+    gap: clamp(1.75rem, 1.3rem + 2vw, 3rem);
+    align-items: start;
+  }
+
+  .aside-block {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.25rem 1.35rem;
+    background: var(--surface);
+  }
+  .aside-block + .aside-block {
+    margin-top: 1.15rem;
+  }
+  .aside-block--muted {
+    background: var(--surface-alt);
+  }
+  .aside-block h2 {
+    font-family: var(--font-mono-stack);
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 0.85rem;
+  }
+  .aside-block ol,
+  .aside-block ul {
+    padding-left: 1.15rem;
+    margin: 0;
+  }
+  .aside-block ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  .aside-block li {
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    line-height: 1.55;
+    margin-bottom: 0.55rem;
+  }
+  .aside-block p {
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    line-height: 1.55;
+    margin: 0.85rem 0 0;
+  }
+  .aside-block__small {
+    font-size: 0.78rem !important;
+    color: var(--ink-muted) !important;
+  }
+
+  @media (min-width: 1000px) {
+    .quote-layout {
+      grid-template-columns: minmax(0, 1fr) 320px;
+    }
+  }
+</style>

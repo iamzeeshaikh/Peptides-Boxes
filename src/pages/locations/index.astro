@@ -1,0 +1,275 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import PageHero from '../../components/PageHero.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import FaqList from '../../components/FaqList.astro';
+import { locations } from '../../data/locations';
+import {
+  breadcrumbSchema,
+  collectionPageSchema,
+  faqSchema,
+  graph,
+  organizationSchema,
+} from '../../lib/schema';
+
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Service Areas', path: '/locations/' },
+];
+
+const faqs = [
+  {
+    q: 'Do you have offices or warehouses in these states?',
+    a: [
+      'No. Peptides Boxes manufactures packaging and ships to addresses across the United States. We do not operate offices, warehouses, factories or local teams in any of the states listed here, and none of these pages claims otherwise.',
+    ],
+  },
+  {
+    q: 'Then why have state pages at all?',
+    a: [
+      'Because climate, buyer type and shipping geography genuinely change what we recommend. A customer labelling refrigerated vials in a humid coastal warehouse has a different materials problem from one erecting cartons in an unheated Midwest facility in January.',
+      'Each page is written around the packaging issue that comes up most in that context, not around the state name.',
+    ],
+  },
+  {
+    q: 'Do delivery times differ by state?',
+    a: [
+      'They will, because carrier transit times vary by distance and service level. We do not publish delivery estimates or guarantee dates, because those depend on the carrier rather than on us. Our [shipping policy](/shipping-policy/) explains how dispatch works.',
+    ],
+  },
+  {
+    q: 'Is pricing different in different states?',
+    a: [
+      'Packaging pricing is driven by structure, materials, finishing and quantity. Freight varies with distance and parcel dimensions, which is one reason we quote alternative layouts — a grid and a single row holding the same vials ship very differently.',
+    ],
+  },
+  {
+    q: 'What if my state is not listed?',
+    a: [
+      'We ship to every state. The pages here cover the areas we are asked about most often; the absence of a page does not mean anything about availability. Send us your requirements and we will quote exactly the same way.',
+    ],
+  },
+];
+
+const jsonLd = graph([
+  organizationSchema(),
+  collectionPageSchema({
+    path: '/locations/',
+    name: 'Custom packaging service areas',
+    description:
+      'Custom peptide vial packaging supplied to customers across the United States, with specification guidance for regional conditions.',
+    items: locations.map((location) => ({
+      name: `Custom Peptide Packaging for ${location.state}`,
+      path: location.path,
+    })),
+  }),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+]);
+---
+
+<BaseLayout
+  title="Service Areas | Nationwide Custom Peptide Packaging"
+  description="Custom peptide vial packaging shipped to customers nationwide, with specification guidance for the climate and buyer types common in each state."
+  path="/locations/"
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs crumbs={crumbs} />
+  <PageHero
+    eyebrow="Nationwide supply"
+    title="Custom packaging, shipped nationwide"
+    lead={[
+      'We produce packaging to order and ship it to business and residential addresses across the United States. There is no minimum distance, no regional restriction and no difference in how a job is specified.',
+      'What does differ is context. Climate affects adhesives, coatings and board behaviour. Buyer type affects whether a pack is presented or shipped. The pages below cover the packaging issues that come up most often in each state.',
+    ]}
+  />
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>How we work with customers outside our production facility</h2>
+        <p>
+          Every project runs the same way regardless of where you are, and none of it requires a
+          visit.
+        </p>
+      </div>
+      <ol class="remote-steps">
+        <li>
+          <span class="mono">01</span>
+          <h3>You post us a vial</h3>
+          <p>
+            Or several, from the batch you will actually run. This is the one physical step, and it
+            replaces several rounds of measurement questions — the method is in our guide to
+            <a data-ctx href="/blog/how-to-measure-a-vial-for-custom-packaging/">measuring a vial for packaging</a>.
+          </p>
+        </li>
+        <li>
+          <span class="mono">02</span>
+          <h3>We specify and quote</h3>
+          <p>
+            Structure, insert, material and finishing, priced against your quantity — usually with
+            two alternatives so the cost difference is visible.
+          </p>
+        </li>
+        <li>
+          <span class="mono">03</span>
+          <h3>Die lines and proofs travel electronically</h3>
+          <p>
+            Your designer works onto our die line. Proofs are reviewed digitally, with swatches
+            posted where material feel matters.
+          </p>
+        </li>
+        <li>
+          <span class="mono">04</span>
+          <h3>A physical sample comes to you</h3>
+          <p>
+            You seat your real vial in the real cavity, close it, shake it. Nothing else tells you
+            what a sample tells you.
+          </p>
+        </li>
+        <li>
+          <span class="mono">05</span>
+          <h3>Production ships to your address</h3>
+          <p>
+            Cartons and inserts flat, rigid boxes assembled, to a business or residential address
+            anywhere in the country. Packing and dispatch detail is on the
+            <a data-ctx href="/shipping-policy/">shipping policy</a> page.
+          </p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>State pages</h2>
+        <p>
+          Each one covers a different packaging problem: humidity and adhesives, heat and glue seams,
+          sub-zero application temperatures, freight geometry, assembly speed, or the kind of
+          customer we most often work with there.
+        </p>
+      </div>
+      <ul class="location-grid">
+        {
+          locations.map((location) => (
+            <li>
+              <a href={location.path}>
+                <span class="location-grid__state">{location.state}</span>
+                <span class="location-grid__note">{location.summary}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <div class="notice notice--spaced">
+        <p>
+          <strong>No local premises.</strong> Peptides Boxes produces packaging and ships nationwide.
+          We do not operate offices, warehouses, factories or local teams in any state, and nothing on
+          these pages should be read as claiming that we do.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap wrap--narrow-body">
+      <FaqList faqs={faqs} heading="Questions about nationwide supply" />
+    </div>
+  </section>
+
+  <CtaBand
+    heading="Wherever you are, start the same way"
+    body="Send a vial, tell us the count and how the pack travels. Everything after that happens by email, courier and a sample in the post."
+    button="Request a quote"
+    secondaryLabel="See how ordering works"
+    secondaryHref="/how-to-order/"
+  />
+</BaseLayout>
+
+<style>
+  .remote-steps {
+    display: grid;
+    gap: 1px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .remote-steps li {
+    background: var(--surface);
+    padding: 1.4rem 1.3rem;
+    margin: 0;
+  }
+  .remote-steps .mono {
+    display: block;
+    color: var(--teal-600);
+    letter-spacing: 0.1em;
+    font-size: 0.75rem;
+    margin-bottom: 0.7rem;
+  }
+  .remote-steps h3 {
+    font-size: 0.96rem;
+    margin-bottom: 0.4rem;
+  }
+  .remote-steps p {
+    font-size: 0.84rem;
+    color: var(--ink-muted);
+    line-height: 1.55;
+    margin: 0;
+  }
+
+  .location-grid {
+    display: grid;
+    gap: 1px;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .location-grid li {
+    margin: 0;
+    background: var(--surface);
+  }
+  .location-grid a {
+    display: block;
+    padding: 1.1rem 1.2rem;
+    height: 100%;
+    text-decoration: none;
+    transition: background-color 0.15s ease;
+  }
+  .location-grid a:hover {
+    background: var(--surface-alt);
+  }
+  .location-grid__state {
+    display: block;
+    font-family: var(--font-display-stack);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--navy-800);
+    margin-bottom: 0.35rem;
+  }
+  .location-grid__note {
+    display: block;
+    font-size: 0.79rem;
+    color: var(--ink-muted);
+    line-height: 1.5;
+  }
+
+  .notice--spaced {
+    margin-top: 2rem;
+  }
+
+  .wrap--narrow-body {
+    max-width: 820px;
+  }
+</style>

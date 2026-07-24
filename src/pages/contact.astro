@@ -1,0 +1,279 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import PageHero from '../components/PageHero.astro';
+import EmailLink from '../components/EmailLink.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { site, hasPhone, hasAddress } from '../config/site';
+import { breadcrumbSchema, graph, organizationSchema, webPageSchema } from '../lib/schema';
+
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Contact', path: '/contact/' },
+];
+
+const jsonLd = graph([
+  organizationSchema(),
+  webPageSchema({
+    path: '/contact/',
+    name: 'Contact Peptides Boxes',
+    description: 'How to reach Peptides Boxes about a packaging specification, artwork or an existing order.',
+    type: 'ContactPage',
+  }),
+  breadcrumbSchema(crumbs),
+]);
+---
+
+<BaseLayout
+  title="Contact Peptides Boxes | Custom Packaging Enquiries"
+  description="Reach Peptides Boxes about a packaging specification, artwork files or an existing order. Send your vial dimensions and we will reply with a specification."
+  path="/contact/"
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs crumbs={crumbs} />
+  <PageHero
+    eyebrow="Contact"
+    title="Talk to us about a packaging job"
+    lead={[
+      'The fastest route to a useful answer is the quote form, because it asks the questions we would otherwise have to email you about. If you would rather describe the problem in your own words, the addresses below reach the right people.',
+    ]}
+  />
+
+  <section class="section">
+    <div class="wrap contact-grid">
+      <div class="contact-main">
+        <h2>Where to send what</h2>
+
+        <div class="channel">
+          <h3>Quotes and new projects</h3>
+          <p>
+            Vial dimensions, count per box, approximate quantity, and whether the pack ships on its
+            own. Those four things are enough for a specification.
+          </p>
+          <p class="channel__address">
+            <EmailLink channel={site.email.quotes} />
+          </p>
+          <p class="channel__alt">
+            Or use the <a data-ctx href="/request-a-quote/">quote form</a>, which covers the same ground with
+            fewer round trips.
+          </p>
+        </div>
+
+        <div class="channel">
+          <h3>Artwork and print files</h3>
+          <p>
+            Print-ready PDFs, die line queries and separation questions. Please reference your quote
+            or order number if you have one.
+          </p>
+          <p class="channel__address">
+            <EmailLink channel={site.email.artwork} />
+          </p>
+          <p class="channel__alt">
+            File requirements are on the <a data-ctx href="/artwork-guidelines/">artwork guidelines</a> page.
+          </p>
+        </div>
+
+        <div class="channel">
+          <h3>Everything else</h3>
+          <p>
+            Existing orders, delivery questions, samples, or anything that does not fit the two
+            above.
+          </p>
+          <p class="channel__address">
+            <EmailLink channel={site.email.support} />
+          </p>
+        </div>
+
+        {
+          (hasPhone || hasAddress || site.businessHours) && (
+            <div class="channel">
+              <h3>Other details</h3>
+              {hasPhone && (
+                <p class="channel__address">
+                  <a href={`tel:${site.phone}`}>{site.phoneDisplay ?? site.phone}</a>
+                </p>
+              )}
+              {site.businessHours && <p>{site.businessHours}</p>}
+              {hasAddress && site.address && (
+                <address>
+                  {site.address.street}
+                  <br />
+                  {site.address.locality}, {site.address.region} {site.address.postalCode}
+                  <br />
+                  {site.address.country}
+                </address>
+              )}
+            </div>
+          )
+        }
+
+        <h2>Sending us a vial</h2>
+        <p>
+          A physical sample is the single most useful thing you can send, and it removes several
+          rounds of measurement questions. Three or four vials from the batch you will actually run
+          is better than one, because it lets us design the cavity for the real range rather than a
+          single sample.
+        </p>
+        <p>
+          Send <strong>empty vials only</strong>. We are a packaging manufacturer and we are not
+          equipped or licensed to receive, store or handle filled vials, medications, compounds or
+          any regulated material. Anything of that kind will be refused.
+        </p>
+        <p>
+          Email us first and we will confirm where to send them and what to write on the parcel.
+        </p>
+      </div>
+
+      <aside class="contact-aside">
+        <div class="aside-block">
+          <h2>What makes an enquiry easy to answer</h2>
+          <ul>
+            <li>The vial — dimensions or, better, a sample</li>
+            <li>How many vials go in one box</li>
+            <li>An approximate quantity</li>
+            <li>Whether the box ships alone or inside a case</li>
+            <li>Anything else that shares the box</li>
+          </ul>
+        </div>
+
+        <div class="aside-block aside-block--muted">
+          <h2>What we cannot help with</h2>
+          <ul>
+            <li>Sourcing peptides, medications or vial contents</li>
+            <li>Advising whether a product may lawfully be supplied</li>
+            <li>Reviewing label content for regulatory requirements</li>
+            <li>Certifying thermal or transit performance</li>
+          </ul>
+          <p>
+            The full scope is on the <a data-ctx href="/packaging-disclaimer/">packaging disclaimer</a> page.
+          </p>
+        </div>
+
+        <div class="aside-block aside-block--muted">
+          <h2>Privacy</h2>
+          <p>
+            We use what you send us to answer your enquiry and nothing else. Details are in the
+            <a href="/privacy-policy/">privacy policy</a>.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <CtaBand
+    heading="Skip the back and forth"
+    body="The quote form asks the questions we would email you anyway. Fill in what you know and leave the rest blank — we will fill in the gaps."
+    button="Request a quote"
+    secondaryLabel="Read the ordering process"
+    secondaryHref="/how-to-order/"
+  />
+</BaseLayout>
+
+<style>
+  .contact-grid {
+    display: grid;
+    gap: clamp(2rem, 1.5rem + 2vw, 3.5rem);
+    align-items: start;
+  }
+  .contact-main {
+    max-width: 62ch;
+  }
+  .contact-main h2 {
+    margin-top: 2.5rem;
+    padding-top: 1.6rem;
+    border-top: 1px solid var(--line-soft);
+  }
+  .contact-main h2:first-child {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .channel {
+    padding: 1.15rem 0;
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .channel h3 {
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+  }
+  .channel p {
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+    margin-bottom: 0.5rem;
+  }
+  .channel__address {
+    font-family: var(--font-mono-stack);
+    font-size: 0.86rem !important;
+    margin: 0.65rem 0 0.35rem !important;
+  }
+  .channel__alt {
+    font-size: 0.83rem !important;
+    color: var(--ink-muted) !important;
+    margin-bottom: 0 !important;
+  }
+  .channel address {
+    font-style: normal;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+    line-height: 1.6;
+  }
+
+  .aside-block {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.25rem 1.35rem;
+    background: var(--surface);
+  }
+  .aside-block + .aside-block {
+    margin-top: 1.15rem;
+  }
+  .aside-block--muted {
+    background: var(--surface-alt);
+  }
+  .aside-block h2 {
+    font-family: var(--font-mono-stack);
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin: 0 0 0.85rem;
+    padding: 0;
+    border: 0;
+  }
+  .aside-block ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .aside-block li {
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+    line-height: 1.5;
+    margin-bottom: 0.5rem;
+    padding-left: 0.9rem;
+    position: relative;
+  }
+  .aside-block li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.65em;
+    width: 5px;
+    height: 1px;
+    background: var(--teal-500);
+  }
+  .aside-block p {
+    font-size: 0.83rem;
+    color: var(--ink-muted);
+    margin: 0.9rem 0 0;
+    line-height: 1.55;
+  }
+
+  @media (min-width: 960px) {
+    .contact-grid {
+      grid-template-columns: minmax(0, 1fr) 320px;
+    }
+  }
+</style>

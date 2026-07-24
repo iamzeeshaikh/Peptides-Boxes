@@ -1,0 +1,92 @@
+---
+import { serviceBenefits } from '../config/site';
+---
+
+<div class="announce">
+  <div class="wrap announce__inner">
+    <ul class="announce__list">
+      {
+        serviceBenefits.map((benefit) => (
+          <li>
+            <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false">
+              <path
+                d="M1.6 6.3 4.4 9 10.4 3"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            {benefit}
+          </li>
+        ))
+      }
+    </ul>
+    <a class="announce__cta" href="/request-a-quote/">Get a packaging quote &rarr;</a>
+  </div>
+</div>
+
+<style>
+  .announce {
+    background: var(--navy-900);
+    color: #b9cede;
+    font-size: 0.76rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .announce__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    min-height: 38px;
+  }
+  .announce__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.4rem;
+    list-style: none;
+    margin: 0;
+    padding: 0.4rem 0;
+  }
+  .announce__list li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0;
+    letter-spacing: 0.015em;
+  }
+  .announce__list svg {
+    color: var(--teal-500);
+    flex-shrink: 0;
+  }
+  .announce__cta {
+    display: inline-flex;
+    align-items: center;
+    min-height: 26px;
+    padding-block: 0.25rem;
+    color: #8fd4ce;
+    text-decoration: none;
+    font-weight: 600;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .announce__cta:hover {
+    color: #fff;
+    text-decoration: underline;
+  }
+
+  @media (max-width: 900px) {
+    .announce__cta {
+      display: none;
+    }
+    .announce__list li:nth-child(n + 4) {
+      display: none;
+    }
+  }
+  @media (max-width: 560px) {
+    .announce__list li:nth-child(n + 3) {
+      display: none;
+    }
+  }
+</style>

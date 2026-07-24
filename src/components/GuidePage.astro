@@ -1,0 +1,173 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import PageHero from './PageHero.astro';
+import ContentSections from './ContentSections.astro';
+import FaqList from './FaqList.astro';
+import RelatedLinks from './RelatedLinks.astro';
+import CtaBand from './CtaBand.astro';
+import RichText from './RichText.astro';
+import { getGuide } from '../data/guides';
+import { breadcrumbSchema, faqSchema, graph, organizationSchema, webPageSchema } from '../lib/schema';
+
+export interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props;
+const guide = getGuide(slug);
+
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: guide.h1, path: guide.path },
+];
+
+const jsonLd = graph([
+  organizationSchema(),
+  webPageSchema({ path: guide.path, name: guide.h1, description: guide.seo.description }),
+  breadcrumbSchema(crumbs),
+  faqSchema(guide.faqs),
+]);
+
+const sectionAnchors = guide.sections.map((section) => ({
+  label: section.heading,
+  href: `#${section.heading
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '')}`,
+}));
+---
+
+<BaseLayout
+  title={guide.seo.title}
+  description={guide.seo.description}
+  path={guide.path}
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs crumbs={crumbs} />
+  <PageHero eyebrow={guide.eyebrow} title={guide.h1}>
+    <RichText paragraphs={guide.intro} class="lead" />
+  </PageHero>
+
+  <div class="section">
+    <div class="wrap guide-layout">
+      <article class="guide-main">
+        <ContentSections sections={guide.sections} />
+        <FaqList faqs={guide.faqs} heading="Questions about this" />
+        <RelatedLinks items={guide.related} heading="Where to go next" />
+      </article>
+
+      <aside class="guide-aside">
+        <div class="aside-card">
+          <h2>On this page</h2>
+          <ul class="jump-links">
+            {
+              sectionAnchors.map((anchor) => (
+                <li>
+                  <a href={anchor.href}>{anchor.label}</a>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+        <div class="aside-card aside-card--cta">
+          <h2>{guide.cta.heading}</h2>
+          <p>{guide.cta.body}</p>
+          <a class="btn btn--primary" href="/request-a-quote/">{guide.cta.button}</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <CtaBand heading={guide.cta.heading} body={guide.cta.body} button={guide.cta.button} />
+</BaseLayout>
+
+<style>
+  .guide-layout {
+    display: grid;
+    gap: clamp(2rem, 1.5rem + 2vw, 3.5rem);
+    align-items: start;
+  }
+  .guide-main {
+    max-width: 780px;
+  }
+  .guide-main > :global(* + *) {
+    margin-top: 3rem;
+  }
+
+  .aside-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+  }
+  .aside-card + .aside-card {
+    margin-top: 1.25rem;
+  }
+  .aside-card h2 {
+    font-family: var(--font-mono-stack);
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 0.85rem;
+  }
+  .aside-card--cta {
+    background: var(--navy-900);
+    border-color: var(--navy-900);
+  }
+  .aside-card--cta h2 {
+    font-family: var(--font-display-stack);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    text-transform: none;
+    color: #fff;
+    margin-bottom: 0.6rem;
+  }
+  .aside-card--cta p {
+    font-size: 0.85rem;
+    color: #a9c0d2;
+    line-height: 1.55;
+    margin-bottom: 1.1rem;
+  }
+  .aside-card--cta .btn {
+    width: 100%;
+  }
+
+  .jump-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .jump-links li {
+    margin: 0;
+    border-top: 1px solid var(--line-soft);
+  }
+  .jump-links li:first-child {
+    border-top: 0;
+  }
+  .jump-links a {
+    display: block;
+    padding: 0.5rem 0;
+    font-size: 0.84rem;
+    color: var(--navy-700);
+    text-decoration: none;
+    line-height: 1.4;
+  }
+  .jump-links a:hover {
+    color: var(--teal-600);
+    text-decoration: underline;
+  }
+
+  @media (min-width: 1000px) {
+    .guide-layout {
+      grid-template-columns: minmax(0, 1fr) 290px;
+    }
+    .guide-aside {
+      position: sticky;
+      top: 96px;
+    }
+  }
+</style>

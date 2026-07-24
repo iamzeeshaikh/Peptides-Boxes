@@ -1,0 +1,254 @@
+---
+import { site, hasPhone, hasAddress, hasSocial } from '../config/site';
+import { footerColumns, policyLinks } from '../data/nav';
+import BrandMark from './BrandMark.astro';
+import EmailLink from './EmailLink.astro';
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <BrandMark tone="light" />
+        <p>
+          Peptides Boxes designs and produces custom cartons, rigid boxes, inserts, trays, labels
+          and shipping packaging built around glass vials. Everything is made to order from your
+          vial dimensions.
+        </p>
+        <a class="btn btn--primary" href="/request-a-quote/">Request a Quote</a>
+      </div>
+
+      {
+        footerColumns.map((column) => (
+          <nav class="footer-col" aria-label={column.label}>
+            <h2 class="footer-col__title">{column.label}</h2>
+            <ul>
+              {column.links.map((link) => (
+                <li>
+                  <a href={link.href}>{link.label}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ))
+      }
+
+      <div class="footer-col footer-contact">
+        <h2 class="footer-col__title">Get in touch</h2>
+        <ul>
+          <li>
+            <span class="footer-contact__label">Quotes</span>
+            <EmailLink channel={site.email.quotes} />
+          </li>
+          <li>
+            <span class="footer-contact__label">Artwork</span>
+            <EmailLink channel={site.email.artwork} />
+          </li>
+          {
+            hasPhone && (
+              <li>
+                <span class="footer-contact__label">Phone</span>
+                <a href={`tel:${site.phone}`}>{site.phoneDisplay ?? site.phone}</a>
+              </li>
+            )
+          }
+          {
+            hasAddress && site.address && (
+              <li>
+                <span class="footer-contact__label">Address</span>
+                <address>
+                  {site.address.street}
+                  <br />
+                  {site.address.locality}, {site.address.region} {site.address.postalCode}
+                </address>
+              </li>
+            )
+          }
+          {
+            site.businessHours && (
+              <li>
+                <span class="footer-contact__label">Hours</span>
+                {site.businessHours}
+              </li>
+            )
+          }
+        </ul>
+        {
+          hasSocial && (
+            <ul class="footer-social">
+              {site.social.map((profile) => (
+                <li>
+                  <a href={profile.url} rel="noopener noreferrer nofollow" target="_blank">
+                    {profile.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      </div>
+    </div>
+
+    <div class="footer-disclaimer">
+      <p>{site.disclaimer}</p>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; {year} {site.name}. All rights reserved.</p>
+      <nav aria-label="Policies">
+        <ul class="footer-policies">
+          {
+            policyLinks.map((link) => (
+              <li>
+                <a href={link.href}>{link.label}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background: var(--navy-900);
+    color: #a8bfd1;
+    font-size: 0.875rem;
+    padding-block: clamp(2.5rem, 2rem + 2.5vw, 4rem) 1.75rem;
+    margin-top: auto;
+  }
+
+  .footer-top {
+    display: grid;
+    gap: 2rem clamp(1.25rem, 1rem + 1.5vw, 2.5rem);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+    padding-bottom: 2.25rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+    max-width: 46ch;
+  }
+  .footer-brand :global(svg) {
+    width: 200px;
+    height: auto;
+    margin-bottom: 1rem;
+  }
+  .footer-brand p {
+    color: #9db4c7;
+    margin-bottom: 1.25rem;
+  }
+
+  .footer-col__title {
+    font-family: var(--font-mono-stack);
+    font-size: 0.68rem;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: #6f8ba3;
+    margin-bottom: 0.9rem;
+    font-weight: 500;
+  }
+  .footer-col ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .footer-col li {
+    margin-bottom: 0.5rem;
+  }
+  .footer-col a {
+    color: #c3d5e3;
+    text-decoration: none;
+  }
+  .footer-col a:hover {
+    color: #fff;
+    text-decoration: underline;
+  }
+
+  .footer-contact li {
+    margin-bottom: 0.85rem;
+    line-height: 1.5;
+  }
+  .footer-contact__label {
+    display: block;
+    font-size: 0.72rem;
+    color: #6f8ba3;
+    letter-spacing: 0.02em;
+  }
+  .footer-contact address {
+    font-style: normal;
+    color: #c3d5e3;
+  }
+  .footer-contact :global(.email-link__button) {
+    color: #c3d5e3;
+  }
+  .footer-contact :global(.email-link__button:hover),
+  .footer-contact :global(a) {
+    color: #8fd4ce;
+  }
+  .footer-social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+
+  .footer-disclaimer {
+    padding-block: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .footer-disclaimer p {
+    font-size: 0.79rem;
+    line-height: 1.6;
+    color: #7f97ac;
+    max-width: 100ch;
+    margin: 0;
+  }
+
+  .footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1.5rem;
+    padding-top: 1.5rem;
+  }
+  .footer-copy {
+    margin: 0;
+    font-size: 0.79rem;
+    color: #7f97ac;
+  }
+  .footer-policies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 0.79rem;
+  }
+  .footer-policies li {
+    margin: 0;
+  }
+  .footer-policies a {
+    color: #93aabd;
+    text-decoration: none;
+  }
+  .footer-policies a:hover {
+    color: #fff;
+    text-decoration: underline;
+  }
+
+  @media (min-width: 900px) {
+    .footer-top {
+      grid-template-columns: 1.6fr repeat(4, 1fr) 1.15fr;
+    }
+    .footer-brand {
+      grid-column: auto;
+    }
+  }
+</style>

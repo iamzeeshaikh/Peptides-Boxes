@@ -1,0 +1,109 @@
+---
+import { Picture } from 'astro:assets';
+import type { ProductImage } from '../data/types';
+import { productImage } from '../lib/images';
+
+export interface Props {
+  images: ProductImage[];
+  productName: string;
+}
+const { images, productName } = Astro.props;
+const [primary, ...rest] = images;
+---
+
+<figure class="gallery">
+  <div class="gallery__main">
+    <Picture
+      src={productImage(primary!.file)}
+      alt={primary!.alt}
+      widths={[420, 640, 880]}
+      sizes="(min-width: 1000px) 540px, 92vw"
+      formats={['avif']}
+      fallbackFormat="webp"
+      loading="eager"
+      fetchpriority="high"
+      decoding="sync"
+    />
+    <figcaption>{primary!.caption}</figcaption>
+  </div>
+
+  {
+    rest.length > 0 && (
+      <ul class="gallery__thumbs">
+        {rest.map((image) => (
+          <li>
+            <Picture
+              src={productImage(image.file)}
+              alt={image.alt}
+              widths={[200, 320]}
+              sizes="(min-width: 1000px) 170px, 40vw"
+              formats={['avif']}
+              fallbackFormat="webp"
+              loading="lazy"
+              decoding="async"
+            />
+            <span>{image.caption}</span>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+  <span class="visually-hidden">Product photography for {productName}.</span>
+</figure>
+
+<style>
+  .gallery {
+    margin: 0;
+  }
+  .gallery__main {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--surface-deep);
+  }
+  .gallery__main :global(img) {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+  .gallery__main figcaption {
+    font-size: 0.78rem;
+    color: var(--ink-muted);
+    padding: 0.7rem 0.9rem;
+    background: var(--surface);
+    border-top: 1px solid var(--line-soft);
+    line-height: 1.5;
+  }
+
+  .gallery__thumbs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 130px), 1fr));
+    gap: 0.75rem;
+    list-style: none;
+    margin: 0.75rem 0 0;
+    padding: 0;
+  }
+  .gallery__thumbs li {
+    margin: 0;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--surface-deep);
+  }
+  .gallery__thumbs :global(img) {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+  .gallery__thumbs span {
+    display: block;
+    font-size: 0.72rem;
+    color: var(--ink-muted);
+    padding: 0.5rem 0.6rem;
+    background: var(--surface);
+    border-top: 1px solid var(--line-soft);
+    line-height: 1.45;
+  }
+</style>

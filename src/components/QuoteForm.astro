@@ -1,0 +1,447 @@
+---
+import {
+  quoteFields,
+  HONEYPOT_FIELD,
+  TIMESTAMP_FIELD,
+  ALLOWED_UPLOAD_EXTENSIONS,
+} from '../lib/quote-schema';
+import { site } from '../config/site';
+import EmailLink from './EmailLink.astro';
+
+export interface Props {
+  /** Pre-selects the product dropdown when the form is embedded on a product page. */
+  compact?: boolean;
+  id?: string;
+}
+const { compact = false, id = 'quote-form' } = Astro.props;
+const accept = ALLOWED_UPLOAD_EXTENSIONS.join(',');
+---
+
+<form
+  class:list={['quote-form', compact && 'quote-form--compact']}
+  id={id}
+  method="post"
+  action="/api/quote/"
+  enctype="multipart/form-data"
+  novalidate
+  data-quote-form
+>
+  <div class="quote-form__status" role="status" aria-live="polite" data-form-status hidden></div>
+
+  <div class="quote-form__grid">
+    {
+      quoteFields.map((field) => {
+        const describedBy = field.hint ? `${field.name}-hint` : undefined;
+        return (
+          <div class:list={['field', field.span === 'full' && 'field--full']}>
+            <label for={field.name}>
+              {field.label}
+              {field.required && (
+                <span class="field__required" aria-hidden="true">
+                  *
+                </span>
+              )}
+              {field.required && <span class="visually-hidden"> (required)</span>}
+            </label>
+            {field.hint && (
+              <p class="field__hint" id={`${field.name}-hint`}>
+                {field.hint}
+              </p>
+            )}
+
+            {field.kind === 'select' ? (
+              <select
+                id={field.name}
+                name={field.name}
+                required={field.required}
+                aria-describedby={describedBy}
+              >
+                {!field.required && <option value="">Select an option</option>}
+                {field.options?.map((option) => <option value={option}>{option}</option>)}
+              </select>
+            ) : field.kind === 'textarea' ? (
+              <textarea
+                id={field.name}
+                name={field.name}
+                rows="5"
+                required={field.required}
+                maxlength={field.maxLength}
+                aria-describedby={describedBy}
+                placeholder={field.placeholder}
+              />
+            ) : (
+              <input
+                type={field.kind}
+                id={field.name}
+                name={field.name}
+                required={field.required}
+                maxlength={field.maxLength}
+                min={field.min}
+                max={field.max}
+                autocomplete={field.autocomplete}
+                placeholder={field.placeholder}
+                aria-describedby={describedBy}
+              />
+            )}
+
+            <p class="field__error" id={`${field.name}-error`} data-error-for={field.name} hidden />
+          </div>
+        );
+      })
+    }
+
+    <div class="field field--full">
+      <label for="artwork">Artwork upload</label>
+      <p class="field__hint" id="artwork-hint">
+        Optional. Accepted types: {ALLOWED_UPLOAD_EXTENSIONS.join(', ')}. Maximum 10 MB. Large or
+        multi-file artwork is better sent by email once we reply.
+      </p>
+      <input
+        type="file"
+        id="artwork"
+        name="artwork"
+        accept={accept}
+        aria-describedby="artwork-hint"
+      />
+      <p class="field__error" id="artwork-error" data-error-for="artwork" hidden></p>
+    </div>
+
+    <div class="field field--full field--consent">
+      <div class="consent">
+        <input type="checkbox" id="consent" name="consent" value="yes" required />
+        <label for="consent">
+          I am happy for Peptides Boxes to use these details to reply to my enquiry. See our
+          <a href="/privacy-policy/">privacy policy</a>.
+          <span class="field__required" aria-hidden="true">*</span>
+          <span class="visually-hidden"> (required)</span>
+        </label>
+      </div>
+      <p class="field__error" id="consent-error" data-error-for="consent" hidden></p>
+    </div>
+  </div>
+
+  {/* Honeypot — visually and programmatically hidden from real users. */}
+  <div class="honeypot" aria-hidden="true">
+    <label for={HONEYPOT_FIELD}>Leave this field empty</label>
+    <input type="text" id={HONEYPOT_FIELD} name={HONEYPOT_FIELD} tabindex="-1" autocomplete="off" />
+  </div>
+  <input type="hidden" name={TIMESTAMP_FIELD} value="" data-form-timestamp />
+
+  <div class="quote-form__actions">
+    <button type="submit" class="btn btn--primary" data-submit>Send my request</button>
+    <p class="quote-form__alt">
+      Prefer email? Write to <EmailLink channel={site.email.quotes} /> with your vial dimensions and
+      quantity.
+    </p>
+  </div>
+</form>
+
+<style>
+  .quote-form {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: clamp(1.25rem, 1rem + 1.4vw, 2.25rem);
+  }
+  .quote-form--compact {
+    padding: clamp(1.1rem, 0.9rem + 1vw, 1.75rem);
+  }
+
+  .quote-form__grid {
+    display: grid;
+    gap: 1.15rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  }
+  .field--full {
+    grid-column: 1 / -1;
+  }
+
+  .field label {
+    display: block;
+    font-family: var(--font-display-stack);
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--navy-800);
+    margin-bottom: 0.3rem;
+  }
+  .field__required {
+    color: #b4453a;
+    margin-left: 0.15rem;
+  }
+  .field__hint {
+    font-size: 0.79rem;
+    color: var(--ink-muted);
+    margin: 0 0 0.4rem;
+    line-height: 1.45;
+    max-width: 62ch;
+  }
+
+  input[type='text'],
+  input[type='email'],
+  input[type='tel'],
+  input[type='number'],
+  input[type='date'],
+  select,
+  textarea {
+    width: 100%;
+    min-height: 46px;
+    padding: 0.6rem 0.75rem;
+    font: inherit;
+    font-size: 0.94rem;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    transition: border-color 0.14s ease, box-shadow 0.14s ease;
+  }
+  textarea {
+    resize: vertical;
+    min-height: 120px;
+    line-height: 1.55;
+  }
+  input:focus,
+  select:focus,
+  textarea:focus {
+    border-color: var(--teal-500);
+  }
+  input[type='file'] {
+    width: 100%;
+    font-size: 0.87rem;
+    padding: 0.55rem;
+    border: 1px dashed var(--line);
+    border-radius: var(--radius);
+    background: var(--surface-alt);
+  }
+  input[aria-invalid='true'],
+  select[aria-invalid='true'],
+  textarea[aria-invalid='true'] {
+    border-color: #b4453a;
+    box-shadow: 0 0 0 1px #b4453a;
+  }
+
+  .consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    background: var(--surface-alt);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 0.9rem 1rem;
+  }
+  .consent input {
+    margin-top: 0.25rem;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    accent-color: var(--teal-600);
+  }
+  .consent label {
+    font-family: var(--font-body-stack);
+    font-weight: 400;
+    font-size: 0.86rem;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    margin: 0;
+  }
+
+  .field__error {
+    font-size: 0.8rem;
+    color: #a63c31;
+    margin: 0.35rem 0 0;
+    font-weight: 500;
+  }
+
+  .honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .quote-form__actions {
+    margin-top: 1.6rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--line-soft);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.5rem;
+  }
+  .quote-form__alt {
+    font-size: 0.83rem;
+    color: var(--ink-muted);
+    margin: 0;
+    max-width: 44ch;
+  }
+
+  .quote-form__status {
+    padding: 0.95rem 1.1rem;
+    border-radius: var(--radius);
+    margin-bottom: 1.4rem;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    border: 1px solid var(--line);
+  }
+  .quote-form__status[data-tone='ok'] {
+    background: var(--teal-100);
+    border-color: #8ac9c2;
+    color: #0a5d57;
+  }
+  .quote-form__status[data-tone='error'] {
+    background: #fdeceb;
+    border-color: #e8b5b0;
+    color: #8f3229;
+  }
+</style>
+
+<script>
+  import { MAX_UPLOAD_BYTES, ALLOWED_UPLOAD_EXTENSIONS } from '../lib/quote-schema';
+
+  const form = document.querySelector<HTMLFormElement>('[data-quote-form]');
+  if (form) {
+    const statusBox = form.querySelector<HTMLElement>('[data-form-status]');
+    const submitButton = form.querySelector<HTMLButtonElement>('[data-submit]');
+    const timestamp = form.querySelector<HTMLInputElement>('[data-form-timestamp]');
+    if (timestamp) timestamp.value = String(Date.now());
+
+    function clearErrors() {
+      for (const node of form!.querySelectorAll<HTMLElement>('[data-error-for]')) {
+        node.hidden = true;
+        node.textContent = '';
+      }
+      for (const control of form!.querySelectorAll<HTMLElement>('[aria-invalid]')) {
+        control.removeAttribute('aria-invalid');
+      }
+    }
+
+    function showError(fieldName: string, message: string) {
+      const holder = form!.querySelector<HTMLElement>(`[data-error-for="${fieldName}"]`);
+      const control = form!.elements.namedItem(fieldName);
+      if (holder) {
+        holder.textContent = message;
+        holder.hidden = false;
+      }
+      if (control instanceof HTMLElement) {
+        control.setAttribute('aria-invalid', 'true');
+        const describedBy = control.getAttribute('aria-describedby');
+        const errorId = `${fieldName}-error`;
+        control.setAttribute(
+          'aria-describedby',
+          describedBy && !describedBy.includes(errorId) ? `${describedBy} ${errorId}` : errorId,
+        );
+      }
+    }
+
+    function setStatus(tone: 'ok' | 'error', message: string) {
+      if (!statusBox) return;
+      statusBox.dataset.tone = tone;
+      statusBox.textContent = message;
+      statusBox.hidden = false;
+      statusBox.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+
+    /** Client-side checks mirroring the server rules. */
+    function validateLocally(): boolean {
+      let firstInvalid: HTMLElement | null = null;
+
+      for (const control of Array.from(form!.elements)) {
+        if (
+          !(control instanceof HTMLInputElement) &&
+          !(control instanceof HTMLSelectElement) &&
+          !(control instanceof HTMLTextAreaElement)
+        )
+          continue;
+        if (!control.name || control.type === 'hidden' || control.type === 'file') continue;
+
+        if (control.required && !control.value.trim()) {
+          const label = form!.querySelector(`label[for="${control.id}"]`)?.textContent ?? 'This field';
+          showError(
+            control.name,
+            control.type === 'checkbox'
+              ? 'Please confirm you are happy for us to reply.'
+              : `${label.replace('*', '').trim()} is required.`,
+          );
+          firstInvalid ??= control;
+          continue;
+        }
+        if (control.required && control.type === 'checkbox' && !(control as HTMLInputElement).checked) {
+          showError(control.name, 'Please confirm you are happy for us to reply.');
+          firstInvalid ??= control;
+          continue;
+        }
+        if (control.type === 'email' && control.value && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(control.value)) {
+          showError(control.name, 'Enter a valid email address.');
+          firstInvalid ??= control;
+        }
+      }
+
+      const consent = form!.elements.namedItem('consent');
+      if (consent instanceof HTMLInputElement && !consent.checked) {
+        showError('consent', 'Please confirm you are happy for us to reply.');
+        firstInvalid ??= consent;
+      }
+
+      const artwork = form!.elements.namedItem('artwork');
+      if (artwork instanceof HTMLInputElement && artwork.files && artwork.files.length > 0) {
+        const file = artwork.files[0]!;
+        const name = file.name.toLowerCase();
+        if (!ALLOWED_UPLOAD_EXTENSIONS.some((ext) => name.endsWith(ext))) {
+          showError('artwork', `Accepted file types: ${ALLOWED_UPLOAD_EXTENSIONS.join(', ')}.`);
+          firstInvalid ??= artwork;
+        } else if (file.size > MAX_UPLOAD_BYTES) {
+          showError('artwork', 'Artwork must be 10 MB or smaller.');
+          firstInvalid ??= artwork;
+        }
+      }
+
+      if (firstInvalid) {
+        setStatus('error', 'Please check the highlighted fields and try again.');
+        firstInvalid.focus();
+        return false;
+      }
+      return true;
+    }
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      clearErrors();
+      if (statusBox) statusBox.hidden = true;
+      if (!validateLocally()) return;
+
+      submitButton?.setAttribute('disabled', 'true');
+      const originalLabel = submitButton?.textContent ?? '';
+      if (submitButton) submitButton.textContent = 'Sending…';
+
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { accept: 'application/json' },
+        });
+        const payload = (await response.json()) as {
+          status: 'ok' | 'error';
+          message: string;
+          issues?: Array<{ field: string; message: string }>;
+        };
+
+        if (payload.status === 'ok') {
+          form.reset();
+          if (timestamp) timestamp.value = String(Date.now());
+          setStatus('ok', payload.message);
+        } else {
+          for (const issue of payload.issues ?? []) showError(issue.field, issue.message);
+          setStatus('error', payload.message);
+        }
+      } catch {
+        setStatus(
+          'error',
+          'We could not reach the server. Please check your connection and try again, or email us directly.',
+        );
+      } finally {
+        submitButton?.removeAttribute('disabled');
+        if (submitButton) submitButton.textContent = originalLabel;
+      }
+    });
+  }
+</script>

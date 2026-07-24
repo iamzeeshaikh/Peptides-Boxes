@@ -1,0 +1,48 @@
+---
+import type { Section } from '../data/types';
+import { renderRich } from '../lib/rich-text';
+import RichText from './RichText.astro';
+
+export interface Props {
+  sections: Section[];
+  /** Heading level for section titles. */
+  level?: 2 | 3;
+}
+const { sections, level = 2 } = Astro.props;
+const Heading = `h${level}` as 'h2' | 'h3';
+---
+
+<div class="prose">
+  {
+    sections.map((section) => (
+      <section class="content-section">
+        <Heading id={section.heading
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, '-')
+          .replace(/^-|-$/g, '')}>{section.heading}</Heading>
+
+        {section.body && <RichText paragraphs={section.body} />}
+
+        {section.list && (
+          <ul>
+            {section.list.map((item) => (
+              <li>
+                {item.term && <span class="term">{item.term}</span>}
+                {item.term && ' — '}
+                <span set:html={renderRich(item.text)} />
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {section.outro && <RichText paragraphs={section.outro} />}
+      </section>
+    ))
+  }
+</div>
+
+<style>
+  .content-section {
+    scroll-margin-top: 90px;
+  }
+</style>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Peptides Boxes">
+  <rect width="32" height="32" rx="5" fill="#08192c"/>
+  <g fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" opacity="0.9">
+    <path d="M6 11.2 16 6.4l10 4.8v9.6L16 25.6 6 20.8Z"/>
+    <path d="M6 11.2 16 16l10-4.8M16 16v9.6" stroke-opacity="0.45"/>
+  </g>
+  <rect x="13.7" y="10.4" width="4.6" height="7.4" rx="0.9" fill="#109187"/>
+  <rect x="14.6" y="8.5" width="2.8" height="2" rx="0.6" fill="#109187"/>
+</svg>

@@ -1,0 +1,124 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { categories } from '../data/categories';
+
+const popular = [
+  { label: '5ml Peptide Vial Boxes', href: '/5ml-peptide-vial-boxes/' },
+  { label: 'Single Vial Packaging Boxes', href: '/single-vial-packaging-boxes/' },
+  { label: 'Rigid Peptide Boxes', href: '/rigid-peptide-boxes/' },
+  { label: 'Tuck End Peptide Boxes', href: '/tuck-end-peptide-boxes/' },
+  { label: 'Custom Peptide Vial Labels', href: '/custom-peptide-vial-labels/' },
+  { label: 'Peptide Shipping Boxes', href: '/peptide-shipping-boxes/' },
+];
+---
+
+<BaseLayout
+  title="Page Not Found | Peptides Boxes"
+  description="That page could not be found. Browse packaging categories, popular products or request a quote."
+  path="/404/"
+  indexable={false}
+>
+  <section class="section notfound">
+    <div class="wrap">
+      <span class="eyebrow">Error 404</span>
+      <h1>That page is not here</h1>
+      <p class="lead">
+        The link may be out of date, or the address may have a typo in it. Nothing has gone wrong
+        with your order or your enquiry — this is just a missing page.
+      </p>
+
+      <div class="btn-row">
+        <a class="btn btn--primary" href="/request-a-quote/">Request a quote</a>
+        <a class="btn btn--outline" href="/products/">Browse all products</a>
+      </div>
+
+      <div class="notfound-grid">
+        <nav aria-labelledby="nf-cats">
+          <h2 id="nf-cats">Packaging categories</h2>
+          <ul>
+            {
+              categories.map((category) => (
+                <li>
+                  <a href={category.path}>{category.name}</a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
+
+        <nav aria-labelledby="nf-popular">
+          <h2 id="nf-popular">Popular products</h2>
+          <ul>
+            {
+              popular.map((item) => (
+                <li>
+                  <a href={item.href}>{item.label}</a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
+
+        <nav aria-labelledby="nf-help">
+          <h2 id="nf-help">Help and information</h2>
+          <ul>
+            <li><a href="/how-to-order/">How to Order</a></li>
+            <li><a href="/artwork-guidelines/">Artwork Guidelines</a></li>
+            <li><a href="/blog/">Packaging guides</a></li>
+            <li><a href="/faqs/">FAQs</a></li>
+            <li><a href="/contact/">Contact us</a></li>
+            <li><a href="/sitemap/">Full site map</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .notfound {
+    padding-block: clamp(3rem, 2rem + 4vw, 5.5rem);
+  }
+  .notfound h1 {
+    font-size: var(--step-4);
+    max-width: 16ch;
+  }
+  .notfound .lead {
+    max-width: 58ch;
+  }
+
+  .notfound-grid {
+    display: grid;
+    gap: 2rem clamp(1.5rem, 1rem + 2vw, 3rem);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    margin-top: 3rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--line);
+  }
+  .notfound-grid h2 {
+    font-family: var(--font-mono-stack);
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 0.85rem;
+  }
+  .notfound-grid ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .notfound-grid li {
+    margin-bottom: 0.45rem;
+  }
+  .notfound-grid a {
+    font-size: 0.88rem;
+    color: var(--navy-700);
+    text-decoration: none;
+  }
+  .notfound-grid a:hover {
+    color: var(--teal-600);
+    text-decoration: underline;
+  }
+</style>

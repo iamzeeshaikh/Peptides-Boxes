@@ -1,0 +1,77 @@
+---
+import type { RelatedLink } from '../data/types';
+
+export interface Props {
+  items: RelatedLink[];
+  heading?: string;
+  intro?: string;
+  id?: string;
+}
+const {
+  items,
+  heading = 'Related products',
+  intro,
+  id = 'related',
+} = Astro.props;
+---
+
+<section class="related" id={id}>
+  <h2>{heading}</h2>
+  {intro && <p class="lead">{intro}</p>}
+  <ul class="related__grid">
+    {
+      items.map((item) => (
+        <li class="related__item">
+          <h3>
+            <a href={item.path}>{item.title}</a>
+          </h3>
+          <p>{item.why}</p>
+        </li>
+      ))
+    }
+  </ul>
+</section>
+
+<style>
+  .related {
+    scroll-margin-top: 90px;
+  }
+  .related__grid {
+    display: grid;
+    gap: 1px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    list-style: none;
+    margin: 1.5rem 0 0;
+    padding: 0;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .related__item {
+    background: var(--surface);
+    padding: 1.25rem;
+    margin: 0;
+    max-width: none;
+  }
+  .related__item h3 {
+    font-size: 0.98rem;
+    margin-bottom: 0.45rem;
+  }
+  .related__item h3 a {
+    display: inline-block;
+    padding-block: 0.2rem;
+    text-decoration: none;
+    color: var(--navy-800);
+  }
+  .related__item h3 a:hover {
+    color: var(--teal-600);
+    text-decoration: underline;
+  }
+  .related__item p {
+    font-size: 0.85rem;
+    color: var(--ink-muted);
+    margin: 0;
+    line-height: 1.55;
+  }
+</style>

@@ -1,0 +1,54 @@
+---
+export interface Props {
+  eyebrow?: string;
+  title: string;
+  /** Short lead paragraphs rendered under the H1. */
+  lead?: string[];
+  tone?: 'light' | 'deep';
+}
+const { eyebrow, title, lead = [], tone = 'light' } = Astro.props;
+---
+
+<section class:list={['page-hero', tone === 'deep' && 'page-hero--deep']}>
+  <div class="wrap page-hero__inner">
+    {eyebrow && <span class="eyebrow">{eyebrow}</span>}
+    <h1>{title}</h1>
+    {lead.map((paragraph) => <p class="lead">{paragraph}</p>)}
+    <slot />
+  </div>
+</section>
+
+<style>
+  .page-hero {
+    padding-block: clamp(2.25rem, 1.6rem + 2.6vw, 3.75rem);
+    border-bottom: 1px solid var(--line-soft);
+    background: linear-gradient(180deg, var(--surface-alt) 0%, var(--surface) 100%);
+  }
+  .page-hero__inner > * {
+    max-width: 900px;
+  }
+  .page-hero h1 {
+    font-size: var(--step-4);
+    margin-bottom: 0.75rem;
+  }
+  .page-hero .lead {
+    max-width: 68ch;
+  }
+  .page-hero .lead:last-of-type {
+    margin-bottom: 0;
+  }
+
+  .page-hero--deep {
+    background: var(--navy-900);
+    border-bottom: 0;
+  }
+  .page-hero--deep h1 {
+    color: #fff;
+  }
+  .page-hero--deep .lead {
+    color: #a9c0d2;
+  }
+  .page-hero--deep .eyebrow {
+    color: #4fc4b9;
+  }
+</style>

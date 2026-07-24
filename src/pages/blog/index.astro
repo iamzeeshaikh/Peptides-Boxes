@@ -1,0 +1,236 @@
+---
+import { getCollection } from 'astro:content';
+import { Picture } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import PageHero from '../../components/PageHero.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { productImage } from '../../lib/images';
+import {
+  breadcrumbSchema,
+  collectionPageSchema,
+  graph,
+  organizationSchema,
+} from '../../lib/schema';
+
+const posts = (await getCollection('blog')).sort(
+  (a, b) => Date.parse(b.data.published) - Date.parse(a.data.published),
+);
+
+const [featured, ...rest] = posts;
+
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Blog', path: '/blog/' },
+];
+
+const topics = [...new Set(posts.map((post) => post.data.topic))].sort();
+
+const jsonLd = graph([
+  organizationSchema(),
+  collectionPageSchema({
+    path: '/blog/',
+    name: 'Packaging guides and technical notes',
+    description:
+      'Practical guides on specifying vial packaging — measurements, inserts, materials, printing, labels and shipping.',
+    items: posts.map((post) => ({ name: post.data.title, path: `/blog/${post.id}/` })),
+  }),
+  breadcrumbSchema(crumbs),
+]);
+
+function formatDate(value: string): string {
+  return new Date(`${value}T00:00:00Z`).toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    timeZone: 'UTC',
+  });
+}
+---
+
+<BaseLayout
+  title="Packaging Guides & Technical Notes | Peptides Boxes"
+  description="Practical guides on specifying peptide vial packaging: measuring vials, choosing inserts and materials, printing, labels and shipping considerations."
+  path="/blog/"
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs crumbs={crumbs} />
+  <PageHero
+    eyebrow="Guides"
+    title="Packaging guides and technical notes"
+    lead={[
+      'Written for people specifying packaging rather than buying it: what to measure, what each option costs, where each material stops working, and the mistakes that lead to a reprint.',
+      'Every article is written by the Peptides Boxes editorial team from production experience. None of it is medical, dosing or treatment guidance, and none of it should be read as such.',
+    ]}
+  />
+
+  <section class="section">
+    <div class="wrap">
+      <p class="topic-line">
+        <span class="mono">Topics</span>
+        {topics.join(' · ')}
+      </p>
+
+      {
+        featured && (
+          <article class="featured">
+            <a class="featured__media" href={`/blog/${featured.id}/`} tabindex="-1" aria-hidden="true">
+              <Picture
+                src={productImage(featured.data.heroImage)}
+                alt=""
+                widths={[420, 640, 900]}
+                sizes="(min-width: 900px) 480px, 92vw"
+                formats={['avif']}
+                fallbackFormat="webp"
+                loading="eager"
+                fetchpriority="high"
+                decoding="sync"
+              />
+            </a>
+            <div class="featured__text">
+              <span class="mono post-meta">
+                {featured.data.topic} · {formatDate(featured.data.published)}
+              </span>
+              <h2>
+                <a href={`/blog/${featured.id}/`}>{featured.data.title}</a>
+              </h2>
+              <p>{featured.data.summary}</p>
+              <span class="featured__more" aria-hidden="true">Read the guide &rarr;</span>
+            </div>
+          </article>
+        )
+      }
+
+      <ul class="post-list">
+        {
+          rest.map((post) => (
+            <li>
+              <article>
+                <span class="mono post-meta">
+                  {post.data.topic} · {formatDate(post.data.published)}
+                </span>
+                <h2>
+                  <a href={`/blog/${post.id}/`}>{post.data.title}</a>
+                </h2>
+                <p>{post.data.summary}</p>
+              </article>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <CtaBand
+    heading="Reading is no substitute for a sample"
+    body="If a guide has answered your question but you still want to see the fit, send us a vial. We will cut a cavity, seat it and post it back."
+    button="Request a sample"
+    secondaryLabel="Browse products"
+    secondaryHref="/products/"
+  />
+</BaseLayout>
+
+<style>
+  .topic-line {
+    font-size: 0.85rem;
+    color: var(--ink-muted);
+    padding-bottom: 1.4rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .topic-line .mono {
+    color: var(--teal-600);
+    text-transform: uppercase;
+    letter-spacing: 0.13em;
+    font-size: 0.66rem;
+    margin-right: 0.75rem;
+  }
+
+  .featured {
+    display: grid;
+    gap: clamp(1.25rem, 1rem + 2vw, 2.5rem);
+    align-items: center;
+    padding-bottom: 2.5rem;
+    margin-bottom: 2.5rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .featured__media {
+    display: block;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--surface-deep);
+  }
+  .featured__media :global(img) {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+  }
+  .featured h2 {
+    font-size: var(--step-3);
+    margin-bottom: 0.6rem;
+  }
+  .featured h2 a {
+    color: var(--navy-900);
+    text-decoration: none;
+  }
+  .featured h2 a:hover,
+  .post-list h2 a:hover {
+    color: var(--teal-600);
+    text-decoration: underline;
+  }
+  .featured p {
+    color: var(--ink-soft);
+    margin-bottom: 1rem;
+  }
+  .featured__more {
+    font-family: var(--font-display-stack);
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--teal-600);
+  }
+
+  .post-meta {
+    display: block;
+    color: var(--ink-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.11em;
+    font-size: 0.66rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .post-list {
+    display: grid;
+    gap: 2rem clamp(1.5rem, 1rem + 2vw, 3rem);
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .post-list li {
+    margin: 0;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--line-soft);
+  }
+  .post-list h2 {
+    font-size: 1.08rem;
+    margin-bottom: 0.5rem;
+  }
+  .post-list h2 a {
+    color: var(--navy-800);
+    text-decoration: none;
+  }
+  .post-list p {
+    font-size: 0.88rem;
+    color: var(--ink-muted);
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  @media (min-width: 900px) {
+    .featured {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+  }
+</style>

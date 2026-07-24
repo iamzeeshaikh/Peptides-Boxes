@@ -1,0 +1,1004 @@
+---
+import { Picture } from 'astro:assets';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ProductCard from '../components/ProductCard.astro';
+import FaqList from '../components/FaqList.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { getProduct, products } from '../data/products';
+import { homepageFaqs } from '../data/faqs';
+import { productImage } from '../lib/images';
+import { site } from '../config/site';
+import { faqSchema, graph, organizationSchema, webPageSchema, websiteSchema } from '../lib/schema';
+
+const heroImage = productImage('luxury-peptide-packaging-3.png');
+
+const vialSizes = ['2ml', '3ml', '5ml', '10ml'].map((size) => {
+  const product = getProduct(`${size}-peptide-vial-boxes`);
+  return { size, product };
+});
+
+const kitProducts = [
+  'single-vial-packaging-boxes',
+  '2-vial-kit-boxes',
+  '4-vial-kit-boxes',
+  '6-vial-kit-boxes',
+  '10-vial-kit-boxes',
+].map(getProduct);
+
+const popularStyles = [
+  'rigid-peptide-boxes',
+  'tuck-end-peptide-boxes',
+  'sleeve-tray-peptide-boxes',
+  'window-peptide-boxes',
+  'flip-top-peptide-boxes',
+  'two-piece-peptide-boxes',
+].map(getProduct);
+
+const compoundPages = products.filter((product) => product.category === 'compound-specific-packaging');
+const insertPages = products.filter((product) => product.category === 'peptide-box-inserts');
+const labelProduct = getProduct('custom-peptide-vial-labels');
+
+const showcase = ['luxury-peptide-packaging', 'peptide-display-boxes', '10-vial-kit-boxes'].map(
+  getProduct,
+);
+
+const customisation = [
+  {
+    title: 'Materials',
+    href: '/packaging-materials/',
+    items: ['SBS paperboard', 'Kraft paperboard', 'Rigid chipboard', 'Corrugated board', 'Recyclable paper-based stock'],
+  },
+  {
+    title: 'Printing',
+    href: '/printing-finishes/',
+    items: ['CMYK process', 'PMS spot colour', 'One- and two-colour', 'Inside printing', 'Variable data on labels'],
+  },
+  {
+    title: 'Finishing',
+    href: '/printing-finishes/',
+    items: ['Matte and gloss lamination', 'Soft-touch coating', 'Spot UV', 'Hot foil stamping', 'Emboss and deboss', 'Aqueous coating'],
+  },
+  {
+    title: 'Inserts',
+    href: '/custom-box-inserts/',
+    items: ['Die-cut paperboard', 'EVA foam cavities', 'Folded partitions', 'Moulded and blister trays', 'Moulded pulp'],
+  },
+];
+
+const orderSteps = [
+  {
+    n: '01',
+    title: 'Send the vial',
+    body: 'A physical sample or calliper measurements, plus anything else that shares the box — a syringe, an ampoule, a leaflet.',
+  },
+  {
+    n: '02',
+    title: 'Get a specification',
+    body: 'We propose a structure, an insert, a material and a finish against your count and your quantity, and price it.',
+  },
+  {
+    n: '03',
+    title: 'Die line and proof',
+    body: 'A flat die line for your designer to work onto, followed by a digital proof for colour and layout sign-off.',
+  },
+  {
+    n: '04',
+    title: 'Physical sample',
+    body: 'A real box with a real cavity, so you can seat your vial, shake it, and judge the finish in your hand.',
+  },
+  {
+    n: '05',
+    title: 'Production and delivery',
+    body: 'Printed, cut, glued and packed. Cartons and inserts ship flat; rigid boxes ship assembled.',
+  },
+];
+
+const reasons = [
+  {
+    title: 'Specified around your vial, not a stock size',
+    body: 'Every cavity is cut from your actual vial. We fit-test with the real thing before a run is released, and if a sample rattles we change it rather than shipping it.',
+  },
+  {
+    title: 'We will tell you when you are over-specifying',
+    body: 'Foam is not automatically better than paperboard. If a die-cut insert does the job for a third of the cost, that is what we will quote and what we will say.',
+  },
+  {
+    title: 'Structures compared honestly',
+    body: 'We quote the same job in two or three constructions so the cost difference is visible before you commit, including what each one costs to ship.',
+  },
+  {
+    title: 'Claims we can stand behind',
+    body: 'No guaranteed temperature ranges without your own validation, no blanket recyclability claims, and no suggestion that packaging creates regulatory compliance.',
+  },
+];
+
+const resources = [
+  {
+    title: 'How to measure a vial for custom packaging',
+    href: '/blog/how-to-measure-a-vial-for-custom-packaging/',
+    body: 'Five minutes with a set of callipers, and the one measurement almost everyone gets wrong.',
+  },
+  {
+    title: 'EVA foam vs cardboard inserts',
+    href: '/blog/eva-foam-vs-cardboard-inserts/',
+    body: 'When foam genuinely earns its cost, and when a folded paperboard platform does the same job.',
+  },
+  {
+    title: 'Choosing boxes for 2ml, 3ml, 5ml and 10ml vials',
+    href: '/blog/how-to-choose-boxes-for-vial-sizes/',
+    body: 'What changes between the four common vial sizes, and what to lock down before tooling anything.',
+  },
+  {
+    title: 'Common mistakes when ordering custom vial boxes',
+    href: '/blog/common-mistakes-ordering-custom-vial-boxes/',
+    body: 'The errors that cost a reprint, in the order we see them most often.',
+  },
+];
+
+const jsonLd = graph([
+  organizationSchema(),
+  websiteSchema(),
+  webPageSchema({
+    path: '/',
+    name: 'Custom Peptide Boxes and Vial Packaging',
+    description:
+      'Custom peptide boxes, vial kit packaging, inserts, labels and shipping cartons made to order from your vial dimensions.',
+  }),
+  faqSchema(homepageFaqs),
+]);
+
+const ogImage = new URL(heroImage.src, site.url).toString();
+---
+
+<BaseLayout
+  title="Custom Peptide Boxes & Vial Packaging | Peptides Boxes"
+  description="Custom peptide boxes, vial kit packaging, inserts, labels and shipping cartons made to order around your vial. Low minimums and free design support."
+  path="/"
+  jsonLd={jsonLd}
+  ogImage={ogImage}
+>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <div class="hero__text">
+        <span class="eyebrow">Custom vial packaging manufacturer</span>
+        <h1>Custom Peptide Boxes Built Around Your Vial</h1>
+        <p class="lead">
+          Cartons, rigid boxes, kit packaging, inserts, labels and shipping outers — cut to the
+          exact vial you send us, so nothing moves between your filling line and your customer.
+        </p>
+        <p class="hero__support">
+          We are a packaging manufacturer, not a pharmacy or a peptide supplier. Everything we ship
+          is empty.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="/request-a-quote/">Request a quote</a>
+          <a class="btn btn--outline" href="/products/">Browse products</a>
+        </div>
+        <ul class="hero__points">
+          <li><strong>28</strong> made-to-order packaging formats</li>
+          <li><strong>2ml – 30ml</strong> vial formats and mixed-component kits</li>
+          <li><strong>Fit-tested</strong> with your vial before production</li>
+        </ul>
+      </div>
+
+      <div class="hero__media">
+        <Picture
+          src={heroImage}
+          alt="Deep navy rigid peptide box with gold foil detail, opened to show eight labelled vials in a fitted black insert"
+          widths={[480, 720, 960]}
+          sizes="(min-width: 1000px) 540px, 92vw"
+          formats={['avif']}
+          fallbackFormat="webp"
+          loading="eager"
+          fetchpriority="high"
+          decoding="sync"
+        />
+        <div class="hero__badge">
+          <span class="mono">Structure</span>
+          <strong>Rigid magnetic, foil, 8-cavity</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust strip -->
+  <section class="trust">
+    <div class="wrap trust__inner">
+      <div class="trust__item">
+        <span class="mono">01</span>
+        <h2>Made to order</h2>
+        <p>No stock sizes. Every die line and cavity is cut for the vial and count you specify.</p>
+      </div>
+      <div class="trust__item">
+        <span class="mono">02</span>
+        <h2>Low minimums</h2>
+        <p>Pilot runs and first orders are practical, with quantity confirmed against your quote.</p>
+      </div>
+      <div class="trust__item">
+        <span class="mono">03</span>
+        <h2>Free design support</h2>
+        <p>Die lines, structural advice and preflight on every job, at no additional charge.</p>
+      </div>
+      <div class="trust__item">
+        <span class="mono">04</span>
+        <h2>Nationwide shipping</h2>
+        <p>Delivered to business and residential addresses across the United States.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop by vial size -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Start with the vial</span>
+        <h2>Packaging by vial size</h2>
+        <p>
+          The vial is the fixed point in any packaging project. Everything else — carton
+          dimensions, insert type, board caliper — is derived from its diameter, height and filled
+          weight.
+        </p>
+      </div>
+
+      <ul class="size-grid">
+        {
+          vialSizes.map(({ size, product }) => (
+            <li>
+              <a href={product.path}>
+                <span class="size-grid__size">{size}</span>
+                <span class="size-grid__name">{product.name}</span>
+                <span class="size-grid__note">{product.facets.boxStyle}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="section-note">
+        Still choosing a fill volume? The <a href="/vial-size-packaging/">vial size packaging hub</a>
+        explains what changes between adjacent sizes and what to settle before tooling anything.
+      </p>
+    </div>
+  </section>
+
+  <!-- Shop by kit capacity -->
+  <section class="section section--alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Then the count</span>
+        <h2>Kit packaging by capacity</h2>
+        <p>
+          One vial is a presentation problem. Ten is a load-distribution problem. Capacity changes
+          the specification more than most people expect, and there are three points where it
+          genuinely has to change.
+        </p>
+      </div>
+      <div class="grid grid--3">
+        {kitProducts.map((product) => <ProductCard product={product} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular box styles -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Construction</span>
+        <h2>Popular box styles</h2>
+        <p>
+          Structure is the largest single cost in a packaging project and the hardest thing to
+          change once artwork is finished. Each page below describes how the construction is made
+          and, just as usefully, where it fails.
+        </p>
+      </div>
+      <div class="grid grid--3">
+        {popularStyles.map((product) => <ProductCard product={product} />)}
+      </div>
+      <div class="btn-row">
+        <a class="btn btn--outline" href="/peptide-box-styles/">Compare all eight constructions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compound-specific -->
+  <section class="section section--alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">By application</span>
+        <h2>Compound-specific packaging formats</h2>
+        <p>
+          These pages describe packaging formats — vial geometry, kit layout, label area, secondary
+          packaging. They contain no medical, dosing or treatment content, and we supply no
+          compound of any kind.
+        </p>
+      </div>
+      <ul class="link-grid">
+        {
+          compoundPages.map((product) => (
+            <li>
+              <a href={product.path}>
+                <span class="link-grid__title">{product.name}</span>
+                <span class="link-grid__note">{product.summary}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <div class="notice notice--spaced">
+        <p>
+          <strong>Packaging only.</strong> Compound names identify the packaging format a page covers.
+          They do not indicate affiliation with, endorsement by, or supply from any manufacturer or brand
+          owner. See the <a href="/packaging-disclaimer/">packaging disclaimer</a> for the full position.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inserts -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Protection</span>
+        <h2>Inserts and protection options</h2>
+        <p>
+          The box does not protect the vial — the insert does. A plain carton with a correctly cut
+          insert outperforms a beautifully built box with a loose vial inside it every time.
+        </p>
+      </div>
+      <div class="grid grid--4">
+        {insertPages.map((product) => <ProductCard product={product} level={3} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- Labels -->
+  <section class="section section--alt">
+    <div class="wrap label-band">
+      <div class="label-band__media">
+        <Picture
+          src={productImage(labelProduct.images[0]!.file)}
+          alt={labelProduct.images[0]!.alt}
+          widths={[420, 620]}
+          sizes="(min-width: 900px) 420px, 92vw"
+          formats={['avif']}
+          fallbackFormat="webp"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <div class="label-band__text">
+        <span class="eyebrow">Labels</span>
+        <h2>Custom peptide vial labels</h2>
+        <p>
+          A vial label carries more information per square centimetre than anything else in a
+          packaging project, and it has to survive condensation, refrigeration, alcohol wipes and
+          repeated handling.
+        </p>
+        <p>
+          Waterproof film facestocks, adhesives matched to the temperature the vial is at when the
+          label goes on, variable data for batch and lot numbers, and layouts built so barcodes
+          still scan at 20 mm tall.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn--navy" href="/custom-peptide-vial-labels/">Explore vial labels</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customisation options -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Options</span>
+        <h2>What can be customised</h2>
+        <p>
+          Not every option suits every structure — a deep emboss needs rigid board, and foam partly
+          defeats the flat-shipping advantage of a folding carton. We will tell you which
+          combinations actually work together.
+        </p>
+      </div>
+      <div class="option-grid">
+        {
+          customisation.map((group) => (
+            <div class="option-card">
+              <h3>
+                <a href={group.href}>{group.title}</a>
+              </h3>
+              <ul>
+                {group.items.map((item) => (
+                  <li>{item}</li>
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Materials and sustainability -->
+  <section class="section section--deep">
+    <div class="wrap materials">
+      <div>
+        <span class="eyebrow">Materials</span>
+        <h2>Substrates, and honest recyclability</h2>
+        <p>
+          We work in SBS and kraft paperboard, rigid chipboard, corrugated board and recyclable
+          paper-based stocks, with EVA foam, formed plastic trays and moulded pulp for inserts.
+        </p>
+        <p>
+          What we will not do is describe a box as recyclable when it has a plastic window patch, a
+          foam insert and a magnetic closure in it. If single-stream paper recycling matters to you,
+          we will specify a build that genuinely achieves it — an aqueous coating instead of a
+          laminate, a paperboard or moulded pulp insert, and an open die-cut instead of a film
+          window — and tell you plainly what you give up in protection.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn--ghost-light" href="/packaging-materials/">Read the materials guide</a>
+        </div>
+      </div>
+      <ul class="materials__list">
+        <li><span class="mono">Paper-based</span> SBS, kraft, recycled and uncoated fine papers</li>
+        <li><span class="mono">Structural</span> Rigid chipboard, E, B and BC-flute corrugated</li>
+        <li><span class="mono">Protective</span> Closed-cell EVA foam, PET and RPET trays</li>
+        <li><span class="mono">Single-stream</span> Moulded pulp trays, folded paperboard decks</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Process</span>
+        <h2>How ordering works</h2>
+        <p>
+          Five stages from first enquiry to delivery. The one people skip is the fourth, and it is
+          the one that catches problems while they are still cheap to fix.
+        </p>
+      </div>
+      <ol class="steps">
+        {
+          orderSteps.map((step) => (
+            <li>
+              <span class="steps__n mono">{step.n}</span>
+              <h3>{step.title}</h3>
+              <p>{step.body}</p>
+            </li>
+          ))
+        }
+      </ol>
+      <p class="section-note">
+        Each stage is set out in more detail, including what we need from you and when, on the
+        <a href="/how-to-order/">how to order</a> page.
+      </p>
+    </div>
+  </section>
+
+  <!-- Why choose -->
+  <section class="section section--alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Approach</span>
+        <h2>Why customers work with us</h2>
+        <p>
+          We do not publish testimonials we cannot verify or client logos we have no right to use.
+          What we can tell you is how we work.
+        </p>
+      </div>
+      <div class="grid grid--2">
+        {
+          reasons.map((reason) => (
+            <div class="reason">
+              <h3>{reason.title}</h3>
+              <p>{reason.body}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Showcase -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selected work</span>
+        <h2>Formats worth a closer look</h2>
+        <p>
+          Three of the more involved builds we produce, each solving a different problem: perceived
+          value, counter presentation, and organised protection at scale.
+        </p>
+      </div>
+      <div class="grid grid--3">
+        {showcase.map((product) => <ProductCard product={product} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section class="section section--alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guides</span>
+        <h2>Practical packaging reading</h2>
+        <p>
+          Written for people specifying packaging rather than buying it — measurements, trade-offs
+          and the mistakes that cost a reprint.
+        </p>
+      </div>
+      <ul class="resource-list">
+        {
+          resources.map((resource) => (
+            <li>
+              <h3>
+                <a href={resource.href}>{resource.title}</a>
+              </h3>
+              <p>{resource.body}</p>
+            </li>
+          ))
+        }
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn--outline" href="/blog/">All packaging guides</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs -->
+  <section class="section">
+    <div class="wrap wrap--faq">
+      <FaqList
+        faqs={homepageFaqs}
+        heading="Questions before you enquire"
+        intro="If your question is about running a live job rather than starting one, the full FAQ page goes further."
+      />
+      <p class="section-note">
+        More detail on specification, artwork, production and scope is on the
+        <a href="/faqs/">frequently asked questions</a> page.
+      </p>
+    </div>
+  </section>
+
+  <CtaBand
+    heading="Send us a vial and we will send you a specification"
+    body="Tell us the vial, the count and whether the box ships on its own. You will get a structure, an insert recommendation, a board grade and a price — plus an honest view on anything you are over-specifying."
+    button="Request a quote"
+    secondaryLabel="Talk to us first"
+    secondaryHref="/contact/"
+  />
+</BaseLayout>
+
+<style>
+  /* --- Hero --------------------------------------------------------------- */
+  .hero {
+    background: linear-gradient(165deg, var(--surface-alt) 0%, var(--surface) 62%);
+    border-bottom: 1px solid var(--line-soft);
+    padding-block: clamp(2.25rem, 1.5rem + 3.5vw, 4.5rem);
+    overflow: hidden;
+  }
+  .hero__inner {
+    display: grid;
+    gap: clamp(2rem, 1.4rem + 3vw, 3.5rem);
+    align-items: center;
+  }
+  .hero h1 {
+    max-width: 15ch;
+    margin-bottom: 1rem;
+  }
+  .hero .lead {
+    max-width: 54ch;
+    margin-bottom: 0.9rem;
+  }
+  .hero__support {
+    font-size: 0.88rem;
+    color: var(--ink-muted);
+    max-width: 52ch;
+    padding-left: 0.9rem;
+    border-left: 2px solid var(--teal-500);
+  }
+  .hero__points {
+    list-style: none;
+    margin: 2rem 0 0;
+    padding: 1.35rem 0 0;
+    border-top: 1px solid var(--line);
+    display: grid;
+    gap: 0.55rem;
+  }
+  .hero__points li {
+    font-size: 0.87rem;
+    color: var(--ink-soft);
+    margin: 0;
+  }
+  .hero__points strong {
+    font-family: var(--font-display-stack);
+    color: var(--navy-900);
+    margin-right: 0.4rem;
+  }
+
+  .hero__media {
+    position: relative;
+  }
+  .hero__media :global(img) {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    background: var(--surface-deep);
+  }
+  .hero__badge {
+    position: absolute;
+    left: -0.5rem;
+    bottom: 1.25rem;
+    background: var(--navy-900);
+    color: #fff;
+    padding: 0.7rem 1rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+    max-width: 15rem;
+  }
+  .hero__badge .mono {
+    display: block;
+    color: #6fbfb6;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 0.6rem;
+    margin-bottom: 0.2rem;
+  }
+  .hero__badge strong {
+    color: #fff;
+    font-family: var(--font-display-stack);
+    font-size: 0.87rem;
+    font-weight: 600;
+  }
+
+  /* --- Trust strip -------------------------------------------------------- */
+  .trust {
+    background: var(--navy-900);
+    color: #a9c0d2;
+  }
+  .trust__inner {
+    display: grid;
+    gap: 1px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    background: rgba(255, 255, 255, 0.1);
+    border-block: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .trust__item {
+    background: var(--navy-900);
+    padding: 1.5rem clamp(1rem, 0.8rem + 1vw, 1.75rem);
+  }
+  .trust__item .mono {
+    color: #4fc4b9;
+    letter-spacing: 0.16em;
+    font-size: 0.66rem;
+  }
+  .trust__item h2 {
+    color: #fff;
+    font-size: 1rem;
+    margin: 0.55rem 0 0.4rem;
+  }
+  .trust__item p {
+    font-size: 0.845rem;
+    line-height: 1.55;
+    margin: 0;
+    color: #9db4c7;
+  }
+
+  /* --- Size grid ---------------------------------------------------------- */
+  .size-grid {
+    display: grid;
+    gap: 1px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .size-grid li {
+    margin: 0;
+    background: var(--surface);
+  }
+  .size-grid a {
+    display: block;
+    padding: 1.5rem 1.35rem;
+    text-decoration: none;
+    height: 100%;
+    transition: background-color 0.15s ease;
+  }
+  .size-grid a:hover {
+    background: var(--surface-alt);
+  }
+  .size-grid__size {
+    display: block;
+    font-family: var(--font-display-stack);
+    font-size: 2.1rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    color: var(--teal-600);
+    line-height: 1;
+    margin-bottom: 0.6rem;
+  }
+  .size-grid__name {
+    display: block;
+    font-family: var(--font-display-stack);
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--navy-800);
+    margin-bottom: 0.3rem;
+  }
+  .size-grid__note {
+    display: block;
+    font-size: 0.79rem;
+    color: var(--ink-muted);
+    line-height: 1.45;
+  }
+
+  .section-note {
+    margin-top: 1.75rem;
+    font-size: 0.88rem;
+    color: var(--ink-muted);
+    max-width: 70ch;
+  }
+
+  /* --- Link grid ---------------------------------------------------------- */
+  .link-grid {
+    display: grid;
+    gap: 1px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .link-grid li {
+    margin: 0;
+    background: var(--surface);
+  }
+  .link-grid a {
+    display: block;
+    padding: 1.15rem 1.25rem;
+    height: 100%;
+    text-decoration: none;
+    transition: background-color 0.15s ease;
+  }
+  .link-grid a:hover {
+    background: var(--surface-alt);
+  }
+  .link-grid__title {
+    display: block;
+    font-family: var(--font-display-stack);
+    font-size: 0.94rem;
+    font-weight: 600;
+    color: var(--navy-800);
+    margin-bottom: 0.35rem;
+  }
+  .link-grid__note {
+    display: block;
+    font-size: 0.81rem;
+    color: var(--ink-muted);
+    line-height: 1.5;
+  }
+
+  /* --- Label band --------------------------------------------------------- */
+  .label-band {
+    display: grid;
+    gap: clamp(1.5rem, 1rem + 2.5vw, 3rem);
+    align-items: center;
+  }
+  .label-band__media :global(img) {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  .label-band__text h2 {
+    margin-bottom: 0.75rem;
+  }
+
+  /* --- Options ------------------------------------------------------------ */
+  .option-grid {
+    display: grid;
+    gap: 1px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .option-card {
+    background: var(--surface);
+    padding: 1.4rem;
+  }
+  .option-card h3 {
+    font-family: var(--font-mono-stack);
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    margin-bottom: 0.85rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .option-card h3 a {
+    color: var(--ink-muted);
+    text-decoration: none;
+  }
+  .option-card h3 a:hover {
+    color: var(--teal-600);
+  }
+  .option-card ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .option-card li {
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+    padding-left: 0.9rem;
+    position: relative;
+    margin-bottom: 0.4rem;
+  }
+  .option-card li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.66em;
+    width: 5px;
+    height: 1px;
+    background: var(--teal-500);
+  }
+
+  /* --- Materials ---------------------------------------------------------- */
+  .materials {
+    display: grid;
+    gap: clamp(1.75rem, 1.2rem + 2.5vw, 3rem);
+  }
+  .materials p {
+    color: #a9c0d2;
+  }
+  .materials__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    align-self: center;
+  }
+  .materials__list li {
+    padding: 0.9rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 0.88rem;
+    color: #b7cdde;
+    margin: 0;
+  }
+  .materials__list li:last-child {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+  .materials__list .mono {
+    display: block;
+    color: #4fc4b9;
+    text-transform: uppercase;
+    letter-spacing: 0.13em;
+    font-size: 0.63rem;
+    margin-bottom: 0.25rem;
+  }
+
+  /* --- Steps -------------------------------------------------------------- */
+  .steps {
+    display: grid;
+    gap: 1px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    counter-reset: none;
+  }
+  .steps li {
+    background: var(--surface);
+    padding: 1.5rem 1.35rem;
+    margin: 0;
+  }
+  .steps__n {
+    display: block;
+    color: var(--teal-600);
+    letter-spacing: 0.1em;
+    font-size: 0.78rem;
+    margin-bottom: 0.75rem;
+  }
+  .steps h3 {
+    font-size: 0.98rem;
+    margin-bottom: 0.45rem;
+  }
+  .steps p {
+    font-size: 0.845rem;
+    color: var(--ink-muted);
+    line-height: 1.55;
+    margin: 0;
+  }
+
+  /* --- Reasons ------------------------------------------------------------ */
+  .reason {
+    border-left: 2px solid var(--teal-500);
+    padding: 0.15rem 0 0.15rem 1.25rem;
+  }
+  .reason h3 {
+    font-size: 1.02rem;
+    margin-bottom: 0.5rem;
+  }
+  .reason p {
+    color: var(--ink-soft);
+    font-size: 0.92rem;
+    margin: 0;
+  }
+
+  /* --- Resources ---------------------------------------------------------- */
+  .resource-list {
+    display: grid;
+    gap: 1px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .resource-list li {
+    background: var(--surface);
+    padding: 1.35rem;
+    margin: 0;
+  }
+  .resource-list h3 {
+    font-size: 0.96rem;
+    margin-bottom: 0.45rem;
+  }
+  .resource-list h3 a {
+    color: var(--navy-800);
+    text-decoration: none;
+  }
+  .resource-list h3 a:hover {
+    color: var(--teal-600);
+    text-decoration: underline;
+  }
+  .resource-list p {
+    font-size: 0.845rem;
+    color: var(--ink-muted);
+    line-height: 1.55;
+    margin: 0;
+  }
+
+  .notice--spaced {
+    margin-top: 1.75rem;
+  }
+
+  .wrap--faq {
+    max-width: 860px;
+  }
+
+  @media (min-width: 900px) {
+    .hero__inner {
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    }
+    .label-band {
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    }
+    .materials {
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    }
+  }
+</style>

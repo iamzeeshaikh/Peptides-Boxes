@@ -1,0 +1,47 @@
+---
+export interface Props {
+  /** 'dark' for light backgrounds, 'light' for navy backgrounds. */
+  tone?: 'dark' | 'light';
+  class?: string;
+}
+const { tone = 'dark', class: className } = Astro.props;
+const wordColor = tone === 'light' ? '#ffffff' : '#08192c';
+const subColor = tone === 'light' ? '#7fc9c2' : '#0c7d75';
+const boxColor = tone === 'light' ? '#ffffff' : '#0e2740';
+---
+
+<svg
+  class={className}
+  width="208"
+  height="36"
+  viewBox="0 0 208 36"
+  role="img"
+  aria-label="Peptides Boxes"
+  focusable="false"
+>
+  <!-- Mark: a carton in isometric outline with a vial silhouette inside -->
+  <g fill="none" stroke={boxColor} stroke-width="1.7" stroke-linejoin="round">
+    <path d="M3.2 10.4 16 4.2l12.8 6.2v15.2L16 31.8 3.2 25.6Z" />
+    <path d="M3.2 10.4 16 16.6l12.8-6.2M16 16.6v15.2" stroke-opacity="0.45" />
+  </g>
+  <rect x="13.1" y="9.4" width="5.8" height="9.4" rx="1.1" fill={subColor} />
+  <rect x="14.3" y="6.9" width="3.4" height="2.4" rx="0.7" fill={subColor} />
+
+  <text
+    x="40"
+    y="17.2"
+    font-family="var(--font-display), Arial, sans-serif"
+    font-size="15.4"
+    font-weight="700"
+    letter-spacing="-0.3"
+    fill={wordColor}>PEPTIDES BOXES</text
+  >
+  <text
+    x="40.6"
+    y="28.4"
+    font-family="var(--font-mono), monospace"
+    font-size="7.1"
+    letter-spacing="1.55"
+    fill={subColor}>CUSTOM VIAL PACKAGING</text
+  >
+</svg>

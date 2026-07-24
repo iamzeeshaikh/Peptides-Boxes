@@ -1,0 +1,36 @@
+---
+import type { SpecRow } from '../data/types';
+
+export interface Props {
+  rows: SpecRow[];
+  caption: string;
+  heading?: string;
+  id?: string;
+}
+const { rows, caption, heading = 'Specifications', id = 'specifications' } = Astro.props;
+---
+
+<section class="spec-block" id={id}>
+  <h2>{heading}</h2>
+  <div class="table-scroll">
+    <table>
+      <caption>{caption}</caption>
+      <tbody>
+        {
+          rows.map((row) => (
+            <tr>
+              <th scope="row">{row.label}</th>
+              <td>{row.value}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<style>
+  .spec-block {
+    scroll-margin-top: 90px;
+  }
+</style>

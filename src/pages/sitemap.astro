@@ -1,0 +1,164 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import PageHero from '../components/PageHero.astro';
+import { categories } from '../data/categories';
+import { getProduct } from '../data/products';
+import { locations } from '../data/locations';
+import { coreRoutes, policyRoutes } from '../data/routes';
+import { breadcrumbSchema, graph, organizationSchema, webPageSchema } from '../lib/schema';
+
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Site Map', path: '/sitemap/' },
+];
+
+const posts = (await getCollection('blog')).sort((a, b) => a.data.title.localeCompare(b.data.title));
+
+const mainPages = coreRoutes.filter(
+  (route) => !['/sitemap/', '/blog/', '/locations/'].includes(route.path),
+);
+
+const jsonLd = graph([
+  organizationSchema(),
+  webPageSchema({
+    path: '/sitemap/',
+    name: 'Site map',
+    description: 'Every page on peptidesboxes.com, grouped by section.',
+  }),
+  breadcrumbSchema(crumbs),
+]);
+---
+
+<BaseLayout
+  title="Site Map — Every Page | Peptides Boxes"
+  description="Every page on the Peptides Boxes site, grouped by section — products, categories, guides, service areas and policies."
+  path="/sitemap/"
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs crumbs={crumbs} />
+  <PageHero
+    eyebrow="Index"
+    title="Site map"
+    lead={[
+      'Every page on this site, grouped by section. The XML version for search engines is at /sitemap.xml.',
+    ]}
+  />
+
+  <section class="section">
+    <div class="wrap sitemap-grid">
+      <nav aria-labelledby="sm-main">
+        <h2 id="sm-main">Main pages</h2>
+        <ul>
+          {
+            mainPages.map((route) => (
+              <li>
+                <a href={route.path}>{route.title}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+
+      {
+        categories.map((category) => (
+          <nav aria-labelledby={`sm-${category.slug}`}>
+            <h2 id={`sm-${category.slug}`}>
+              <a href={category.path}>{category.name}</a>
+            </h2>
+            <ul>
+              {category.products.map((slug) => {
+                const product = getProduct(slug);
+                return (
+                  <li>
+                    <a href={product.path}>{product.name}</a>
+                  </li>
+                );
+              })}
+            </ul>
+          </nav>
+        ))
+      }
+
+      <nav aria-labelledby="sm-blog">
+        <h2 id="sm-blog"><a href="/blog/">Guides</a></h2>
+        <ul>
+          {
+            posts.map((post) => (
+              <li>
+                <a href={`/blog/${post.id}/`}>{post.data.title}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+
+      <nav aria-labelledby="sm-locations">
+        <h2 id="sm-locations"><a href="/locations/">Service areas</a></h2>
+        <ul>
+          {
+            locations.map((location) => (
+              <li>
+                <a href={location.path}>{location.state}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+
+      <nav aria-labelledby="sm-policies">
+        <h2 id="sm-policies">Policies</h2>
+        <ul>
+          {
+            policyRoutes.map((route) => (
+              <li>
+                <a href={route.path}>{route.title}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .sitemap-grid {
+    display: grid;
+    gap: 2.25rem clamp(1.5rem, 1rem + 2vw, 3rem);
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  }
+  .sitemap-grid h2 {
+    font-size: 0.94rem;
+    padding-bottom: 0.6rem;
+    margin-bottom: 0.85rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .sitemap-grid h2 a {
+    color: var(--navy-900);
+    text-decoration: none;
+  }
+  .sitemap-grid h2 a:hover {
+    color: var(--teal-600);
+    text-decoration: underline;
+  }
+  .sitemap-grid ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .sitemap-grid li {
+    margin-bottom: 0.4rem;
+  }
+  .sitemap-grid a {
+    font-size: 0.87rem;
+    color: var(--navy-700);
+    text-decoration: none;
+    line-height: 1.45;
+  }
+  .sitemap-grid ul a:hover {
+    color: var(--teal-600);
+    text-decoration: underline;
+  }
+</style>

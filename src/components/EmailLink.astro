@@ -1,0 +1,66 @@
+---
+import type { ContactChannel } from '../config/site';
+
+export interface Props {
+  channel: ContactChannel;
+  /** Optional visible text; defaults to the assembled address. */
+  label?: string;
+  class?: string;
+}
+
+const { channel, label, class: className } = Astro.props;
+---
+
+{/*
+  The address is never written into the HTML as a mailto: target. The parts are
+  held in data attributes and assembled on first interaction, which defeats the
+  common scrapers without hiding the address from people. A noscript fallback
+  shows a human-readable form.
+*/}
+<span
+  class:list={['email-link', className]}
+  data-email-user={channel.user}
+  data-email-domain={channel.domain}
+  data-email-label={label ?? ''}
+>
+  <button type="button" class="email-link__button" data-email-reveal>
+    {label ?? `${channel.user} [at] ${channel.domain}`}
+  </button>
+  <noscript>{channel.user} [at] {channel.domain}</noscript>
+</span>
+
+<style>
+  .email-link__button {
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    color: var(--blue-600);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+    cursor: pointer;
+    text-align: left;
+  }
+  .email-link__button:hover {
+    color: var(--teal-600);
+  }
+  .email-link :global(a) {
+    word-break: break-word;
+  }
+</style>
+
+<script>
+  // Replace each button with a real mailto link once the page is interactive.
+  for (const holder of document.querySelectorAll<HTMLElement>('.email-link')) {
+    const user = holder.dataset.emailUser;
+    const domain = holder.dataset.emailDomain;
+    const button = holder.querySelector<HTMLButtonElement>('[data-email-reveal]');
+    if (!user || !domain || !button) continue;
+
+    const address = `${user}@${domain}`;
+    const link = document.createElement('a');
+    link.href = `mailto:${address}`;
+    link.textContent = holder.dataset.emailLabel || address;
+    button.replaceWith(link);
+  }
+</script>

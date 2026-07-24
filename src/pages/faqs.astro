@@ -1,0 +1,129 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import PageHero from '../components/PageHero.astro';
+import FaqList from '../components/FaqList.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { faqGroups } from '../data/faqs';
+import { breadcrumbSchema, faqSchema, graph, organizationSchema, webPageSchema } from '../lib/schema';
+
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'FAQs', path: '/faqs/' },
+];
+
+const allFaqs = faqGroups.flatMap((group) => group.faqs);
+
+const jsonLd = graph([
+  organizationSchema(),
+  webPageSchema({
+    path: '/faqs/',
+    name: 'Frequently asked questions',
+    description:
+      'Questions about specifying, proofing, producing and receiving custom peptide vial packaging.',
+  }),
+  breadcrumbSchema(crumbs),
+  faqSchema(allFaqs),
+]);
+---
+
+<BaseLayout
+  title="Frequently Asked Questions | Peptides Boxes"
+  description="Answers on specifying packaging, preparing artwork, production and quality checks, and exactly what Peptides Boxes does and does not supply."
+  path="/faqs/"
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs crumbs={crumbs} />
+  <PageHero
+    eyebrow="Answers"
+    title="Frequently asked questions"
+    lead={[
+      'These questions come up once a job is under way — how to specify it, what we need in a file, how it is checked, and where responsibility sits.',
+      'If you are earlier than that and still deciding whether to enquire at all, the questions on the homepage cover that ground instead.',
+    ]}
+  >
+    <nav class="faq-nav" aria-label="FAQ sections">
+      <ul>
+        {
+          faqGroups.map((group) => (
+            <li>
+              <a href={`#${group.id}`}>{group.title}</a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </PageHero>
+
+  <section class="section">
+    <div class="wrap faq-body">
+      {
+        faqGroups.map((group) => (
+          <FaqList faqs={group.faqs} heading={group.title} intro={group.intro} id={group.id} />
+        ))
+      }
+
+      <div class="notice">
+        <p>
+          <strong>Not answered here?</strong> Product-specific questions are answered on each product
+          page — every one carries its own set covering that format's particular problems. Start from
+          <a data-ctx href="/products/">the full catalogue</a> or send us the question directly.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <CtaBand
+    heading="Ask us something specific"
+    body="Most questions are quicker to answer with the vial in front of us. Send the details and we will reply with a specification rather than a generality."
+    button="Ask a question"
+    secondaryLabel="Read the guides"
+    secondaryHref="/blog/"
+  />
+</BaseLayout>
+
+<style>
+  .faq-nav {
+    margin-top: 1.75rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+  }
+  .faq-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.75rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .faq-nav li {
+    margin: 0;
+  }
+  .faq-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 38px;
+    padding: 0.35rem 0.85rem;
+    font-size: 0.83rem;
+    font-weight: 500;
+    color: var(--navy-700);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 100px;
+    text-decoration: none;
+  }
+  .faq-nav a:hover {
+    border-color: var(--teal-500);
+    color: var(--teal-600);
+  }
+
+  .faq-body {
+    max-width: 820px;
+  }
+  .faq-body > :global(section + section) {
+    margin-top: 3.25rem;
+  }
+  .faq-body .notice {
+    margin-top: 3rem;
+  }
+</style>

@@ -1,0 +1,176 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import PageHero from '../../components/PageHero.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { categories } from '../../data/categories';
+import { getProduct, products } from '../../data/products';
+import {
+  breadcrumbSchema,
+  collectionPageSchema,
+  graph,
+  organizationSchema,
+} from '../../lib/schema';
+
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Products', path: '/products/' },
+];
+
+const jsonLd = graph([
+  organizationSchema(),
+  collectionPageSchema({
+    path: '/products/',
+    name: 'All packaging products',
+    description:
+      'Every custom peptide packaging format we produce — vial cartons, kit boxes, box styles, inserts, compound-specific formats and vial labels.',
+    items: products.map((product) => ({ name: product.name, path: product.path })),
+  }),
+  breadcrumbSchema(crumbs),
+]);
+
+let cardIndex = 0;
+---
+
+<BaseLayout
+  title="All Packaging Products | Peptides Boxes"
+  description="Every custom peptide packaging format we make — vial cartons, kit boxes, rigid and folding structures, inserts, shipping outers and vial labels."
+  path="/products/"
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs crumbs={crumbs} />
+  <PageHero
+    eyebrow="Full catalogue"
+    title="Everything we make"
+    lead={[
+      'Twenty-eight made-to-order packaging formats, grouped by the decision each one answers: vial size, capacity, construction, protection, application and labelling.',
+      'Nothing here is a stock item. Every carton, cavity and label is cut to the vial you send us, which is why there are no prices on this page — the specification comes first.',
+    ]}
+  >
+    <nav class="catalogue-nav" aria-label="Product categories">
+      <ul>
+        {
+          categories.map((category) => (
+            <li>
+              <a href={`#${category.slug}`}>{category.navLabel}</a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </PageHero>
+
+  {
+    categories.map((category, index) => (
+      <section
+        class:list={['section', index % 2 === 1 && 'section--alt']}
+        id={category.slug}
+      >
+        <div class="wrap">
+          <div class="section-head catalogue-head">
+            <div>
+              <span class="eyebrow">{`0${index + 1}`}</span>
+              <h2>
+                <a href={category.path}>{category.name}</a>
+              </h2>
+              <p>{category.summary}</p>
+            </div>
+            <a class="btn btn--outline" href={category.path}>
+              Selection guide
+            </a>
+          </div>
+          <div class="grid grid--3">
+            {category.products.map((slug) => {
+              const product = getProduct(slug);
+              const eager = cardIndex++ < 3;
+              return <ProductCard product={product} eager={eager} />;
+            })}
+          </div>
+        </div>
+      </section>
+    ))
+  }
+
+  <CtaBand
+    heading="Not sure which of these you need?"
+    body="Send the vial, the count and how the pack travels. We will point you at the right two or three pages and quote them side by side."
+    button="Request a quote"
+    secondaryLabel="Read the ordering process"
+    secondaryHref="/how-to-order/"
+  />
+</BaseLayout>
+
+<style>
+  .catalogue-nav {
+    margin-top: 1.75rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+  }
+  .catalogue-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.75rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .catalogue-nav li {
+    margin: 0;
+  }
+  .catalogue-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 38px;
+    padding: 0.35rem 0.85rem;
+    font-size: 0.83rem;
+    font-weight: 500;
+    color: var(--navy-700);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 100px;
+    text-decoration: none;
+  }
+  .catalogue-nav a:hover {
+    border-color: var(--teal-500);
+    color: var(--teal-600);
+  }
+
+  .catalogue-head {
+    display: grid;
+    gap: 1.25rem;
+    align-items: end;
+    max-width: none;
+    scroll-margin-top: 90px;
+  }
+  .catalogue-head h2 {
+    margin-bottom: 0.5rem;
+  }
+  .catalogue-head h2 a {
+    color: var(--navy-900);
+    text-decoration: none;
+  }
+  .catalogue-head h2 a:hover {
+    color: var(--teal-600);
+    text-decoration: underline;
+  }
+  .catalogue-head p {
+    max-width: 62ch;
+  }
+  .catalogue-head .btn {
+    justify-self: start;
+    white-space: nowrap;
+  }
+  section[id] {
+    scroll-margin-top: 80px;
+  }
+
+  @media (min-width: 800px) {
+    .catalogue-head {
+      grid-template-columns: minmax(0, 1fr) auto;
+    }
+    .catalogue-head .btn {
+      justify-self: end;
+    }
+  }
+</style>

@@ -1,0 +1,596 @@
+---
+import { mainNav } from '../data/nav';
+import BrandMark from './BrandMark.astro';
+
+const currentPath = Astro.url.pathname;
+
+function isCurrent(href: string): boolean {
+  if (href === '/') return currentPath === '/';
+  return currentPath === href || currentPath.startsWith(href);
+}
+---
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="Peptides Boxes — home">
+      <BrandMark />
+    </a>
+
+    <nav class="primary-nav" aria-label="Primary">
+      <ul class="primary-nav__list">
+        {
+          mainNav.map((item, index) =>
+            item.panel ? (
+              <li class="primary-nav__item has-panel" data-nav-item>
+                <button
+                  type="button"
+                  class="primary-nav__trigger"
+                  aria-expanded="false"
+                  aria-controls={`nav-panel-${index}`}
+                  data-nav-trigger
+                  aria-current={isCurrent(item.href) ? 'true' : undefined}
+                >
+                  {item.label}
+                  <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true" focusable="false">
+                    <path
+                      d="M1 1.4 5 5.4 9 1.4"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </button>
+
+                <div
+                  class={`nav-panel nav-panel--${item.panel.kind}`}
+                  id={`nav-panel-${index}`}
+                  data-nav-panel
+                  hidden
+                >
+                  <div class="wrap nav-panel__inner">
+                    <div class="nav-panel__groups">
+                      {item.panel.groups.map((group) => (
+                        <div class="nav-panel__group">
+                          <a class="nav-panel__group-title" href={group.href}>
+                            {group.label}
+                          </a>
+                          <ul>
+                            {group.links.map((link) => (
+                              <li>
+                                <a href={link.href}>
+                                  <span class="nav-panel__label">{link.label}</span>
+                                  {link.note && <span class="nav-panel__note">{link.note}</span>}
+                                </a>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      ))}
+                    </div>
+
+                    {item.panel.feature && (
+                      <aside class="nav-panel__feature">
+                        <h3>{item.panel.feature.title}</h3>
+                        <p>{item.panel.feature.body}</p>
+                        <a class="btn btn--primary" href={item.panel.feature.href}>
+                          {item.panel.feature.cta}
+                        </a>
+                      </aside>
+                    )}
+                  </div>
+                </div>
+              </li>
+            ) : (
+              <li class="primary-nav__item">
+                <a
+                  class="primary-nav__link"
+                  href={item.href}
+                  aria-current={isCurrent(item.href) ? 'page' : undefined}
+                >
+                  {item.label}
+                </a>
+              </li>
+            ),
+          )
+        }
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn--primary header-quote" href="/request-a-quote/">Request a Quote</a>
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        data-mobile-toggle
+      >
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobile-nav" hidden data-mobile-nav>
+    <div class="wrap">
+      <nav aria-label="Mobile">
+        <ul class="mobile-nav__list">
+          {
+            mainNav.map((item) =>
+              item.panel ? (
+                <li>
+                  <details class="mobile-nav__group">
+                    <summary>{item.label}</summary>
+                    <div class="mobile-nav__panel">
+                      {item.panel.groups.map((group) => (
+                        <div>
+                          <a class="mobile-nav__group-title" href={group.href}>
+                            {group.label}
+                          </a>
+                          <ul>
+                            {group.links.map((link) => (
+                              <li>
+                                <a href={link.href}>{link.label}</a>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      ))}
+                    </div>
+                  </details>
+                </li>
+              ) : (
+                <li>
+                  <a class="mobile-nav__link" href={item.href}>
+                    {item.label}
+                  </a>
+                </li>
+              ),
+            )
+          }
+        </ul>
+      </nav>
+      <a class="btn btn--primary mobile-nav__cta" href="/request-a-quote/">Request a Quote</a>
+    </div>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .header-inner {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.75rem, 2vw, 2rem);
+    min-height: 72px;
+  }
+
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    text-decoration: none;
+    padding: 0.25rem 0;
+  }
+  .brand :global(svg) {
+    width: clamp(158px, 15vw, 208px);
+    height: auto;
+  }
+
+  /* --- Desktop nav ------------------------------------------------------ */
+
+  .primary-nav {
+    margin-left: auto;
+  }
+  .primary-nav__list {
+    display: flex;
+    align-items: center;
+    gap: 0.15rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .primary-nav__item {
+    margin: 0;
+    position: relative;
+  }
+
+  .primary-nav__trigger,
+  .primary-nav__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.65rem 0.7rem;
+    font-family: var(--font-display-stack);
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--navy-800);
+    background: none;
+    border: 0;
+    border-radius: var(--radius);
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.14s ease, background-color 0.14s ease;
+  }
+  .primary-nav__trigger:hover,
+  .primary-nav__link:hover,
+  .primary-nav__trigger[aria-expanded='true'] {
+    color: var(--teal-600);
+    background: var(--surface-alt);
+  }
+  .primary-nav__link[aria-current='page'] {
+    color: var(--teal-600);
+    box-shadow: inset 0 -2px 0 var(--teal-500);
+  }
+  .primary-nav__trigger svg {
+    transition: transform 0.16s ease;
+  }
+  .primary-nav__trigger[aria-expanded='true'] svg {
+    transform: rotate(180deg);
+  }
+
+  /* --- Panels ----------------------------------------------------------- */
+
+  .nav-panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    box-shadow: var(--shadow-md);
+    /* Never taller than the window on a short viewport. */
+    max-height: calc(100dvh - 112px);
+    overflow-y: auto;
+  }
+  .nav-panel--mega {
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: auto;
+  }
+  .nav-panel__inner {
+    display: grid;
+    gap: 2rem;
+    padding-block: 1.9rem 2.2rem;
+  }
+  .nav-panel--mega .nav-panel__inner {
+    grid-template-columns: minmax(0, 1fr) 260px;
+  }
+  .nav-panel--list {
+    position: absolute;
+    left: auto;
+    right: 0;
+    width: max-content;
+    min-width: 300px;
+    max-width: 420px;
+  }
+  .nav-panel--list .nav-panel__inner {
+    padding: 1.25rem 1.5rem;
+    max-width: none;
+  }
+
+  .nav-panel__groups {
+    display: grid;
+    gap: 1.25rem 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+    align-content: start;
+  }
+  .nav-panel--list .nav-panel__groups {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-panel__group-title {
+    display: block;
+    font-family: var(--font-mono-stack);
+    font-size: 0.68rem;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    text-decoration: none;
+    padding-bottom: 0.55rem;
+    margin-bottom: 0.6rem;
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .nav-panel__group-title:hover {
+    color: var(--teal-600);
+  }
+
+  .nav-panel__group ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .nav-panel__group li {
+    margin: 0;
+  }
+  .nav-panel__group li a {
+    display: block;
+    padding: 0.33rem 0.5rem 0.33rem 0;
+    text-decoration: none;
+    border-radius: var(--radius);
+  }
+  .nav-panel__group li a:hover .nav-panel__label {
+    color: var(--teal-600);
+  }
+  .nav-panel__label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--navy-800);
+    line-height: 1.35;
+  }
+  .nav-panel__note {
+    display: block;
+    font-size: 0.74rem;
+    color: var(--ink-muted);
+    line-height: 1.35;
+  }
+
+  .nav-panel__feature {
+    background: var(--surface-alt);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+    align-self: start;
+  }
+  .nav-panel__feature h3 {
+    font-size: 0.98rem;
+    margin-bottom: 0.5rem;
+  }
+  .nav-panel__feature p {
+    font-size: 0.83rem;
+    color: var(--ink-soft);
+    margin-bottom: 1rem;
+  }
+  .nav-panel__feature .btn {
+    width: 100%;
+    min-height: 40px;
+    font-size: 0.85rem;
+  }
+
+  /* --- Actions ---------------------------------------------------------- */
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex-shrink: 0;
+  }
+  .header-quote {
+    min-height: 42px;
+    padding-inline: 1.1rem;
+    font-size: 0.875rem;
+  }
+
+  .nav-toggle {
+    display: none;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 44px;
+    padding: 0.5rem 0.75rem;
+    background: none;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    font-family: var(--font-display-stack);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--navy-800);
+    cursor: pointer;
+  }
+  .nav-toggle__bars {
+    display: grid;
+    gap: 3px;
+    width: 17px;
+  }
+  .nav-toggle__bars span {
+    display: block;
+    height: 2px;
+    background: currentColor;
+    border-radius: 1px;
+  }
+
+  /* --- Mobile ----------------------------------------------------------- */
+
+  .mobile-nav {
+    border-top: 1px solid var(--line);
+    background: var(--surface);
+    max-height: calc(100dvh - 110px);
+    overflow-y: auto;
+    padding-block: 1rem 1.75rem;
+  }
+  .mobile-nav__list {
+    list-style: none;
+    margin: 0 0 1.25rem;
+    padding: 0;
+  }
+  .mobile-nav__list > li {
+    margin: 0;
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .mobile-nav__link,
+  .mobile-nav__group > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.9rem 0.25rem;
+    font-family: var(--font-display-stack);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--navy-800);
+    text-decoration: none;
+    cursor: pointer;
+    list-style: none;
+  }
+  .mobile-nav__group > summary::-webkit-details-marker {
+    display: none;
+  }
+  .mobile-nav__group > summary::after {
+    content: '+';
+    font-family: var(--font-mono-stack);
+    font-size: 1.2rem;
+    color: var(--teal-600);
+    line-height: 1;
+  }
+  .mobile-nav__group[open] > summary::after {
+    content: '\2212';
+  }
+  .mobile-nav__panel {
+    padding: 0 0 1rem 0.25rem;
+    display: grid;
+    gap: 1.1rem;
+  }
+  .mobile-nav__group-title {
+    display: block;
+    font-family: var(--font-mono-stack);
+    font-size: 0.68rem;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    text-decoration: none;
+    margin-bottom: 0.45rem;
+  }
+  .mobile-nav__panel ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .mobile-nav__panel li {
+    margin: 0;
+  }
+  .mobile-nav__panel li a {
+    display: block;
+    padding: 0.5rem 0;
+    font-size: 0.92rem;
+    color: var(--navy-700);
+    text-decoration: none;
+    min-height: 40px;
+  }
+  .mobile-nav__cta {
+    width: 100%;
+  }
+
+  @media (max-width: 1080px) {
+    .primary-nav,
+    .header-quote {
+      display: none;
+    }
+    .nav-toggle {
+      display: inline-flex;
+    }
+    .header-actions {
+      margin-left: auto;
+    }
+  }
+  @media (min-width: 1081px) {
+    .mobile-nav {
+      display: none !important;
+    }
+  }
+</style>
+
+<script>
+  // Header navigation: one disclosure controller for the desktop panels and
+  // one for the mobile drawer. No framework, no hydration.
+  const items = Array.from(document.querySelectorAll<HTMLElement>('[data-nav-item]'));
+
+  function closePanel(item: HTMLElement) {
+    const trigger = item.querySelector<HTMLButtonElement>('[data-nav-trigger]');
+    const panel = item.querySelector<HTMLElement>('[data-nav-panel]');
+    if (!trigger || !panel) return;
+    trigger.setAttribute('aria-expanded', 'false');
+    panel.hidden = true;
+  }
+
+  function closeAll(except?: HTMLElement) {
+    for (const item of items) if (item !== except) closePanel(item);
+  }
+
+  for (const item of items) {
+    const trigger = item.querySelector<HTMLButtonElement>('[data-nav-trigger]');
+    const panel = item.querySelector<HTMLElement>('[data-nav-panel]');
+    if (!trigger || !panel) continue;
+
+    const open = () => {
+      closeAll(item);
+      trigger.setAttribute('aria-expanded', 'true');
+      panel.hidden = false;
+    };
+
+    // Set when hover opened the panel, so the click that usually follows a
+    // hover does not immediately toggle it shut again.
+    let openedByHover = false;
+
+    trigger.addEventListener('click', () => {
+      if (openedByHover) {
+        openedByHover = false;
+        return;
+      }
+      if (trigger.getAttribute('aria-expanded') === 'true') closePanel(item);
+      else open();
+    });
+
+    // Pointer users get hover-to-open; aria-expanded stays in sync.
+    if (window.matchMedia('(hover: hover) and (min-width: 1081px)').matches) {
+      let closeTimer: number | undefined;
+      const cancelClose = () => window.clearTimeout(closeTimer);
+      const scheduleClose = () => {
+        cancelClose();
+        closeTimer = window.setTimeout(() => {
+          closePanel(item);
+          openedByHover = false;
+        }, 180);
+      };
+      item.addEventListener('pointerenter', () => {
+        cancelClose();
+        if (trigger.getAttribute('aria-expanded') !== 'true') {
+          open();
+          openedByHover = true;
+        }
+      });
+      item.addEventListener('pointerleave', scheduleClose);
+      panel.addEventListener('pointerenter', cancelClose);
+    }
+
+    item.addEventListener('focusout', (event) => {
+      const next = event.relatedTarget as Node | null;
+      if (!next || !item.contains(next)) closePanel(item);
+    });
+  }
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    const openItem = items.find(
+      (item) =>
+        item.querySelector('[data-nav-trigger]')?.getAttribute('aria-expanded') === 'true',
+    );
+    if (openItem) {
+      closePanel(openItem);
+      openItem.querySelector<HTMLButtonElement>('[data-nav-trigger]')?.focus();
+    }
+  });
+
+  document.addEventListener('click', (event) => {
+    const target = event.target as Node;
+    if (!items.some((item) => item.contains(target))) closeAll();
+  });
+
+  const mobileToggle = document.querySelector<HTMLButtonElement>('[data-mobile-toggle]');
+  const mobileNav = document.querySelector<HTMLElement>('[data-mobile-nav]');
+  if (mobileToggle && mobileNav) {
+    mobileToggle.addEventListener('click', () => {
+      const isOpen = mobileToggle.getAttribute('aria-expanded') === 'true';
+      mobileToggle.setAttribute('aria-expanded', String(!isOpen));
+      mobileNav.hidden = isOpen;
+    });
+  }
+</script>
