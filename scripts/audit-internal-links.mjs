@@ -14,7 +14,7 @@ import { listPages, links, FAIL, OK, WARN } from './lib/html.mjs';
  * any hard failure.
  */
 
-const SITE = 'https://www.peptidesboxes.com';
+const SITE = 'https://peptidesboxes.com';
 
 const GENERIC_ANCHORS = [
   'click here',

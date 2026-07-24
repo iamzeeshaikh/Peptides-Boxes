@@ -37,8 +37,8 @@ export interface ContactChannel {
 export const site = {
   name: 'Peptides Boxes',
   legalName: 'Peptides Boxes',
-  /** Canonical origin. www is the canonical host, always https, no trailing slash here. */
-  url: 'https://www.peptidesboxes.com',
+  /** Canonical origin. No www, always https, no trailing slash here. */
+  url: 'https://peptidesboxes.com',
   locale: 'en-US',
   language: 'en',
   countryCode: 'US',

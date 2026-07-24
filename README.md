@@ -279,7 +279,7 @@ vercel --prod
 
 `vercel.json` handles:
 
-- `peptidesboxes.com` → `www.peptidesboxes.com` (301, www is canonical)
+- `www.peptidesboxes.com` → `peptidesboxes.com` (301, non-www is canonical)
 - Trailing-slash enforcement
 - Legacy path redirects (`/faq`, `/shop`, `/quote`, `/sitemap-index.xml`, …)
 - Security headers and long-lived cache headers for hashed assets

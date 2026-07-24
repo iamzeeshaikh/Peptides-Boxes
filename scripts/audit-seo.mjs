@@ -26,7 +26,7 @@ import { join } from 'node:path';
  * what was actually built.
  */
 
-const SITE = 'https://www.peptidesboxes.com';
+const SITE = 'https://peptidesboxes.com';
 const TITLE_MIN = 30;
 const TITLE_MAX = 65;
 const DESC_MIN = 110;
@@ -74,6 +74,7 @@ for (const page of pages) {
     errors.push(`${route} — no canonical link`);
   } else {
     if (!canonicalUrl.startsWith(SITE)) errors.push(`${route} — canonical is not on ${SITE}: ${canonicalUrl}`);
+    if (/\/\/www\./.test(canonicalUrl)) errors.push(`${route} — canonical uses www (site is non-www): ${canonicalUrl}`);
     if (!canonicalUrl.endsWith('/')) errors.push(`${route} — canonical has no trailing slash: ${canonicalUrl}`);
     if (!is404) {
       const expected = `${SITE}${route}`;
