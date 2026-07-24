@@ -4,6 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import ProductCard from '../components/ProductCard.astro';
 import FaqList from '../components/FaqList.astro';
 import CtaBand from '../components/CtaBand.astro';
+import QuoteForm from '../components/QuoteForm.astro';
 import { getProduct, products } from '../data/products';
 import { homepageFaqs } from '../data/faqs';
 import { productImage } from '../lib/images';
@@ -561,12 +562,33 @@ const ogImage = new URL(heroImage.src, site.url).toString();
     </div>
   </section>
 
+  <!-- Full quote form -->
+  <section class="section section--alt" id="quote">
+    <div class="wrap home-quote">
+      <div class="home-quote__intro">
+        <span class="eyebrow">Request a quote</span>
+        <h2>Send us a vial and get a specification</h2>
+        <p class="lead">
+          Fill in what you know — the vial, the count and roughly how many you need is enough to
+          start. You will get a structure, an insert recommendation, a board grade and a price.
+        </p>
+        <ul class="home-quote__points">
+          <li><strong>No obligation.</strong> A quote is a starting point, not a commitment.</li>
+          <li><strong>Empty packaging only.</strong> We never supply vials or vial contents.</li>
+          <li><strong>Fast reply.</strong> We come back with questions if anything is unclear.</li>
+        </ul>
+      </div>
+      <QuoteForm id="home-quote-form" />
+    </div>
+  </section>
+
   <CtaBand
-    heading="Send us a vial and we will send you a specification"
-    body="Tell us the vial, the count and whether the box ships on its own. You will get a structure, an insert recommendation, a board grade and a price — plus an honest view on anything you are over-specifying."
-    button="Request a quote"
-    secondaryLabel="Talk to us first"
-    secondaryHref="/contact/"
+    heading="Prefer to talk it through first?"
+    body="If your project is unusual — odd vial geometry, a mixed-component kit, a pack that has been failing in transit — a short conversation is often quicker than a form."
+    button="Contact us"
+    href="/contact/"
+    secondaryLabel="Browse all products"
+    secondaryHref="/products/"
   />
 </BaseLayout>
 
@@ -988,6 +1010,49 @@ const ogImage = new URL(heroImage.src, site.url).toString();
 
   .wrap--faq {
     max-width: 860px;
+  }
+
+  /* --- Homepage quote form ----------------------------------------------- */
+  .home-quote {
+    display: grid;
+    gap: clamp(1.75rem, 1.2rem + 2.5vw, 3.5rem);
+    align-items: start;
+  }
+  .home-quote__intro h2 {
+    margin-bottom: 0.75rem;
+  }
+  .home-quote__points {
+    list-style: none;
+    margin: 1.75rem 0 0;
+    padding: 1.35rem 0 0;
+    border-top: 1px solid var(--line);
+    display: grid;
+    gap: 0.6rem;
+  }
+  .home-quote__points li {
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+    margin: 0;
+    padding-left: 1.1rem;
+    position: relative;
+  }
+  .home-quote__points li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 6px;
+    height: 1px;
+    background: var(--teal-500);
+  }
+  @media (min-width: 900px) {
+    .home-quote {
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    }
+    .home-quote__intro {
+      position: sticky;
+      top: 96px;
+    }
   }
 
   @media (min-width: 900px) {

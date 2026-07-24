@@ -9,6 +9,7 @@ import RelatedLinks from '../components/RelatedLinks.astro';
 import CtaBand from '../components/CtaBand.astro';
 import ProductCard from '../components/ProductCard.astro';
 import RichText from '../components/RichText.astro';
+import QuoteFormShort from '../components/QuoteFormShort.astro';
 import { products, getProduct } from '../data/products';
 import { categories, getCategory } from '../data/categories';
 import type { Category, Product } from '../data/types';
@@ -100,19 +101,6 @@ const jsonLd = product
       faqSchema(category!.faqs),
     ]);
 
-const jumpLinks = product
-  ? [
-      ...product.sections.slice(0, 6).map((section) => ({
-        label: section.heading,
-        href: `#${section.heading
-          .toLowerCase()
-          .replace(/[^a-z0-9]+/g, '-')
-          .replace(/^-|-$/g, '')}`,
-      })),
-      { label: 'Specifications', href: '#specifications' },
-      { label: 'FAQs', href: '#faqs' },
-    ]
-  : [];
 ---
 
 <BaseLayout
@@ -194,27 +182,15 @@ const jumpLinks = product
             </article>
 
             <aside class="product-body__aside">
-              <div class="aside-card">
-                <h2>On this page</h2>
-                <ul class="jump-links">
-                  {jumpLinks.map((link) => (
-                    <li>
-                      <a href={link.href}>{link.label}</a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <div class="aside-card aside-card--cta">
-                <h2>{product.cta.heading}</h2>
-                <p>{product.cta.body}</p>
-                <a class="btn btn--primary" href="/request-a-quote/">
-                  {product.cta.button}
-                </a>
-                <p class="aside-card__note">
-                  We supply empty packaging only. No vials or vial contents are included.
-                </p>
-              </div>
+              <QuoteFormShort
+                sourcePage={product.name}
+                id="product-quote"
+                heading={product.cta.button}
+                intro="Send your vial, count and quantity and we will reply with a specification and price."
+              />
+              <p class="aside-note">
+                We supply empty packaging only — no vials or vial contents are included.
+              </p>
             </aside>
           </div>
         </div>
@@ -268,10 +244,28 @@ const jumpLinks = product
           </div>
         </section>
 
+        <section class="section section--alt">
+          <div class="wrap enquiry-band">
+            <div class="enquiry-band__text">
+              <h2>{category.cta.heading}</h2>
+              <p>{category.cta.body}</p>
+              <p class="enquiry-band__note">
+                We supply empty packaging only — no vials or vial contents are included.
+              </p>
+            </div>
+            <QuoteFormShort
+              sourcePage={category.name}
+              id="category-quote"
+              heading={category.cta.button}
+              intro="Tell us the vial, the count and the quantity and we will reply with a specification and price."
+            />
+          </div>
+        </section>
+
         <CtaBand
-          heading={category.cta.heading}
-          body={category.cta.body}
-          button={category.cta.button}
+          heading="Prefer the detailed form?"
+          body="The full quote form captures material, printing, finishing and shipping preferences in one go."
+          button="Open the full quote form"
           secondaryLabel="See all products"
           secondaryHref="/products/"
         />
@@ -334,6 +328,39 @@ const jumpLinks = product
     font-weight: 500;
     color: var(--navy-800);
     line-height: 1.45;
+  }
+
+  .aside-note {
+    font-size: 0.74rem;
+    color: var(--ink-muted);
+    line-height: 1.5;
+    margin: 0.9rem 0 0;
+    padding: 0 0.25rem;
+  }
+
+  /* --- Category enquiry band --------------------------------------------- */
+  .enquiry-band {
+    display: grid;
+    gap: clamp(1.5rem, 1rem + 2vw, 3rem);
+    align-items: start;
+  }
+  .enquiry-band__text h2 {
+    margin-bottom: 0.6rem;
+  }
+  .enquiry-band__text p {
+    color: var(--ink-soft);
+  }
+  .enquiry-band__note {
+    font-size: 0.82rem;
+    color: var(--ink-muted);
+    border-left: 2px solid var(--teal-500);
+    padding-left: 0.85rem;
+    margin-top: 1rem;
+  }
+  @media (min-width: 900px) {
+    .enquiry-band {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+    }
   }
 
   /* --- Product body ------------------------------------------------------ */

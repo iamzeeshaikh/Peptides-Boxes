@@ -131,9 +131,9 @@ ones the internal-linking requirements are about.
 | `/compound-specific-packaging/` | `/artwork-guidelines/` | file preparation requirements | The packaging problems these formats share | File requirements needed before artwork is produced | 200 (built) |
 | `/compound-specific-packaging/` | `/custom-peptide-vial-labels/` | material and adhesive selection for vial labels | Where responsibility sits | Related packaging format that answers the next question from this section | 200 (built) |
 | `/compound-specific-packaging/` | `/packaging-disclaimer/` | packaging disclaimer | What these pages are, and what they are not | Scope and responsibility statement referenced in the text | 200 (built) |
-| `/contact/` | `/artwork-guidelines/` | artwork guidelines | Artwork and print files | File requirements needed before artwork is produced | 200 (built) |
+| `/contact/` | `/artwork-guidelines/` | artwork guidelines | Email | File requirements needed before artwork is produced | 200 (built) |
 | `/contact/` | `/packaging-disclaimer/` | packaging disclaimer | What we cannot help with | Scope and responsibility statement referenced in the text | 200 (built) |
-| `/contact/` | `/request-a-quote/` | quote form | Quotes and new projects | Conversion point — turns a specification question into a quote | 200 (built) |
+| `/contact/` | `/request-a-quote/` | quote form | Email | Conversion point — turns a specification question into a quote | 200 (built) |
 | `/custom-box-inserts/` | `/packaging-materials/` | packaging materials | Structures we cut in paperboard | Substrate and board-grade detail behind the recommendation | 200 (built) |
 | `/custom-box-inserts/` | `/peptide-boxes-blister-tray/` | formed tray and blister page | Cost, honestly | Related packaging format that answers the next question from this section | 200 (built) |
 | `/custom-box-inserts/` | `/peptide-boxes-eva-foam-insert/` | EVA foam insert page | Cavity shapes we cut in foam | Related packaging format that answers the next question from this section | 200 (built) |

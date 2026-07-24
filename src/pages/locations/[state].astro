@@ -7,6 +7,7 @@ import FaqList from '../../components/FaqList.astro';
 import RelatedLinks from '../../components/RelatedLinks.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import RichText from '../../components/RichText.astro';
+import QuoteFormShort from '../../components/QuoteFormShort.astro';
 import { locations } from '../../data/locations';
 import { breadcrumbSchema, faqSchema, graph, organizationSchema, webPageSchema } from '../../lib/schema';
 
@@ -66,10 +67,29 @@ const jsonLd = graph([
     </div>
   </div>
 
+  <section class="section section--alt">
+    <div class="wrap enquiry-band">
+      <div class="enquiry-band__text">
+        <h2>{location.cta.heading}</h2>
+        <p>{location.cta.body}</p>
+        <p class="enquiry-band__note">
+          We ship to {location.state} and nationwide. Delivery time depends on the carrier and is
+          not guaranteed.
+        </p>
+      </div>
+      <QuoteFormShort
+        sourcePage={`Service area — ${location.state}`}
+        id="location-quote"
+        heading={location.cta.button}
+        intro="Send your details and we will reply with a specification and price."
+      />
+    </div>
+  </section>
+
   <CtaBand
-    heading={location.cta.heading}
-    body={location.cta.body}
-    button={location.cta.button}
+    heading="Prefer the detailed form?"
+    body="The full quote form captures material, printing, finishing and shipping preferences in one go."
+    button="Open the full quote form"
     secondaryLabel="All service areas"
     secondaryHref="/locations/"
   />
@@ -78,6 +98,29 @@ const jsonLd = graph([
 <style>
   .notice--spaced {
     margin-top: 2.5rem;
+  }
+  .enquiry-band {
+    display: grid;
+    gap: clamp(1.5rem, 1rem + 2vw, 3rem);
+    align-items: start;
+  }
+  .enquiry-band__text h2 {
+    margin-bottom: 0.6rem;
+  }
+  .enquiry-band__text p {
+    color: var(--ink-soft);
+  }
+  .enquiry-band__note {
+    font-size: 0.82rem;
+    color: var(--ink-muted);
+    border-left: 2px solid var(--teal-500);
+    padding-left: 0.85rem;
+    margin-top: 1rem;
+  }
+  @media (min-width: 900px) {
+    .enquiry-band {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+    }
   }
   .location-body {
     max-width: 820px;

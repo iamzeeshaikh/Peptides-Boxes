@@ -121,16 +121,17 @@ const accept = ALLOWED_UPLOAD_EXTENSIONS.join(',');
   </div>
 
   {/* Honeypot — visually and programmatically hidden from real users. */}
-  <div class="honeypot" aria-hidden="true">
+  <div class="honeypot" aria-hidden="true" data-honeypot>
     <label for={HONEYPOT_FIELD}>Leave this field empty</label>
     <input type="text" id={HONEYPOT_FIELD} name={HONEYPOT_FIELD} tabindex="-1" autocomplete="off" />
   </div>
+  <input type="hidden" name="formType" value="full" />
   <input type="hidden" name={TIMESTAMP_FIELD} value="" data-form-timestamp />
 
   <div class="quote-form__actions">
     <button type="submit" class="btn btn--primary" data-submit>Send my request</button>
     <p class="quote-form__alt">
-      Prefer email? Write to <EmailLink channel={site.email.quotes} /> with your vial dimensions and
+      Prefer email? Write to <EmailLink channel={site.email} /> with your vial dimensions and
       quantity.
     </p>
   </div>
@@ -296,152 +297,5 @@ const accept = ALLOWED_UPLOAD_EXTENSIONS.join(',');
 </style>
 
 <script>
-  import { MAX_UPLOAD_BYTES, ALLOWED_UPLOAD_EXTENSIONS } from '../lib/quote-schema';
-
-  const form = document.querySelector<HTMLFormElement>('[data-quote-form]');
-  if (form) {
-    const statusBox = form.querySelector<HTMLElement>('[data-form-status]');
-    const submitButton = form.querySelector<HTMLButtonElement>('[data-submit]');
-    const timestamp = form.querySelector<HTMLInputElement>('[data-form-timestamp]');
-    if (timestamp) timestamp.value = String(Date.now());
-
-    function clearErrors() {
-      for (const node of form!.querySelectorAll<HTMLElement>('[data-error-for]')) {
-        node.hidden = true;
-        node.textContent = '';
-      }
-      for (const control of form!.querySelectorAll<HTMLElement>('[aria-invalid]')) {
-        control.removeAttribute('aria-invalid');
-      }
-    }
-
-    function showError(fieldName: string, message: string) {
-      const holder = form!.querySelector<HTMLElement>(`[data-error-for="${fieldName}"]`);
-      const control = form!.elements.namedItem(fieldName);
-      if (holder) {
-        holder.textContent = message;
-        holder.hidden = false;
-      }
-      if (control instanceof HTMLElement) {
-        control.setAttribute('aria-invalid', 'true');
-        const describedBy = control.getAttribute('aria-describedby');
-        const errorId = `${fieldName}-error`;
-        control.setAttribute(
-          'aria-describedby',
-          describedBy && !describedBy.includes(errorId) ? `${describedBy} ${errorId}` : errorId,
-        );
-      }
-    }
-
-    function setStatus(tone: 'ok' | 'error', message: string) {
-      if (!statusBox) return;
-      statusBox.dataset.tone = tone;
-      statusBox.textContent = message;
-      statusBox.hidden = false;
-      statusBox.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-    }
-
-    /** Client-side checks mirroring the server rules. */
-    function validateLocally(): boolean {
-      let firstInvalid: HTMLElement | null = null;
-
-      for (const control of Array.from(form!.elements)) {
-        if (
-          !(control instanceof HTMLInputElement) &&
-          !(control instanceof HTMLSelectElement) &&
-          !(control instanceof HTMLTextAreaElement)
-        )
-          continue;
-        if (!control.name || control.type === 'hidden' || control.type === 'file') continue;
-
-        if (control.required && !control.value.trim()) {
-          const label = form!.querySelector(`label[for="${control.id}"]`)?.textContent ?? 'This field';
-          showError(
-            control.name,
-            control.type === 'checkbox'
-              ? 'Please confirm you are happy for us to reply.'
-              : `${label.replace('*', '').trim()} is required.`,
-          );
-          firstInvalid ??= control;
-          continue;
-        }
-        if (control.required && control.type === 'checkbox' && !(control as HTMLInputElement).checked) {
-          showError(control.name, 'Please confirm you are happy for us to reply.');
-          firstInvalid ??= control;
-          continue;
-        }
-        if (control.type === 'email' && control.value && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(control.value)) {
-          showError(control.name, 'Enter a valid email address.');
-          firstInvalid ??= control;
-        }
-      }
-
-      const consent = form!.elements.namedItem('consent');
-      if (consent instanceof HTMLInputElement && !consent.checked) {
-        showError('consent', 'Please confirm you are happy for us to reply.');
-        firstInvalid ??= consent;
-      }
-
-      const artwork = form!.elements.namedItem('artwork');
-      if (artwork instanceof HTMLInputElement && artwork.files && artwork.files.length > 0) {
-        const file = artwork.files[0]!;
-        const name = file.name.toLowerCase();
-        if (!ALLOWED_UPLOAD_EXTENSIONS.some((ext) => name.endsWith(ext))) {
-          showError('artwork', `Accepted file types: ${ALLOWED_UPLOAD_EXTENSIONS.join(', ')}.`);
-          firstInvalid ??= artwork;
-        } else if (file.size > MAX_UPLOAD_BYTES) {
-          showError('artwork', 'Artwork must be 10 MB or smaller.');
-          firstInvalid ??= artwork;
-        }
-      }
-
-      if (firstInvalid) {
-        setStatus('error', 'Please check the highlighted fields and try again.');
-        firstInvalid.focus();
-        return false;
-      }
-      return true;
-    }
-
-    form.addEventListener('submit', async (event) => {
-      event.preventDefault();
-      clearErrors();
-      if (statusBox) statusBox.hidden = true;
-      if (!validateLocally()) return;
-
-      submitButton?.setAttribute('disabled', 'true');
-      const originalLabel = submitButton?.textContent ?? '';
-      if (submitButton) submitButton.textContent = 'Sending…';
-
-      try {
-        const response = await fetch(form.action, {
-          method: 'POST',
-          body: new FormData(form),
-          headers: { accept: 'application/json' },
-        });
-        const payload = (await response.json()) as {
-          status: 'ok' | 'error';
-          message: string;
-          issues?: Array<{ field: string; message: string }>;
-        };
-
-        if (payload.status === 'ok') {
-          form.reset();
-          if (timestamp) timestamp.value = String(Date.now());
-          setStatus('ok', payload.message);
-        } else {
-          for (const issue of payload.issues ?? []) showError(issue.field, issue.message);
-          setStatus('error', payload.message);
-        }
-      } catch {
-        setStatus(
-          'error',
-          'We could not reach the server. Please check your connection and try again, or email us directly.',
-        );
-      } finally {
-        submitButton?.removeAttribute('disabled');
-        if (submitButton) submitButton.textContent = originalLabel;
-      }
-    });
-  }
+  import '../scripts/quote-form.ts';
 </script>

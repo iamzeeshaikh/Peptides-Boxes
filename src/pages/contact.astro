@@ -42,67 +42,47 @@ const jsonLd = graph([
   <section class="section">
     <div class="wrap contact-grid">
       <div class="contact-main">
-        <h2>Where to send what</h2>
+        <h2>How to reach us</h2>
 
         <div class="channel">
-          <h3>Quotes and new projects</h3>
+          <h3>Email</h3>
           <p>
-            Vial dimensions, count per box, approximate quantity, and whether the pack ships on its
-            own. Those four things are enough for a specification.
+            For quotes, artwork, existing orders and anything else. Include your vial dimensions,
+            count per box and approximate quantity and we can reply with a specification.
           </p>
           <p class="channel__address">
-            <EmailLink channel={site.email.quotes} />
+            <EmailLink channel={site.email} />
           </p>
           <p class="channel__alt">
-            Or use the <a data-ctx href="/request-a-quote/">quote form</a>, which covers the same ground with
-            fewer round trips.
-          </p>
-        </div>
-
-        <div class="channel">
-          <h3>Artwork and print files</h3>
-          <p>
-            Print-ready PDFs, die line queries and separation questions. Please reference your quote
-            or order number if you have one.
-          </p>
-          <p class="channel__address">
-            <EmailLink channel={site.email.artwork} />
-          </p>
-          <p class="channel__alt">
-            File requirements are on the <a data-ctx href="/artwork-guidelines/">artwork guidelines</a> page.
-          </p>
-        </div>
-
-        <div class="channel">
-          <h3>Everything else</h3>
-          <p>
-            Existing orders, delivery questions, samples, or anything that does not fit the two
-            above.
-          </p>
-          <p class="channel__address">
-            <EmailLink channel={site.email.support} />
+            Or use the <a data-ctx href="/request-a-quote/">quote form</a>, which covers the same
+            ground with fewer round trips. File setup is on the
+            <a data-ctx href="/artwork-guidelines/">artwork guidelines</a> page.
           </p>
         </div>
 
         {
-          (hasPhone || hasAddress || site.businessHours) && (
+          hasPhone && (
             <div class="channel">
-              <h3>Other details</h3>
-              {hasPhone && (
-                <p class="channel__address">
-                  <a href={`tel:${site.phone}`}>{site.phoneDisplay ?? site.phone}</a>
-                </p>
-              )}
-              {site.businessHours && <p>{site.businessHours}</p>}
-              {hasAddress && site.address && (
-                <address>
-                  {site.address.street}
-                  <br />
-                  {site.address.locality}, {site.address.region} {site.address.postalCode}
-                  <br />
-                  {site.address.country}
-                </address>
-              )}
+              <h3>Phone</h3>
+              <p class="channel__address">
+                <a href={`tel:${site.phone}`}>{site.phoneDisplay ?? site.phone}</a>
+              </p>
+              {site.businessHours && <p class="channel__alt">{site.businessHours}</p>}
+            </div>
+          )
+        }
+
+        {
+          hasAddress && site.address && (
+            <div class="channel">
+              <h3>Address</h3>
+              <address class="channel__addr">
+                {site.address.street}
+                <br />
+                {site.address.locality}, {site.address.region} {site.address.postalCode}
+                <br />
+                {site.address.country}
+              </address>
             </div>
           )
         }

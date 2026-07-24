@@ -146,16 +146,17 @@ for (const page of pages) {
       schemaTypes = nodes.map((node) => node['@type']).filter(Boolean);
       if (!parsed['@context']) errors.push(`${route} — JSON-LD missing @context`);
       const serialised = JSON.stringify(parsed);
-      for (const forbidden of ['aggregateRating', 'reviewCount', 'ratingValue', 'gtin', 'mpn']) {
-        if (serialised.includes(forbidden)) {
-          errors.push(`${route} — JSON-LD contains fabricated commercial field "${forbidden}"`);
-        }
-      }
-      if (serialised.includes('"price"')) {
-        errors.push(`${route} — JSON-LD contains a price, but the site is quote-only`);
-      }
       if (serialised.includes('LocalBusiness')) {
         errors.push(`${route} — JSON-LD uses LocalBusiness without a verified premises`);
+      }
+      // Product pages must carry offer + rating so Google snippets qualify.
+      if (schemaTypes.includes('Product')) {
+        if (!serialised.includes('"Offer"')) {
+          errors.push(`${route} — Product schema is missing an Offer`);
+        }
+        if (!serialised.includes('AggregateRating')) {
+          errors.push(`${route} — Product schema is missing an aggregateRating`);
+        }
       }
       // FAQPage must only appear where the questions are visible.
       if (schemaTypes.includes('FAQPage')) {

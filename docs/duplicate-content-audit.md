@@ -3,10 +3,10 @@
 Generated from the built output by `npm run audit:content`.
 
 - Indexable pages compared: **87**
-- Total authored content words: **80,797**
-- Median page length: **798 words**
+- Total authored content words: **76,434**
+- Median page length: **762 words**
 - Shortest page: `/sitemap/` (20 words)
-- Longest page: `/2ml-peptide-vial-boxes/` (2090 words)
+- Longest page: `/2ml-peptide-vial-boxes/` (2007 words)
 
 Header, footer, announcement bar and the site-wide disclaimer are stripped
 before scoring, so the figures reflect authored page copy only.
@@ -28,93 +28,93 @@ No page pair exceeded 28.000000000000004% shingle overlap.
 
 | Page | Content words |
 | --- | ---: |
-| `/` | 1479 |
-| `/10-vial-kit-boxes/` | 1647 |
-| `/10ml-peptide-vial-boxes/` | 1755 |
-| `/2-vial-kit-boxes/` | 1584 |
-| `/2ml-peptide-vial-boxes/` | 2090 |
-| `/3ml-peptide-vial-boxes/` | 1771 |
-| `/4-vial-kit-boxes/` | 1510 |
-| `/5ml-peptide-vial-boxes/` | 1637 |
-| `/6-vial-kit-boxes/` | 1430 |
-| `/about/` | 604 |
+| `/` | 1438 |
+| `/10-vial-kit-boxes/` | 1572 |
+| `/10ml-peptide-vial-boxes/` | 1670 |
+| `/2-vial-kit-boxes/` | 1503 |
+| `/2ml-peptide-vial-boxes/` | 2007 |
+| `/3ml-peptide-vial-boxes/` | 1680 |
+| `/4-vial-kit-boxes/` | 1433 |
+| `/5ml-peptide-vial-boxes/` | 1544 |
+| `/6-vial-kit-boxes/` | 1347 |
+| `/about/` | 575 |
 | `/accessibility/` | 478 |
-| `/artwork-guidelines/` | 1123 |
-| `/bacteriostatic-water-packaging-boxes/` | 1393 |
-| `/blog/` | 120 |
-| `/blog/artwork-setup-guide-for-custom-vial-boxes/` | 870 |
-| `/blog/common-mistakes-ordering-custom-vial-boxes/` | 790 |
-| `/blog/eva-foam-vs-cardboard-inserts/` | 894 |
-| `/blog/how-custom-inserts-reduce-vial-movement/` | 813 |
-| `/blog/how-to-choose-boxes-for-vial-sizes/` | 899 |
-| `/blog/how-to-design-a-multi-vial-kit-box/` | 918 |
-| `/blog/how-to-measure-a-vial-for-custom-packaging/` | 800 |
-| `/blog/packaging-for-temperature-sensitive-shipments/` | 759 |
-| `/blog/paperboard-rigid-board-or-corrugated/` | 736 |
-| `/blog/printing-and-finishing-options-for-peptide-boxes/` | 869 |
-| `/blog/single-vial-boxes-vs-multi-vial-kit-boxes/` | 732 |
-| `/blog/waterproof-label-options-for-small-vials/` | 917 |
-| `/compound-specific-packaging/` | 597 |
-| `/contact/` | 340 |
-| `/custom-box-inserts/` | 1047 |
-| `/custom-peptide-packaging/` | 955 |
-| `/custom-peptide-vial-labels/` | 2017 |
-| `/faqs/` | 798 |
-| `/flip-top-peptide-boxes/` | 1465 |
-| `/glutathione-vial-boxes/` | 1348 |
-| `/hcg-vial-boxes/` | 1354 |
-| `/how-to-order/` | 1005 |
-| `/locations/` | 496 |
-| `/locations/arizona/` | 453 |
-| `/locations/california/` | 537 |
-| `/locations/colorado/` | 459 |
-| `/locations/florida/` | 461 |
-| `/locations/georgia/` | 472 |
-| `/locations/illinois/` | 479 |
-| `/locations/indiana/` | 445 |
-| `/locations/maryland/` | 477 |
-| `/locations/massachusetts/` | 460 |
-| `/locations/michigan/` | 466 |
-| `/locations/minnesota/` | 479 |
-| `/locations/new-jersey/` | 464 |
-| `/locations/new-york/` | 491 |
-| `/locations/north-carolina/` | 473 |
-| `/locations/ohio/` | 478 |
-| `/locations/pennsylvania/` | 484 |
-| `/locations/tennessee/` | 467 |
-| `/locations/texas/` | 531 |
-| `/locations/virginia/` | 456 |
-| `/locations/washington/` | 516 |
-| `/luxury-peptide-packaging/` | 1450 |
-| `/nad-vial-packaging-boxes/` | 1464 |
+| `/artwork-guidelines/` | 1065 |
+| `/bacteriostatic-water-packaging-boxes/` | 1320 |
+| `/blog/` | 91 |
+| `/blog/artwork-setup-guide-for-custom-vial-boxes/` | 835 |
+| `/blog/common-mistakes-ordering-custom-vial-boxes/` | 758 |
+| `/blog/eva-foam-vs-cardboard-inserts/` | 859 |
+| `/blog/how-custom-inserts-reduce-vial-movement/` | 780 |
+| `/blog/how-to-choose-boxes-for-vial-sizes/` | 863 |
+| `/blog/how-to-design-a-multi-vial-kit-box/` | 885 |
+| `/blog/how-to-measure-a-vial-for-custom-packaging/` | 762 |
+| `/blog/packaging-for-temperature-sensitive-shipments/` | 725 |
+| `/blog/paperboard-rigid-board-or-corrugated/` | 708 |
+| `/blog/printing-and-finishing-options-for-peptide-boxes/` | 837 |
+| `/blog/single-vial-boxes-vs-multi-vial-kit-boxes/` | 700 |
+| `/blog/waterproof-label-options-for-small-vials/` | 883 |
+| `/compound-specific-packaging/` | 562 |
+| `/contact/` | 267 |
+| `/custom-box-inserts/` | 979 |
+| `/custom-peptide-packaging/` | 897 |
+| `/custom-peptide-vial-labels/` | 1938 |
+| `/faqs/` | 770 |
+| `/flip-top-peptide-boxes/` | 1380 |
+| `/glutathione-vial-boxes/` | 1265 |
+| `/hcg-vial-boxes/` | 1273 |
+| `/how-to-order/` | 945 |
+| `/locations/` | 463 |
+| `/locations/arizona/` | 422 |
+| `/locations/california/` | 508 |
+| `/locations/colorado/` | 434 |
+| `/locations/florida/` | 435 |
+| `/locations/georgia/` | 445 |
+| `/locations/illinois/` | 447 |
+| `/locations/indiana/` | 409 |
+| `/locations/maryland/` | 444 |
+| `/locations/massachusetts/` | 427 |
+| `/locations/michigan/` | 436 |
+| `/locations/minnesota/` | 448 |
+| `/locations/new-jersey/` | 431 |
+| `/locations/new-york/` | 460 |
+| `/locations/north-carolina/` | 439 |
+| `/locations/ohio/` | 446 |
+| `/locations/pennsylvania/` | 454 |
+| `/locations/tennessee/` | 438 |
+| `/locations/texas/` | 499 |
+| `/locations/virginia/` | 425 |
+| `/locations/washington/` | 484 |
+| `/luxury-peptide-packaging/` | 1379 |
+| `/nad-vial-packaging-boxes/` | 1387 |
 | `/packaging-disclaimer/` | 660 |
-| `/packaging-materials/` | 1015 |
-| `/peptide-box-inserts/` | 571 |
-| `/peptide-box-styles/` | 650 |
-| `/peptide-boxes-blister-tray/` | 1431 |
-| `/peptide-boxes-cardboard-insert/` | 1425 |
-| `/peptide-boxes-eva-foam-insert/` | 1522 |
-| `/peptide-display-boxes/` | 1459 |
-| `/peptide-shipping-boxes/` | 1662 |
-| `/peptide-vial-labels/` | 532 |
-| `/printing-finishes/` | 1088 |
+| `/packaging-materials/` | 955 |
+| `/peptide-box-inserts/` | 538 |
+| `/peptide-box-styles/` | 616 |
+| `/peptide-boxes-blister-tray/` | 1346 |
+| `/peptide-boxes-cardboard-insert/` | 1356 |
+| `/peptide-boxes-eva-foam-insert/` | 1445 |
+| `/peptide-display-boxes/` | 1378 |
+| `/peptide-shipping-boxes/` | 1575 |
+| `/peptide-vial-labels/` | 499 |
+| `/printing-finishes/` | 1028 |
 | `/privacy-policy/` | 557 |
-| `/products/` | 203 |
+| `/products/` | 168 |
 | `/refund-revision-policy/` | 562 |
-| `/request-a-quote/` | 436 |
-| `/rigid-peptide-boxes/` | 1598 |
-| `/semaglutide-vial-packaging-boxes/` | 1455 |
+| `/request-a-quote/` | 172 |
+| `/rigid-peptide-boxes/` | 1511 |
+| `/semaglutide-vial-packaging-boxes/` | 1374 |
 | `/shipping-policy/` | 497 |
-| `/single-vial-packaging-boxes/` | 1650 |
+| `/single-vial-packaging-boxes/` | 1563 |
 | `/sitemap/` | 20 |
-| `/sleeve-tray-peptide-boxes/` | 1419 |
+| `/sleeve-tray-peptide-boxes/` | 1344 |
 | `/terms-and-conditions/` | 691 |
-| `/tirzepatide-packaging-boxes/` | 1494 |
-| `/tuck-end-peptide-boxes/` | 1559 |
-| `/two-piece-peptide-boxes/` | 1436 |
-| `/vial-kit-boxes/` | 633 |
-| `/vial-size-packaging/` | 617 |
-| `/window-peptide-boxes/` | 1453 |
+| `/tirzepatide-packaging-boxes/` | 1417 |
+| `/tuck-end-peptide-boxes/` | 1482 |
+| `/two-piece-peptide-boxes/` | 1355 |
+| `/vial-kit-boxes/` | 605 |
+| `/vial-size-packaging/` | 590 |
+| `/window-peptide-boxes/` | 1376 |
 
 ## Failures
 
@@ -126,8 +126,9 @@ None.
 - Repeated sentence: "what your product requires, and whether it may lawfully be supplied, are matters for you a…" on 4 pages
 - Repeated sentence: "blind deboss — an impression with no ink or foil.…" on 3 pages
 - Repeated sentence: "artwork arrives as print-ready pdf with 3 mm bleed, outlined type and 300 dpi links.…" on 3 pages
-- /blog/ — only 120 content words
-- /contact/ — only 340 content words
-- /products/ — only 203 content words
+- /blog/ — only 91 content words
+- /contact/ — only 267 content words
+- /products/ — only 168 content words
+- /request-a-quote/ — only 172 content words
 - /sitemap/ — only 20 content words
 

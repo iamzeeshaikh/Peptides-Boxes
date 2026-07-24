@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro';
+import nodemailer from 'nodemailer';
 import { validateQuote, quoteFields, type ValidatedQuote } from '../../lib/quote-schema';
 
 /**
@@ -8,18 +9,24 @@ import { validateQuote, quoteFields, type ValidatedQuote } from '../../lib/quote
  *
  * Delivery is handled by an adapter chosen from the environment:
  *
+ *   QUOTE_DELIVERY=smtp     + SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS,
+ *                             SMTP_TO, SMTP_FROM_EMAIL, SMTP_FROM_NAME
  *   QUOTE_DELIVERY=resend   + RESEND_API_KEY, QUOTE_TO_EMAIL, QUOTE_FROM_EMAIL
  *   QUOTE_DELIVERY=webhook  + QUOTE_WEBHOOK_URL (optional QUOTE_WEBHOOK_SECRET)
  *
- * If neither is configured the endpoint returns 503 with an honest message
- * rather than pretending the submission succeeded. Nothing is ever reported
- * as sent when it was not.
+ * If SMTP_HOST is set, smtp is selected automatically even without
+ * QUOTE_DELIVERY. If nothing is configured the endpoint returns 503 with an
+ * honest message rather than pretending the submission succeeded.
  *
- * Attachments are validated and their metadata is forwarded, but binary file
- * content is not relayed by either adapter — see README for the reasoning and
- * for how to add object-storage upload if you need the file itself.
+ * The SMTP adapter attaches the uploaded artwork file to the email; the resend
+ * and webhook adapters forward attachment metadata only.
  */
 export const prerender = false;
+
+/** Reads config at runtime, preferring process.env (Vercel) then import.meta.env (local). */
+function env(key: string): string | undefined {
+  return process.env[key] ?? (import.meta.env as Record<string, string | undefined>)[key];
+}
 
 const RATE_LIMIT_WINDOW_MS = 10 * 60 * 1000;
 const RATE_LIMIT_MAX = 5;
@@ -90,24 +97,82 @@ ${issues ? `<ul>${issues}</ul>` : ''}
   });
 }
 
-function buildSummary(data: ValidatedQuote): { subject: string; text: string } {
-  const lines: string[] = ['New quote request from peptidesboxes.com', ''];
+function buildSummary(data: ValidatedQuote, attachmentRelayed = false): { subject: string; text: string } {
+  const heading =
+    data.formType === 'short'
+      ? 'New enquiry from peptidesboxes.com'
+      : 'New quote request from peptidesboxes.com';
+  const lines: string[] = [heading, ''];
+
+  if (data.values.sourcePage) {
+    lines.push(`Enquiry from page: ${data.values.sourcePage}`, '');
+  }
+
   for (const field of quoteFields) {
     const value = data.values[field.name];
     if (value) lines.push(`${field.label}: ${value}`);
   }
+
   if (data.attachment) {
     lines.push(
       '',
-      `Artwork attached by sender: ${data.attachment.name} (${Math.round(data.attachment.size / 1024)} KB, ${data.attachment.type})`,
-      'The file itself was not relayed — reply to the sender to request it.',
+      `Artwork: ${data.attachment.name} (${Math.round(data.attachment.size / 1024)} KB, ${data.attachment.type})`,
+      attachmentRelayed
+        ? 'Attached to this email.'
+        : 'The file itself was not relayed — reply to the sender to request it.',
     );
   }
+
   const company = data.values.company ? ` — ${data.values.company}` : '';
+  const subjectLead =
+    data.formType === 'short'
+      ? data.values.sourcePage || 'Website enquiry'
+      : data.values.productType || 'packaging';
   return {
-    subject: `Quote request: ${data.values.productType ?? 'packaging'}${company}`,
+    subject: `${data.formType === 'short' ? 'Enquiry' : 'Quote request'}: ${subjectLead}${company}`,
     text: lines.join('\n'),
   };
+}
+
+/**
+ * SMTP delivery via Nodemailer. Attaches the uploaded artwork file when one
+ * was provided and passed validation.
+ */
+async function deliverViaSmtp(data: ValidatedQuote, attachment: Buffer | null): Promise<void> {
+  const host = env('SMTP_HOST');
+  const port = Number(env('SMTP_PORT') ?? '587');
+  const user = env('SMTP_USER');
+  const pass = env('SMTP_PASS');
+  const to = env('SMTP_TO') ?? user;
+  const fromEmail = env('SMTP_FROM_EMAIL') ?? user;
+  const fromName = env('SMTP_FROM_NAME') ?? 'Peptides Boxes';
+  if (!host || !user || !pass || !to || !fromEmail) {
+    throw new Error('SMTP adapter is not fully configured.');
+  }
+
+  const transporter = nodemailer.createTransport({
+    host,
+    port,
+    secure: port === 465, // 587 uses STARTTLS, which nodemailer negotiates
+    auth: { user, pass },
+  });
+
+  const { subject, text } = buildSummary(data, Boolean(attachment && data.attachment));
+
+  const mail: Parameters<typeof transporter.sendMail>[0] = {
+    from: `"${fromName}" <${fromEmail}>`,
+    to,
+    replyTo: data.values.email,
+    subject,
+    text,
+  };
+  if (attachment && data.attachment) {
+    mail.attachments = [
+      { filename: data.attachment.name, content: attachment, contentType: data.attachment.type },
+    ];
+  }
+
+  await transporter.sendMail(mail);
 }
 
 async function deliverViaResend(data: ValidatedQuote): Promise<void> {
@@ -186,8 +251,10 @@ export const POST: APIRoute = async ({ request }) => {
     });
   }
 
-  const adapter = import.meta.env.QUOTE_DELIVERY;
-  if (adapter !== 'resend' && adapter !== 'webhook') {
+  // SMTP is chosen automatically when SMTP_HOST is present, otherwise the
+  // explicit QUOTE_DELIVERY value is used.
+  const adapter = env('QUOTE_DELIVERY') ?? (env('SMTP_HOST') ? 'smtp' : undefined);
+  if (adapter !== 'smtp' && adapter !== 'resend' && adapter !== 'webhook') {
     // Fail honestly rather than showing a false success message.
     return respond(request, 503, {
       status: 'error',
@@ -196,8 +263,18 @@ export const POST: APIRoute = async ({ request }) => {
     });
   }
 
+  // Read the uploaded file's bytes once, for adapters that attach it.
+  let attachmentBuffer: Buffer | null = null;
+  if (result.data.attachment) {
+    const file = form.get('artwork');
+    if (file && typeof file === 'object' && 'arrayBuffer' in file) {
+      attachmentBuffer = Buffer.from(await (file as File).arrayBuffer());
+    }
+  }
+
   try {
-    if (adapter === 'resend') await deliverViaResend(result.data);
+    if (adapter === 'smtp') await deliverViaSmtp(result.data, attachmentBuffer);
+    else if (adapter === 'resend') await deliverViaResend(result.data);
     else await deliverViaWebhook(result.data);
   } catch {
     // Never leak provider errors, keys or stack traces to the client.

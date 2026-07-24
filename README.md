@@ -86,13 +86,32 @@ The form at `/request-a-quote/` posts to `/api/quote/`, the only server-rendered
 their request was not sent and to email instead.** It never reports a false success. This is
 deliberate — decide which adapter you want before launch.
 
-### Option A — Resend (email)
+### Option A — SMTP / Nodemailer (default)
+
+Sends the enquiry by email through any SMTP server and **attaches the uploaded artwork file**.
+Selected automatically whenever `SMTP_HOST` is set. Set these in the Vercel project (and in a local
+`.env` for development):
+
+```
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=you@gmail.com
+SMTP_PASS=<Gmail App Password>      # NOT your normal password
+SMTP_TO=where-enquiries-arrive@example.com
+SMTP_FROM_NAME=Peptides Boxes
+SMTP_FROM_EMAIL=info@peptidesboxes.com
+```
+
+For Gmail you must create an **App Password** (Google Account → Security → 2-Step Verification →
+App passwords) — a normal account password is rejected. The visitor's address is set as `Reply-To`.
+
+### Option B — Resend (email)
 
 1. Create an account at [resend.com](https://resend.com) and verify your sending domain.
 2. Set `QUOTE_DELIVERY=resend`, `RESEND_API_KEY`, `QUOTE_TO_EMAIL` and `QUOTE_FROM_EMAIL`.
 3. Redeploy. Enquiries arrive as plain-text email with the visitor's address as `Reply-To`.
 
-### Option B — Webhook (CRM, Zapier, Make, your own service)
+### Option C — Webhook (CRM, Zapier, Make, your own service)
 
 1. Set `QUOTE_DELIVERY=webhook` and `QUOTE_WEBHOOK_URL`.
 2. Optionally set `QUOTE_WEBHOOK_SECRET`; it is sent as `Authorization: Bearer <secret>`.

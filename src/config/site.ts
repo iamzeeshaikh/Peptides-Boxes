@@ -53,38 +53,27 @@ export const site = {
    * See `src/components/EmailLink.astro`.
    */
   email: {
-    quotes: {
-      user: fromEnv(env.PUBLIC_QUOTE_EMAIL_USER) ?? 'quotes',
-      domain: fromEnv(env.PUBLIC_EMAIL_DOMAIN) ?? 'peptidesboxes.com',
-      label: 'Quotes and new projects',
-    } satisfies ContactChannel,
-    support: {
-      user: fromEnv(env.PUBLIC_SUPPORT_EMAIL_USER) ?? 'hello',
-      domain: fromEnv(env.PUBLIC_EMAIL_DOMAIN) ?? 'peptidesboxes.com',
-      label: 'General enquiries',
-    } satisfies ContactChannel,
-    artwork: {
-      user: fromEnv(env.PUBLIC_ARTWORK_EMAIL_USER) ?? 'artwork',
-      domain: fromEnv(env.PUBLIC_EMAIL_DOMAIN) ?? 'peptidesboxes.com',
-      label: 'Artwork and print files',
-    } satisfies ContactChannel,
-  },
+    user: fromEnv(env.PUBLIC_EMAIL_USER) ?? 'info',
+    domain: fromEnv(env.PUBLIC_EMAIL_DOMAIN) ?? 'peptidesboxes.com',
+    label: 'Email us',
+  } satisfies ContactChannel,
 
-  /**
-   * ── NOT YET VERIFIED ──────────────────────────────────────────────────
-   * Leave as `null` until the real details are confirmed. Nothing is
-   * rendered while these are null.
-   */
-  phone: fromEnv(env.PUBLIC_PHONE), // e.g. '+1 555 000 0000'
-  phoneDisplay: fromEnv(env.PUBLIC_PHONE_DISPLAY), // e.g. '(555) 000-0000'
-  address: null as null | {
+  phone: fromEnv(env.PUBLIC_PHONE) ?? '+15033580443',
+  phoneDisplay: fromEnv(env.PUBLIC_PHONE_DISPLAY) ?? '(503) 358-0443',
+  address: {
+    street: '639 70th St',
+    locality: 'Brooklyn',
+    region: 'NY',
+    postalCode: '11204',
+    country: 'United States',
+  } as null | {
     street: string;
     locality: string;
     region: string;
     postalCode: string;
     country: string;
   },
-  businessHours: null as null | string, // e.g. 'Mon–Fri, 9:00–17:00 CT'
+  businessHours: 'Mon–Fri, 9:00 AM – 6:00 PM ET' as null | string,
 
   /** Only add profiles that genuinely exist. Empty array renders nothing. */
   social: [] as Array<{ name: string; url: string }>,

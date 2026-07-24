@@ -264,9 +264,18 @@ export interface ValidationIssue {
 export interface ValidatedQuote {
   values: Record<string, string>;
   attachment: { name: string; size: number; type: string } | null;
+  formType: 'full' | 'short';
 }
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+/** Hidden field naming which form variant was submitted. */
+export const FORM_TYPE_FIELD = 'formType';
+/** Hidden field carrying the page a short-form enquiry came from. */
+export const SOURCE_PAGE_FIELD = 'sourcePage';
+
+/** Fields required on the compact form embedded across the site. */
+const SHORT_REQUIRED = new Set(['fullName', 'email', 'details']);
 
 /**
  * Server-side validation. Returns either the cleaned values or a list of
@@ -280,6 +289,13 @@ export function validateQuote(form: FormData): {
 } {
   const issues: ValidationIssue[] = [];
   const values: Record<string, string> = {};
+
+  const formType: 'full' | 'short' =
+    form.get(FORM_TYPE_FIELD) === 'short' ? 'short' : 'full';
+
+  // Where a short-form enquiry originated (product/category/page title).
+  const sourcePage = (form.get(SOURCE_PAGE_FIELD) ?? '').toString().trim().slice(0, 160);
+  if (sourcePage) values.sourcePage = sourcePage;
 
   // Honeypot — a filled value means an automated submission.
   const honeypot = form.get(HONEYPOT_FIELD);
@@ -300,7 +316,10 @@ export function validateQuote(form: FormData): {
     const raw = form.get(field.name);
     const value = typeof raw === 'string' ? raw.trim() : '';
 
-    if (field.required && value === '') {
+    const required =
+      formType === 'short' ? SHORT_REQUIRED.has(field.name) : field.required;
+
+    if (required && value === '') {
       issues.push({ field: field.name, message: `${field.label} is required.` });
       continue;
     }
@@ -364,5 +383,5 @@ export function validateQuote(form: FormData): {
   }
 
   if (issues.length > 0) return { ok: false, issues };
-  return { ok: true, issues: [], data: { values, attachment } };
+  return { ok: true, issues: [], data: { values, attachment, formType } };
 }

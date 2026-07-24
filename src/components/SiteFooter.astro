@@ -3,12 +3,14 @@ import { site, hasPhone, hasAddress, hasSocial } from '../config/site';
 import { footerColumns, policyLinks } from '../data/nav';
 import BrandMark from './BrandMark.astro';
 import EmailLink from './EmailLink.astro';
+import TrustBadges from './TrustBadges.astro';
 
 const year = new Date().getFullYear();
 ---
 
 <footer class="site-footer">
   <div class="wrap">
+    <TrustBadges />
     <div class="footer-top">
       <div class="footer-brand">
         <BrandMark tone="light" />
@@ -39,12 +41,8 @@ const year = new Date().getFullYear();
         <h2 class="footer-col__title">Get in touch</h2>
         <ul>
           <li>
-            <span class="footer-contact__label">Quotes</span>
-            <EmailLink channel={site.email.quotes} />
-          </li>
-          <li>
-            <span class="footer-contact__label">Artwork</span>
-            <EmailLink channel={site.email.artwork} />
+            <span class="footer-contact__label">Email</span>
+            <EmailLink channel={site.email} />
           </li>
           {
             hasPhone && (

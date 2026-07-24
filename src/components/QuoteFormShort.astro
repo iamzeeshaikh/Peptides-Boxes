@@ -1,0 +1,226 @@
+---
+import { HONEYPOT_FIELD, TIMESTAMP_FIELD, ALLOWED_UPLOAD_EXTENSIONS } from '../lib/quote-schema';
+
+export interface Props {
+  /** Which page the enquiry came from — sent to us with the message. */
+  sourcePage: string;
+  heading?: string;
+  intro?: string;
+  id?: string;
+}
+
+const {
+  sourcePage,
+  heading = 'Request a quick quote',
+  intro = 'Send your details and we will reply with a specification and price.',
+  id = 'quote-mini',
+} = Astro.props;
+
+const accept = ALLOWED_UPLOAD_EXTENSIONS.join(',');
+---
+
+<form
+  class="quote-mini"
+  id={id}
+  method="post"
+  action="/api/quote/"
+  enctype="multipart/form-data"
+  novalidate
+  data-quote-form
+>
+  <div class="quote-mini__head">
+    <h2>{heading}</h2>
+    <p>{intro}</p>
+  </div>
+
+  <div class="quote-mini__status" role="status" aria-live="polite" data-form-status hidden></div>
+
+  <div class="quote-mini__field">
+    <label for={`${id}-fullName`}>Name <span aria-hidden="true">*</span></label>
+    <input type="text" id={`${id}-fullName`} name="fullName" required maxlength="120" autocomplete="name" />
+    <p class="quote-mini__error" id={`${id}-fullName-error`} data-error-for="fullName" hidden></p>
+  </div>
+
+  <div class="quote-mini__field">
+    <label for={`${id}-email`}>Email <span aria-hidden="true">*</span></label>
+    <input type="email" id={`${id}-email`} name="email" required maxlength="200" autocomplete="email" />
+    <p class="quote-mini__error" id={`${id}-email-error`} data-error-for="email" hidden></p>
+  </div>
+
+  <div class="quote-mini__field">
+    <label for={`${id}-phone`}>Phone</label>
+    <input type="tel" id={`${id}-phone`} name="phone" maxlength="40" autocomplete="tel" />
+    <p class="quote-mini__error" id={`${id}-phone-error`} data-error-for="phone" hidden></p>
+  </div>
+
+  <div class="quote-mini__field">
+    <label for={`${id}-details`}>Message <span aria-hidden="true">*</span></label>
+    <textarea id={`${id}-details`} name="details" rows="4" required maxlength="4000"
+      placeholder="Tell us the vial, the count, and roughly how many you need."></textarea>
+    <p class="quote-mini__error" id={`${id}-details-error`} data-error-for="details" hidden></p>
+  </div>
+
+  <div class="quote-mini__field">
+    <label for={`${id}-artwork`}>Attach a file</label>
+    <p class="quote-mini__hint" id={`${id}-artwork-hint`}>Optional — PDF, image or ZIP, up to 10 MB.</p>
+    <input type="file" id={`${id}-artwork`} name="artwork" accept={accept}
+      aria-describedby={`${id}-artwork-hint`} />
+    <p class="quote-mini__error" id={`${id}-artwork-error`} data-error-for="artwork" hidden></p>
+  </div>
+
+  <div class="quote-mini__consent">
+    <input type="checkbox" id={`${id}-consent`} name="consent" value="yes" required />
+    <label for={`${id}-consent`}>
+      I agree to be contacted about this enquiry. <a href="/privacy-policy/">Privacy policy</a>.
+      <span aria-hidden="true">*</span>
+    </label>
+    <p class="quote-mini__error" id={`${id}-consent-error`} data-error-for="consent" hidden></p>
+  </div>
+
+  {/* Anti-spam + context */}
+  <div class="quote-mini__hp" aria-hidden="true" data-honeypot>
+    <label for={`${id}-${HONEYPOT_FIELD}`}>Leave this field empty</label>
+    <input type="text" id={`${id}-${HONEYPOT_FIELD}`} name={HONEYPOT_FIELD} tabindex="-1" autocomplete="off" />
+  </div>
+  <input type="hidden" name="formType" value="short" />
+  <input type="hidden" name="sourcePage" value={sourcePage} />
+  <input type="hidden" name={TIMESTAMP_FIELD} value="" data-form-timestamp />
+
+  <button type="submit" class="btn btn--primary quote-mini__submit" data-submit>Send enquiry</button>
+</form>
+
+<style>
+  .quote-mini {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.2rem 1.25rem 1.35rem;
+  }
+  .quote-mini__head h2 {
+    font-size: 1.02rem;
+    margin-bottom: 0.35rem;
+  }
+  .quote-mini__head p {
+    font-size: 0.82rem;
+    color: var(--ink-muted);
+    line-height: 1.5;
+    margin: 0 0 1.1rem;
+  }
+  .quote-mini__field {
+    margin-bottom: 0.85rem;
+  }
+  .quote-mini label {
+    display: block;
+    font-family: var(--font-display-stack);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--navy-800);
+    margin-bottom: 0.3rem;
+  }
+  .quote-mini label span {
+    color: #b4453a;
+  }
+  .quote-mini__hint {
+    font-size: 0.74rem;
+    color: var(--ink-muted);
+    margin: 0 0 0.35rem;
+    font-weight: 400;
+  }
+  .quote-mini input[type='text'],
+  .quote-mini input[type='email'],
+  .quote-mini input[type='tel'],
+  .quote-mini textarea {
+    width: 100%;
+    min-height: 42px;
+    padding: 0.55rem 0.7rem;
+    font: inherit;
+    font-size: 0.9rem;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  .quote-mini textarea {
+    resize: vertical;
+    min-height: 92px;
+    line-height: 1.5;
+  }
+  .quote-mini input:focus,
+  .quote-mini textarea:focus {
+    border-color: var(--teal-500);
+  }
+  .quote-mini input[type='file'] {
+    width: 100%;
+    font-size: 0.8rem;
+    padding: 0.45rem;
+    border: 1px dashed var(--line);
+    border-radius: var(--radius);
+    background: var(--surface-alt);
+  }
+  .quote-mini [aria-invalid='true'] {
+    border-color: #b4453a;
+    box-shadow: 0 0 0 1px #b4453a;
+  }
+  .quote-mini__consent {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.5rem;
+    align-items: start;
+    margin: 0.4rem 0 1rem;
+  }
+  .quote-mini__consent input {
+    margin-top: 0.2rem;
+    width: 16px;
+    height: 16px;
+    accent-color: var(--teal-600);
+  }
+  .quote-mini__consent label {
+    font-family: var(--font-body-stack);
+    font-weight: 400;
+    font-size: 0.78rem;
+    line-height: 1.5;
+    color: var(--ink-soft);
+    margin: 0;
+  }
+  .quote-mini__consent .quote-mini__error {
+    grid-column: 1 / -1;
+  }
+  .quote-mini__error {
+    font-size: 0.76rem;
+    color: #a63c31;
+    margin: 0.3rem 0 0;
+    font-weight: 500;
+  }
+  .quote-mini__submit {
+    width: 100%;
+  }
+  .quote-mini__hp {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .quote-mini__status {
+    padding: 0.7rem 0.85rem;
+    border-radius: var(--radius);
+    margin-bottom: 1rem;
+    font-size: 0.82rem;
+    line-height: 1.5;
+    border: 1px solid var(--line);
+  }
+  .quote-mini__status[data-tone='ok'] {
+    background: var(--teal-100);
+    border-color: #8ac9c2;
+    color: #0a5d57;
+  }
+  .quote-mini__status[data-tone='error'] {
+    background: #fdeceb;
+    border-color: #e8b5b0;
+    color: #8f3229;
+  }
+</style>
+
+<script>
+  import '../scripts/quote-form.ts';
+</script>

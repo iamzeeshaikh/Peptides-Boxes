@@ -162,6 +162,13 @@ const LISTING_CLASSES = [
   'faq-nav',
   'jump-links',
   'related__grid',
+  // Forms and calls to action are repeated chrome, not authored article copy.
+  'quote-mini',
+  'quote-form',
+  'home-quote',
+  'enquiry-band',
+  'cta-band',
+  'aside-note',
 ];
 
 export function mainText(html) {
