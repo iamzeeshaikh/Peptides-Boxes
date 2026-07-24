@@ -49,6 +49,11 @@ const robots = indexable
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <meta name="robots" content={robots} />
+    {
+      site.googleSiteVerification && (
+        <meta name="google-site-verification" content={site.googleSiteVerification} />
+      )
+    }
 
     <Font cssVariable="--font-display" preload />
     <Font cssVariable="--font-body" preload />

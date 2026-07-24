@@ -78,6 +78,10 @@ export const site = {
   /** Only add profiles that genuinely exist. Empty array renders nothing. */
   social: [] as Array<{ name: string; url: string }>,
 
+  /** Google Search Console verification token (rendered as a meta tag). */
+  googleSiteVerification:
+    fromEnv(env.PUBLIC_GOOGLE_SITE_VERIFICATION) ?? 'WP_WYY0PIqujfa1j7uubdFZrBvslnHtvTxEyJLD8aV0',
+
   /** Year the site content was last reviewed; used in policy pages. */
   policiesUpdated: '2026-07-01',
 
