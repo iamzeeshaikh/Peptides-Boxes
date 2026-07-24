@@ -2,10 +2,10 @@
 
 Generated from the built output by `npm run audit:seo`.
 
-- Pages checked: **88**
+- Pages checked: **89**
 - URLs in `/sitemap.xml`: **87**
 - Failures: **0**
-- Advisories: **0**
+- Advisories: **1**
 
 ## Checks performed
 
@@ -115,6 +115,7 @@ Generated from the built output by `npm run audit:seo`.
 | `/sitemap/` | 38 | 117 | 17 | 0 | Organization, WebPage, BreadcrumbList | yes |
 | `/sleeve-tray-peptide-boxes/` | 53 | 151 | 29 | 3 | Organization, WebPage, BreadcrumbList, Product, FAQPage | yes |
 | `/terms-and-conditions/` | 37 | 147 | 18 | 0 | Organization, WebPage, BreadcrumbList | yes |
+| `/thank-you/` | 45 | 111 | 9 | 0 | — | no |
 | `/tirzepatide-packaging-boxes/` | 48 | 155 | 28 | 3 | Organization, WebPage, BreadcrumbList, Product, FAQPage | yes |
 | `/tuck-end-peptide-boxes/` | 47 | 157 | 29 | 3 | Organization, WebPage, BreadcrumbList, Product, FAQPage | yes |
 | `/two-piece-peptide-boxes/` | 48 | 148 | 27 | 3 | Organization, WebPage, BreadcrumbList, Product, FAQPage | yes |
@@ -126,4 +127,7 @@ Generated from the built output by `npm run audit:seo`.
 
 None.
 
+## Advisories
+
+- /thank-you/ — no JSON-LD
 

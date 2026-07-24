@@ -177,6 +177,8 @@ for (const page of pages) {
 }
 for (const page of pages) {
   if (page.route === '/404.html' || page.route === '/') continue;
+  // noindex pages (404, thank-you) are reached by redirect, not by links.
+  if (/name="robots"[^>]*content="[^"]*noindex/i.test(page.html)) continue;
   if (!inboundAny.has(page.route)) {
     errors.push(`Orphan page — nothing links to ${page.route}`);
   }

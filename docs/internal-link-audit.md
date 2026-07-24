@@ -2,11 +2,11 @@
 
 Generated from the built output by `npm run audit:links`.
 
-- Pages crawled: **88**
+- Pages crawled: **89**
 - Contextual in-copy links recorded: **196**
 - Distinct link destinations: **48**
 - Hard failures: **0**
-- Advisories: **0**
+- Advisories: **1**
 
 Navigation, breadcrumb, footer and card-grid links are excluded from the table
 below; only links written inside page copy are counted, because those are the
@@ -279,4 +279,7 @@ ones the internal-linking requirements are about.
 | External links carry rel="noopener" | pass |
 
 
+## Advisories
+
+- /thank-you/ — only 0 distinct contextual link targets in page copy
 

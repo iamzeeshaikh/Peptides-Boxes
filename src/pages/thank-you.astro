@@ -1,0 +1,192 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { categories } from '../data/categories';
+import { site } from '../config/site';
+
+const popular = [
+  { label: '5ml Peptide Vial Boxes', href: '/5ml-peptide-vial-boxes/' },
+  { label: 'Rigid Peptide Boxes', href: '/rigid-peptide-boxes/' },
+  { label: 'Custom Peptide Vial Labels', href: '/custom-peptide-vial-labels/' },
+  { label: 'Peptide Shipping Boxes', href: '/peptide-shipping-boxes/' },
+];
+---
+
+<BaseLayout
+  title="Thank You — Request Received | Peptides Boxes"
+  description="Your enquiry has been received. We will reply to the email address you provided with a specification and price."
+  path="/thank-you/"
+  indexable={false}
+>
+  <section class="section thankyou">
+    <div class="wrap">
+      <span class="thankyou__mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="24" cy="24" r="21" stroke-opacity="0.25" />
+          <path d="M15 24.5l6 6 12-13" />
+        </svg>
+      </span>
+
+      <span class="eyebrow">Request received</span>
+      <h1>Thank you — we have your enquiry</h1>
+      <p class="lead">
+        Your details have been sent to our team. We will reply to the email address you provided,
+        usually with a proposed structure, an insert recommendation and a price — or a quick
+        question if we need one more detail.
+      </p>
+
+      <div class="thankyou__next">
+        <h2>While you wait</h2>
+        <ul>
+          <li>
+            If you have a vial to send, our guide to
+            <a href="/blog/how-to-measure-a-vial-for-custom-packaging/">measuring a vial</a> takes
+            about five minutes.
+          </li>
+          <li>
+            Not sure which structure you need? The
+            <a href="/peptide-box-styles/">box styles guide</a> compares all eight constructions.
+          </li>
+          <li>
+            Preparing artwork? Start with the
+            <a href="/artwork-guidelines/">artwork guidelines</a> so your file passes preflight.
+          </li>
+        </ul>
+      </div>
+
+      <div class="btn-row">
+        <a class="btn btn--primary" href="/products/">Browse all products</a>
+        <a class="btn btn--outline" href="/">Back to home</a>
+      </div>
+
+      <nav class="thankyou__links" aria-label="Popular products">
+        <h2>Popular products</h2>
+        <ul>
+          {
+            [...popular, ...categories.slice(0, 2).map((c) => ({ label: c.name, href: c.path }))].map(
+              (item) => (
+                <li>
+                  <a href={item.href}>{item.label}</a>
+                </li>
+              ),
+            )
+          }
+        </ul>
+      </nav>
+
+      <p class="thankyou__note">
+        Did not mean to submit, or need to add something? Just email
+        <a href={`mailto:${site.email.user}@${site.email.domain}`}>{site.email.user}@{site.email.domain}</a>
+        and reference your enquiry.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .thankyou {
+    max-width: 760px;
+    margin-inline: auto;
+    text-align: center;
+    padding-block: clamp(3rem, 2rem + 4vw, 5.5rem);
+  }
+  .thankyou__mark {
+    display: inline-flex;
+    color: var(--teal-600);
+    margin-bottom: 1.25rem;
+  }
+  .thankyou__mark svg {
+    width: 64px;
+    height: 64px;
+  }
+  .thankyou .eyebrow {
+    display: block;
+  }
+  .thankyou h1 {
+    font-size: var(--step-4);
+    margin-bottom: 0.9rem;
+  }
+  .thankyou .lead {
+    margin-inline: auto;
+    max-width: 60ch;
+  }
+  .thankyou .btn-row {
+    justify-content: center;
+    margin-top: 2rem;
+  }
+
+  .thankyou__next {
+    text-align: left;
+    background: var(--surface-alt);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.5rem 1.75rem;
+    margin-top: 2.5rem;
+  }
+  .thankyou__next h2 {
+    font-family: var(--font-mono-stack);
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 0.85rem;
+  }
+  .thankyou__next ul {
+    margin: 0;
+    padding-left: 1.15rem;
+    display: grid;
+    gap: 0.55rem;
+  }
+  .thankyou__next li {
+    color: var(--ink-soft);
+    font-size: 0.92rem;
+    line-height: 1.55;
+  }
+
+  .thankyou__links {
+    margin-top: 2.5rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--line);
+  }
+  .thankyou__links h2 {
+    font-family: var(--font-mono-stack);
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 0.85rem;
+  }
+  .thankyou__links ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 0.75rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .thankyou__links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 0.35rem 0.85rem;
+    font-size: 0.83rem;
+    font-weight: 500;
+    color: var(--navy-700);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 100px;
+    text-decoration: none;
+  }
+  .thankyou__links a:hover {
+    border-color: var(--teal-500);
+    color: var(--teal-600);
+  }
+
+  .thankyou__note {
+    margin-top: 2rem;
+    font-size: 0.85rem;
+    color: var(--ink-muted);
+  }
+</style>

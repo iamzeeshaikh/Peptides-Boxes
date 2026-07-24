@@ -135,8 +135,9 @@ function wire(form: HTMLFormElement): void {
 
       if (payload.status === 'ok') {
         form.reset();
-        if (timestamp) timestamp.value = String(Date.now());
-        setStatus('ok', payload.message);
+        // Send the visitor to the confirmation page on success.
+        window.location.assign('/thank-you/');
+        return;
       } else {
         for (const issue of payload.issues ?? []) showError(issue.field, issue.message);
         setStatus('error', payload.message);

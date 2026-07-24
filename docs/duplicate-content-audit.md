@@ -2,8 +2,8 @@
 
 Generated from the built output by `npm run audit:content`.
 
-- Indexable pages compared: **87**
-- Total authored content words: **76,434**
+- Indexable pages compared: **88**
+- Total authored content words: **76,552**
 - Median page length: **762 words**
 - Shortest page: `/sitemap/` (20 words)
 - Longest page: `/2ml-peptide-vial-boxes/` (2007 words)
@@ -109,6 +109,7 @@ No page pair exceeded 28.000000000000004% shingle overlap.
 | `/sitemap/` | 20 |
 | `/sleeve-tray-peptide-boxes/` | 1344 |
 | `/terms-and-conditions/` | 691 |
+| `/thank-you/` | 118 |
 | `/tirzepatide-packaging-boxes/` | 1417 |
 | `/tuck-end-peptide-boxes/` | 1482 |
 | `/two-piece-peptide-boxes/` | 1355 |
@@ -131,4 +132,5 @@ None.
 - /products/ — only 168 content words
 - /request-a-quote/ — only 172 content words
 - /sitemap/ — only 20 content words
+- /thank-you/ — only 118 content words
 

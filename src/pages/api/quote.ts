@@ -69,9 +69,17 @@ function respond(
       headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' },
     });
   }
-  // Progressive enhancement: a submit without JavaScript gets a plain, self
-  // contained confirmation page rather than raw JSON.
-  const heading = payload.status === 'ok' ? 'Request sent' : 'Request not sent';
+  // Progressive enhancement without JavaScript: a successful submit is
+  // redirected to the thank-you page; errors render a plain self-contained page.
+  if (payload.status === 'ok') {
+    const target = new URL('/thank-you/', new URL(request.url).origin);
+    return new Response(null, {
+      status: 303,
+      headers: { location: target.toString(), 'cache-control': 'no-store' },
+    });
+  }
+
+  const heading = 'Request not sent';
   const escape = (value: string) =>
     value.replace(/[&<>"']/g, (character) =>
       ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]!,
