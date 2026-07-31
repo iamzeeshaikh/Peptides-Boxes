@@ -495,3 +495,25 @@ th[scope='row'] {
   color: var(--ink-soft);
   line-height: 1.6;
 }
+
+/* --- Touch targets ------------------------------------------------------ */
+
+/* Link lists in the footer, nav and cross-link blocks sit at ~17px tall,
+   which is below a comfortable thumb target on phones. */
+@media (max-width: 48rem) {
+  .site-footer a,
+  .breadcrumbs a,
+  .related-links a,
+  .sitemap-list a,
+  nav ul a {
+    display: inline-block;
+    padding-block: 0.32rem;
+  }
+
+  /* Fields under 16px make iOS zoom the page on focus. */
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}

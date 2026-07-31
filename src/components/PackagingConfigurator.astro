@@ -1,0 +1,803 @@
+---
+/**
+ * Step-by-step packaging configurator.
+ *
+ * Every selection is written into the `details` field of a standard short
+ * quote submission, so it reuses `/api/quote/`, the shared client script in
+ * `src/scripts/quote-form.ts`, and the same validation as every other form —
+ * no new endpoint and no new server rules.
+ */
+import { HONEYPOT_FIELD, TIMESTAMP_FIELD, ALLOWED_UPLOAD_EXTENSIONS } from '../lib/quote-schema';
+
+export interface Props {
+  /** Product or category the visitor is configuring. */
+  productName: string;
+  id?: string;
+  heading?: string;
+  intro?: string;
+}
+
+const {
+  productName,
+  id = 'configurator',
+  heading = `Configure your ${productName.toLowerCase()}`,
+  intro = 'Choose your specification below to see an indicative price range, then send it to our team for a firm quote within one business day.',
+} = Astro.props;
+
+const accept = ALLOWED_UPLOAD_EXTENSIONS.join(',');
+
+/** price is the indicative per-unit adjustment in USD. */
+const vialSizes = [
+  { id: '2ml', label: '2 ml vial', hint: 'Compact carton' },
+  { id: '3ml', label: '3 ml vial', hint: 'Standard reconstitution' },
+  { id: '5ml', label: '5 ml vial', hint: 'Most requested' },
+  { id: '10ml', label: '10 ml vial', hint: 'Larger fill' },
+  { id: 'mixed', label: 'Mixed sizes', hint: 'One carton, several vials' },
+  { id: 'custom', label: 'Custom size', hint: 'Enter dimensions below' },
+];
+
+const kitCounts = [
+  { id: '1', label: 'Single vial', hint: '1 vial per box', price: 0 },
+  { id: '2', label: '2-vial kit', hint: '2 vials per box', price: 0.16 },
+  { id: '4', label: '4-vial kit', hint: '4 vials per box', price: 0.34 },
+  { id: '6', label: '6-vial kit', hint: '6 vials per box', price: 0.5 },
+  { id: '10', label: '10-vial kit', hint: '10 vials per box', price: 0.86 },
+  { id: 'custom-count', label: 'Other count', hint: 'Tell us below', price: 0.3 },
+];
+
+const materials = [
+  { id: 'sbs', label: 'SBS paperboard', hint: '18–24pt, bright white', price: 0.52 },
+  { id: 'kraft', label: 'Kraft paperboard', hint: 'Natural, uncoated', price: 0.46 },
+  { id: 'rigid', label: 'Rigid chipboard', hint: 'Premium, wrapped', price: 1.35 },
+  { id: 'corrugated', label: 'Corrugated board', hint: 'E-flute, protective', price: 0.68 },
+  { id: 'recyclable', label: 'Recyclable paper only', hint: 'Plastic-free build', price: 0.6 },
+];
+
+const inserts = [
+  { id: 'eva', label: 'EVA foam', hint: 'Die-cut vial wells', price: 0.42 },
+  { id: 'diecut', label: 'Die-cut paperboard', hint: 'Folded vial cradle', price: 0.18 },
+  { id: 'partitions', label: 'Folded partitions', hint: 'Separates vials', price: 0.14 },
+  { id: 'tray', label: 'Moulded or blister tray', hint: 'Fitted plastic tray', price: 0.38 },
+  { id: 'pulp', label: 'Moulded pulp', hint: 'Fibre-based cradle', price: 0.34 },
+  { id: 'none', label: 'No insert', hint: 'Carton only', price: 0 },
+];
+
+const printing = [
+  { id: 'unprinted', label: 'Unprinted', hint: 'Plain stock', price: -0.08 },
+  { id: 'one-colour', label: '1 colour', hint: 'Single ink', price: 0.06 },
+  { id: 'cmyk', label: 'Full colour CMYK', hint: 'Four-colour process', price: 0.14 },
+  { id: 'pms', label: 'PMS match', hint: 'Pantone brand colours', price: 0.2 },
+  { id: 'inside', label: 'Inside printing', hint: 'Printed interior', price: 0.12 },
+  { id: 'both', label: 'Both sides', hint: 'Inside and out', price: 0.22 },
+];
+
+const finishes = [
+  { id: 'matte', label: 'Matte lamination', hint: 'Soft, non-reflective', price: 0.09 },
+  { id: 'gloss', label: 'Gloss lamination', hint: 'High shine', price: 0.09 },
+  { id: 'spot-uv', label: 'Spot UV', hint: 'Selective gloss detail', price: 0.16 },
+  { id: 'foil', label: 'Foil stamping', hint: 'Metallic accents', price: 0.24 },
+  { id: 'emboss', label: 'Emboss / deboss', hint: 'Raised or pressed', price: 0.2 },
+  { id: 'soft-touch', label: 'Soft-touch coating', hint: 'Velvet feel', price: 0.15 },
+];
+
+const addOns = [
+  { id: 'tamper', label: 'Tamper-evident seal', hint: 'Void-on-open label', price: 0.09 },
+  { id: 'serial', label: 'Batch / serial numbering', hint: 'Variable data print', price: 0.12 },
+  { id: 'labels', label: 'Matching vial labels', hint: 'Printed to your artwork', price: 0.18 },
+  { id: 'leaflet', label: 'Folded leaflet', hint: 'Insert sheet', price: 0.14 },
+  { id: 'shipper', label: 'Outer shipping carton', hint: 'Protective mailer', price: 0.35 },
+  { id: 'insulated', label: 'Insulated liner', hint: 'Cold-chain support', price: 0.55 },
+];
+
+const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
+---
+
+<section class="cfg" id={id} aria-labelledby={`${id}-heading`}>
+  <div class="wrap">
+    <div class="cfg__head">
+      <p class="eyebrow">Interactive configurator</p>
+      <h2 id={`${id}-heading`}>{heading}</h2>
+      <p class="lead">{intro}</p>
+    </div>
+
+    <form
+      class="cfg__form"
+      id={`${id}-form`}
+      method="post"
+      action="/api/quote/"
+      enctype="multipart/form-data"
+      novalidate
+      data-quote-form
+      data-configurator
+    >
+      <div class="cfg__steps">
+        <fieldset class="cfg__step" data-group="vialSize" data-mode="single">
+          <legend><span class="cfg__num">1</span> Vial size</legend>
+          <div class="cfg__options">
+            {vialSizes.map((option) => (
+              <button type="button" class="cfg__option" data-value={option.id} data-label={option.label} aria-pressed="false">
+                <span class="cfg__option-label">{option.label}</span>
+                <span class="cfg__option-hint">{option.hint}</span>
+              </button>
+            ))}
+          </div>
+          <div class="cfg__custom" data-custom-dims hidden>
+            <label for={`${id}-dims`}>Internal dimensions (L × W × H)</label>
+            <input type="text" id={`${id}-dims`} data-dims placeholder="e.g. 45 × 25 × 78 mm" maxlength="80" />
+          </div>
+        </fieldset>
+
+        <fieldset class="cfg__step" data-group="vialCount" data-mode="single">
+          <legend><span class="cfg__num">2</span> Vials per box</legend>
+          <div class="cfg__options">
+            {kitCounts.map((option) => (
+              <button type="button" class="cfg__option" data-value={option.id} data-label={option.label} data-price={option.price} aria-pressed="false">
+                <span class="cfg__option-label">{option.label}</span>
+                <span class="cfg__option-hint">{option.hint}</span>
+              </button>
+            ))}
+          </div>
+        </fieldset>
+
+        <fieldset class="cfg__step" data-group="material" data-mode="single">
+          <legend><span class="cfg__num">3</span> Material</legend>
+          <div class="cfg__options">
+            {materials.map((option) => (
+              <button type="button" class="cfg__option" data-value={option.id} data-label={option.label} data-price={option.price} aria-pressed="false">
+                <span class="cfg__option-label">{option.label}</span>
+                <span class="cfg__option-hint">{option.hint}</span>
+              </button>
+            ))}
+          </div>
+        </fieldset>
+
+        <fieldset class="cfg__step" data-group="insert" data-mode="single">
+          <legend><span class="cfg__num">4</span> Insert</legend>
+          <div class="cfg__options">
+            {inserts.map((option) => (
+              <button type="button" class="cfg__option" data-value={option.id} data-label={option.label} data-price={option.price} aria-pressed="false">
+                <span class="cfg__option-label">{option.label}</span>
+                <span class="cfg__option-hint">{option.hint}</span>
+              </button>
+            ))}
+          </div>
+        </fieldset>
+
+        <fieldset class="cfg__step" data-group="printing" data-mode="multi">
+          <legend><span class="cfg__num">5</span> Printing <span class="cfg__note">Select all that apply</span></legend>
+          <div class="cfg__options">
+            {printing.map((option) => (
+              <button type="button" class="cfg__option" data-value={option.id} data-label={option.label} data-price={option.price} aria-pressed="false">
+                <span class="cfg__option-label">{option.label}</span>
+                <span class="cfg__option-hint">{option.hint}</span>
+              </button>
+            ))}
+          </div>
+        </fieldset>
+
+        <fieldset class="cfg__step" data-group="finish" data-mode="multi">
+          <legend><span class="cfg__num">6</span> Finishes <span class="cfg__note">Select all that apply</span></legend>
+          <div class="cfg__options">
+            {finishes.map((option) => (
+              <button type="button" class="cfg__option" data-value={option.id} data-label={option.label} data-price={option.price} aria-pressed="false">
+                <span class="cfg__option-label">{option.label}</span>
+                <span class="cfg__option-hint">{option.hint}</span>
+              </button>
+            ))}
+          </div>
+        </fieldset>
+
+        <fieldset class="cfg__step" data-group="quantity" data-mode="single">
+          <legend><span class="cfg__num">7</span> Quantity</legend>
+          <div class="cfg__options cfg__options--pills">
+            {quantities.map((value) => (
+              <button type="button" class="cfg__pill" data-value={String(value)} data-label={`${value.toLocaleString('en-US')} units`} aria-pressed="false">
+                {value.toLocaleString('en-US')}
+              </button>
+            ))}
+          </div>
+          <div class="cfg__custom">
+            <label for={`${id}-qty`}>Or enter your own quantity</label>
+            <input type="text" inputmode="numeric" id={`${id}-qty`} data-custom-qty placeholder="e.g. 750" maxlength="9" />
+          </div>
+        </fieldset>
+
+        <fieldset class="cfg__step" data-group="addOn" data-mode="multi">
+          <legend><span class="cfg__num">8</span> Add-ons <span class="cfg__note">Optional</span></legend>
+          <div class="cfg__options">
+            {addOns.map((option) => (
+              <button type="button" class="cfg__option" data-value={option.id} data-label={option.label} data-price={option.price} aria-pressed="false">
+                <span class="cfg__option-label">{option.label}</span>
+                <span class="cfg__option-hint">{option.hint}</span>
+              </button>
+            ))}
+          </div>
+        </fieldset>
+
+        <fieldset class="cfg__step">
+          <legend><span class="cfg__num">9</span> Your details</legend>
+
+          <div class="cfg__status" role="status" aria-live="polite" data-form-status hidden></div>
+
+          <div class="cfg__grid">
+            <div class="cfg__field">
+              <label for={`${id}-fullName`}>Name <span aria-hidden="true">*</span></label>
+              <input type="text" id={`${id}-fullName`} name="fullName" required maxlength="120" autocomplete="name" />
+              <p class="cfg__error" id={`${id}-fullName-error`} data-error-for="fullName" hidden></p>
+            </div>
+            <div class="cfg__field">
+              <label for={`${id}-email`}>Email <span aria-hidden="true">*</span></label>
+              <input type="email" id={`${id}-email`} name="email" required maxlength="200" autocomplete="email" />
+              <p class="cfg__error" id={`${id}-email-error`} data-error-for="email" hidden></p>
+            </div>
+            <div class="cfg__field">
+              <label for={`${id}-phone`}>Phone</label>
+              <input type="tel" id={`${id}-phone`} name="phone" maxlength="40" autocomplete="tel" />
+              <p class="cfg__error" id={`${id}-phone-error`} data-error-for="phone" hidden></p>
+            </div>
+            <div class="cfg__field">
+              <label for={`${id}-artwork`}>Attach artwork</label>
+              <input type="file" id={`${id}-artwork`} name="artwork" accept={accept} aria-describedby={`${id}-artwork-hint`} />
+              <p class="cfg__hint" id={`${id}-artwork-hint`}>Optional — PDF, image or ZIP, up to 10 MB.</p>
+              <p class="cfg__error" id={`${id}-artwork-error`} data-error-for="artwork" hidden></p>
+            </div>
+          </div>
+
+          <div class="cfg__field">
+            <label for={`${id}-notes`}>Anything else we should know?</label>
+            <textarea id={`${id}-notes`} data-notes rows="3" maxlength="1200"
+              placeholder="Deadline, delivery destination, or a reference pack you like."></textarea>
+          </div>
+
+          <div class="cfg__consent">
+            <input type="checkbox" id={`${id}-consent`} name="consent" value="yes" required />
+            <label for={`${id}-consent`}>
+              I agree to be contacted about this enquiry. <a href="/privacy-policy/">Privacy policy</a>.
+              <span aria-hidden="true">*</span>
+            </label>
+            <p class="cfg__error" id={`${id}-consent-error`} data-error-for="consent" hidden></p>
+          </div>
+        </fieldset>
+      </div>
+
+      <aside class="cfg__summary" aria-label="Your configuration">
+        <div class="cfg__summary-inner">
+          <h3>Your configuration</h3>
+          <dl class="cfg__rows" data-summary-rows>
+            <div><dt>Vial size</dt><dd data-summary="vialSize">Not selected</dd></div>
+            <div><dt>Vials per box</dt><dd data-summary="vialCount">Not selected</dd></div>
+            <div><dt>Material</dt><dd data-summary="material">Not selected</dd></div>
+            <div><dt>Insert</dt><dd data-summary="insert">Not selected</dd></div>
+            <div><dt>Printing</dt><dd data-summary="printing">Not selected</dd></div>
+            <div><dt>Finishes</dt><dd data-summary="finish">None</dd></div>
+            <div><dt>Quantity</dt><dd data-summary="quantity">Not selected</dd></div>
+            <div><dt>Add-ons</dt><dd data-summary="addOn">None</dd></div>
+          </dl>
+
+          <div class="cfg__estimate">
+            <p class="cfg__estimate-label">Indicative price range</p>
+            <p class="cfg__estimate-value" data-estimate>Choose a material and quantity</p>
+            <p class="cfg__estimate-note">
+              Indicative only. Your firm price depends on artwork, tolerances and freight, and is
+              confirmed in writing before anything is produced.
+            </p>
+          </div>
+
+          <button type="submit" class="btn btn--primary cfg__submit" data-submit>
+            Send this specification
+          </button>
+          <p class="cfg__aside-note">We supply empty packaging only — no vials or vial contents.</p>
+        </div>
+      </aside>
+
+      {/* The configuration is delivered as the message body of a short enquiry. */}
+      <textarea name="details" data-details hidden aria-hidden="true" required></textarea>
+      <div class="cfg__hp" aria-hidden="true" data-honeypot>
+        <label for={`${id}-${HONEYPOT_FIELD}`}>Leave this field empty</label>
+        <input type="text" id={`${id}-${HONEYPOT_FIELD}`} name={HONEYPOT_FIELD} tabindex="-1" autocomplete="off" />
+      </div>
+      <input type="hidden" name="formType" value="short" />
+      <input type="hidden" name="sourcePage" value={`${productName} (configurator)`} />
+      <input type="hidden" name={TIMESTAMP_FIELD} value="" data-form-timestamp />
+    </form>
+  </div>
+</section>
+
+<style>
+  .cfg {
+    padding: clamp(2.5rem, 5vw, 4rem) 0;
+    background: var(--surface-alt);
+    border-block: 1px solid var(--line-soft);
+  }
+  .cfg__head {
+    max-width: 44rem;
+    margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
+  }
+  .cfg__head h2 {
+    font-size: var(--step-3);
+    margin: 0.35rem 0 0.6rem;
+  }
+  .cfg__head .lead {
+    margin: 0;
+  }
+
+  .cfg__form {
+    display: grid;
+    gap: 1.25rem;
+    align-items: start;
+  }
+  @media (min-width: 62rem) {
+    .cfg__form {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 20rem);
+    }
+  }
+
+  .cfg__steps {
+    display: grid;
+    gap: 1rem;
+    min-width: 0;
+  }
+
+  .cfg__step {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.1rem 1.15rem 1.25rem;
+    min-width: 0;
+  }
+  .cfg__step legend {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    font-family: var(--font-display-stack);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--navy-800);
+    padding: 0;
+    margin-bottom: 0.9rem;
+  }
+  .cfg__num {
+    display: inline-grid;
+    place-items: center;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 999px;
+    background: var(--navy-800);
+    color: #fff;
+    font-size: 0.78rem;
+  }
+  .cfg__note {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    background: var(--surface-alt);
+    border-radius: 999px;
+    padding: 0.2rem 0.6rem;
+  }
+
+  .cfg__options {
+    display: grid;
+    gap: 0.6rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  }
+  .cfg__options--pills {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .cfg__option {
+    display: grid;
+    gap: 0.2rem;
+    text-align: left;
+    min-height: 3.4rem;
+    padding: 0.65rem 0.8rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    cursor: pointer;
+    font: inherit;
+    color: inherit;
+    transition: border-color 0.15s, background-color 0.15s;
+  }
+  .cfg__option:hover {
+    border-color: var(--blue-500);
+  }
+  .cfg__option[aria-pressed='true'] {
+    border-color: var(--teal-600);
+    background: var(--teal-100);
+  }
+  .cfg__option-label {
+    font-weight: 600;
+    font-size: 0.87rem;
+    color: var(--navy-800);
+  }
+  .cfg__option-hint {
+    font-size: 0.75rem;
+    color: var(--ink-muted);
+    line-height: 1.4;
+  }
+
+  .cfg__pill {
+    min-height: 2.75rem;
+    padding: 0 1.05rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    font: inherit;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--navy-800);
+    cursor: pointer;
+    transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+  }
+  .cfg__pill:hover {
+    border-color: var(--blue-500);
+  }
+  .cfg__pill[aria-pressed='true'] {
+    background: var(--navy-800);
+    border-color: var(--navy-800);
+    color: #fff;
+  }
+
+  .cfg__custom {
+    margin-top: 0.9rem;
+  }
+  .cfg__custom input {
+    max-width: 16rem;
+  }
+
+  .cfg__grid {
+    display: grid;
+    gap: 0.85rem;
+  }
+  @media (min-width: 40rem) {
+    .cfg__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .cfg__field {
+    margin-bottom: 0.35rem;
+    min-width: 0;
+  }
+  .cfg label,
+  .cfg legend {
+    font-family: var(--font-display-stack);
+  }
+  .cfg__field label,
+  .cfg__custom label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--navy-800);
+    margin-bottom: 0.3rem;
+  }
+  .cfg input[type='text'],
+  .cfg input[type='email'],
+  .cfg input[type='tel'],
+  .cfg input[type='file'],
+  .cfg textarea {
+    width: 100%;
+    min-width: 0;
+    font: inherit;
+    font-size: 16px;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 0.6rem 0.7rem;
+  }
+  .cfg input:focus-visible,
+  .cfg textarea:focus-visible,
+  .cfg__option:focus-visible,
+  .cfg__pill:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+  .cfg__hint {
+    font-size: 0.75rem;
+    color: var(--ink-muted);
+    margin: 0.3rem 0 0;
+  }
+  .cfg__error {
+    font-size: 0.78rem;
+    color: #b3261e;
+    margin: 0.3rem 0 0;
+  }
+
+  .cfg__consent {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.5rem;
+    align-items: start;
+    margin-top: 0.9rem;
+  }
+  .cfg__consent input {
+    width: 1.15rem;
+    height: 1.15rem;
+    margin-top: 0.15rem;
+  }
+  .cfg__consent label {
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--ink-soft);
+    font-weight: 500;
+  }
+  .cfg__consent .cfg__error {
+    grid-column: 1 / -1;
+  }
+
+  .cfg__status {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 0.7rem 0.85rem;
+    font-size: 0.85rem;
+    margin-bottom: 0.9rem;
+  }
+  .cfg__status[data-tone='error'] {
+    border-color: #e6b4b0;
+    background: #fdf3f2;
+  }
+  .cfg__status[data-tone='ok'] {
+    border-color: var(--teal-500);
+    background: var(--teal-100);
+  }
+
+  .cfg__summary {
+    min-width: 0;
+  }
+  @media (min-width: 62rem) {
+    .cfg__summary-inner {
+      position: sticky;
+      top: 1.5rem;
+    }
+  }
+  .cfg__summary-inner {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.1rem 1.15rem 1.25rem;
+  }
+  .cfg__summary h3 {
+    font-size: 0.95rem;
+    margin: 0 0 0.75rem;
+  }
+  .cfg__rows {
+    margin: 0 0 1rem;
+  }
+  .cfg__rows > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.45rem 0;
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .cfg__rows dt {
+    font-size: 0.8rem;
+    color: var(--ink-muted);
+  }
+  .cfg__rows dd {
+    margin: 0;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--navy-800);
+    text-align: right;
+    max-width: 60%;
+  }
+  .cfg__rows dd[data-empty='true'] {
+    font-weight: 500;
+    font-style: italic;
+    color: var(--ink-muted);
+  }
+
+  .cfg__estimate {
+    background: var(--navy-800);
+    border-radius: var(--radius);
+    padding: 0.9rem 1rem 1rem;
+    text-align: center;
+    color: #fff;
+  }
+  .cfg__estimate-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.68);
+    margin: 0;
+  }
+  .cfg__estimate-value {
+    font-family: var(--font-display-stack);
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0.35rem 0 0.4rem;
+  }
+  .cfg__estimate-note {
+    font-size: 0.7rem;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.66);
+    margin: 0;
+  }
+
+  .cfg__submit {
+    width: 100%;
+    justify-content: center;
+    margin-top: 1rem;
+  }
+  .cfg__aside-note {
+    font-size: 0.72rem;
+    color: var(--ink-muted);
+    line-height: 1.5;
+    margin: 0.75rem 0 0;
+  }
+
+  .cfg__hp {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+</style>
+
+<script>
+  /**
+   * Keeps the summary, the price estimate and the hidden `details` field in
+   * step with the buttons. Pricing is a transparent indicative model: a per-unit
+   * base built from the selected options, scaled by volume, shown as a ±12% band.
+   */
+  const QTY_SCALE: Array<[number, number]> = [
+    [25000, 0.72],
+    [10000, 0.82],
+    [5000, 0.95],
+    [2500, 1.12],
+    [1000, 1.35],
+    [500, 1.7],
+    [250, 2.1],
+    [1, 2.6],
+  ];
+
+  const BASE_UNIT = 0.34;
+
+  const LABELS: Record<string, string> = {
+    vialSize: 'Vial size',
+    vialCount: 'Vials per box',
+    material: 'Material',
+    insert: 'Insert',
+    printing: 'Printing',
+    finish: 'Finishes',
+    quantity: 'Quantity',
+    addOn: 'Add-ons',
+  };
+
+  function money(value: number): string {
+    return value.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+  }
+
+  document.querySelectorAll<HTMLFormElement>('[data-configurator]').forEach((form) => {
+    const details = form.querySelector<HTMLTextAreaElement>('[data-details]');
+    const estimate = form.querySelector<HTMLElement>('[data-estimate]');
+    const notes = form.querySelector<HTMLTextAreaElement>('[data-notes]');
+    const customQty = form.querySelector<HTMLInputElement>('[data-custom-qty]');
+    const dims = form.querySelector<HTMLInputElement>('[data-dims]');
+    const dimsWrap = form.querySelector<HTMLElement>('[data-custom-dims]');
+
+    /** group -> selected option elements */
+    const chosen = new Map<string, HTMLButtonElement[]>();
+
+    function selectionsFor(group: string): HTMLButtonElement[] {
+      return chosen.get(group) ?? [];
+    }
+
+    function quantity(): number {
+      const typed = Number((customQty?.value ?? '').replace(/[^0-9]/g, ''));
+      if (typed > 0) return typed;
+      const picked = selectionsFor('quantity')[0];
+      return picked ? Number(picked.dataset.value) : 0;
+    }
+
+    function priceOf(group: string): number {
+      return selectionsFor(group).reduce((total, node) => total + Number(node.dataset.price ?? 0), 0);
+    }
+
+    function labelFor(group: string): string {
+      const picked = selectionsFor(group).map((node) => node.dataset.label ?? '');
+      if (group === 'vialSize' && picked[0] && dims?.value.trim()) {
+        return `${picked[0]} (${dims.value.trim()})`;
+      }
+      if (group === 'quantity') {
+        const count = quantity();
+        return count > 0 ? `${count.toLocaleString('en-US')} units` : '';
+      }
+      return picked.join(', ');
+    }
+
+    function refresh(): void {
+      const summaryLines: string[] = [];
+
+      for (const group of Object.keys(LABELS)) {
+        const target = form.querySelector<HTMLElement>(`[data-summary="${group}"]`);
+        const value = labelFor(group);
+        if (target) {
+          const fallback = group === 'finish' || group === 'addOn' ? 'None' : 'Not selected';
+          target.textContent = value || fallback;
+          target.dataset.empty = value ? 'false' : 'true';
+        }
+        if (value) summaryLines.push(`${LABELS[group]}: ${value}`);
+      }
+
+      const count = quantity();
+      const material = priceOf('material');
+      let range = '';
+
+      if (material > 0 && count > 0) {
+        const scale = QTY_SCALE.find(([threshold]) => count >= threshold)?.[1] ?? 2.6;
+        const unit =
+          (BASE_UNIT + material + priceOf('vialCount') + priceOf('insert') + priceOf('printing') + priceOf('finish') + priceOf('addOn')) *
+          scale;
+        const total = unit * count;
+        range = `${money(total * 0.88)} – ${money(total * 1.12)}`;
+        if (estimate) estimate.textContent = range;
+      } else if (estimate) {
+        estimate.textContent = 'Choose a material and quantity';
+      }
+
+      if (details) {
+        const parts = ['Configurator specification', ''];
+        parts.push(...(summaryLines.length ? summaryLines : ['No options selected yet.']));
+        if (range) parts.push('', `Indicative range: ${range}`);
+        const extra = notes?.value.trim();
+        if (extra) parts.push('', `Notes: ${extra}`);
+        details.value = parts.join('\n');
+      }
+    }
+
+    form.querySelectorAll<HTMLFieldSetElement>('[data-group]').forEach((group) => {
+      const name = group.dataset.group!;
+      const multi = group.dataset.mode === 'multi';
+
+      group.querySelectorAll<HTMLButtonElement>('.cfg__option, .cfg__pill').forEach((button) => {
+        button.addEventListener('click', () => {
+          const isOn = button.getAttribute('aria-pressed') === 'true';
+
+          if (multi) {
+            button.setAttribute('aria-pressed', isOn ? 'false' : 'true');
+          } else {
+            group.querySelectorAll<HTMLButtonElement>('.cfg__option, .cfg__pill').forEach((sibling) => {
+              sibling.setAttribute('aria-pressed', 'false');
+            });
+            button.setAttribute('aria-pressed', isOn ? 'false' : 'true');
+          }
+
+          chosen.set(
+            name,
+            [...group.querySelectorAll<HTMLButtonElement>('[aria-pressed="true"]')],
+          );
+
+          if (name === 'quantity' && customQty) customQty.value = '';
+          if (name === 'vialSize' && dimsWrap) {
+            dimsWrap.hidden = button.dataset.value !== 'custom' || !button.matches('[aria-pressed="true"]');
+          }
+
+          refresh();
+        });
+      });
+    });
+
+    customQty?.addEventListener('input', () => {
+      if (customQty.value.trim()) {
+        form.querySelectorAll<HTMLButtonElement>('.cfg__pill[aria-pressed="true"]').forEach((pill) => {
+          pill.setAttribute('aria-pressed', 'false');
+        });
+        chosen.set('quantity', []);
+      }
+      refresh();
+    });
+
+    dims?.addEventListener('input', refresh);
+    notes?.addEventListener('input', refresh);
+
+    refresh();
+  });
+</script>

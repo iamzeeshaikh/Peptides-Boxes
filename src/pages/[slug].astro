@@ -10,6 +10,7 @@ import CtaBand from '../components/CtaBand.astro';
 import ProductCard from '../components/ProductCard.astro';
 import RichText from '../components/RichText.astro';
 import QuoteFormShort from '../components/QuoteFormShort.astro';
+import PackagingConfigurator from '../components/PackagingConfigurator.astro';
 import { products, getProduct } from '../data/products';
 import { categories, getCategory } from '../data/categories';
 import type { Category, Product } from '../data/types';
@@ -195,6 +196,8 @@ const jsonLd = product
           </div>
         </div>
 
+        <PackagingConfigurator productName={product.name} id="product-configurator" />
+
         <CtaBand
           heading={product.cta.heading}
           body={product.cta.body}
@@ -243,6 +246,8 @@ const jsonLd = product
             <RelatedLinks items={category.related} heading="Related decisions" />
           </div>
         </section>
+
+        <PackagingConfigurator productName={category.name} id="category-configurator" />
 
         <section class="section section--alt">
           <div class="wrap enquiry-band">
@@ -472,10 +477,21 @@ const jsonLd = product
       align-items: start;
     }
   }
+  /* Phones read the quote form first — it would otherwise sit below the
+     entire article, at the very bottom of a long page. */
+  @media (max-width: 999px) {
+    .product-body__aside {
+      order: -1;
+    }
+  }
   @media (min-width: 1000px) {
     .product-body__inner {
       grid-template-columns: minmax(0, 1fr) 340px;
       align-items: start;
+    }
+    .product-body__aside {
+      position: sticky;
+      top: 1.5rem;
     }
   }
 </style>
