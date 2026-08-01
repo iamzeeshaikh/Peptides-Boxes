@@ -263,6 +263,10 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
       <aside class="cfg__summary" aria-label="Your configuration">
         <div class="cfg__summary-inner">
           <h3>Your configuration</h3>
+          <button type="button" class="cfg__summary-toggle" data-summary-toggle aria-expanded="false">
+            <span data-summary-count>No options selected yet</span>
+            <span data-summary-hint>Show</span>
+          </button>
           <dl class="cfg__rows" data-summary-rows>
             <div><dt>Vial size</dt><dd data-summary="vialSize">Not selected</dd></div>
             <div><dt>Vials per box</dt><dd data-summary="vialCount">Not selected</dd></div>
@@ -550,10 +554,69 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
     min-width: 0;
   }
   @media (min-width: 62rem) {
-    .cfg__summary-inner {
+    .cfg__summary {
       position: sticky;
       top: 1.5rem;
     }
+  }
+
+  /* Phones: the selections follow the visitor as a compact bar, expandable to
+     the full list, so it is always clear what has been chosen so far. */
+  @media (max-width: 61.99rem) {
+    .cfg__summary {
+      position: sticky;
+      bottom: 0;
+      z-index: 20;
+      margin-inline: calc(var(--gutter, 1rem) * -1);
+    }
+    .cfg__summary-inner {
+      border-radius: var(--radius) var(--radius) 0 0;
+      box-shadow: 0 -10px 30px rgba(8, 25, 44, 0.16);
+      padding-bottom: 0.9rem;
+    }
+    .cfg__summary-toggle {
+      display: flex;
+    }
+    .cfg__rows,
+    .cfg__aside-note {
+      display: none;
+    }
+    .cfg__summary.is-open .cfg__rows {
+      display: block;
+      max-height: 40vh;
+      overflow-y: auto;
+    }
+    .cfg__estimate {
+      padding: 0.7rem 0.9rem 0.75rem;
+    }
+    .cfg__estimate-note {
+      display: none;
+    }
+    .cfg__summary.is-open .cfg__estimate-note {
+      display: block;
+    }
+  }
+
+  .cfg__summary-toggle {
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    width: 100%;
+    margin-bottom: 0.6rem;
+    padding: 0.4rem 0;
+    background: none;
+    border: 0;
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--navy-800);
+    cursor: pointer;
+  }
+  .cfg__summary-toggle span:last-child {
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--ink-muted);
   }
   .cfg__summary-inner {
     background: var(--surface);
@@ -743,6 +806,14 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
         estimate.textContent = 'Choose a material and quantity';
       }
 
+      const chosenCount = summaryLines.length;
+      const countLabel = form.querySelector<HTMLElement>('[data-summary-count]');
+      if (countLabel) {
+        countLabel.textContent = chosenCount
+          ? `${chosenCount} option${chosenCount === 1 ? '' : 's'} selected`
+          : 'No options selected yet';
+      }
+
       if (details) {
         const parts = ['Configurator specification', ''];
         parts.push(...(summaryLines.length ? summaryLines : ['No options selected yet.']));
@@ -793,6 +864,15 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
         chosen.set('quantity', []);
       }
       refresh();
+    });
+
+    const summaryPanel = form.querySelector<HTMLElement>('.cfg__summary');
+    const summaryToggle = form.querySelector<HTMLButtonElement>('[data-summary-toggle]');
+    summaryToggle?.addEventListener('click', () => {
+      const open = summaryPanel?.classList.toggle('is-open') ?? false;
+      summaryToggle.setAttribute('aria-expanded', String(open));
+      const hint = summaryToggle.querySelector('[data-summary-hint]');
+      if (hint) hint.textContent = open ? 'Hide' : 'Show';
     });
 
     dims?.addEventListener('input', refresh);

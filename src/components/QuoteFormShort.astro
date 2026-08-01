@@ -35,16 +35,18 @@ const accept = ALLOWED_UPLOAD_EXTENSIONS.join(',');
 
   <div class="quote-mini__status" role="status" aria-live="polite" data-form-status hidden></div>
 
-  <div class="quote-mini__field">
-    <label for={`${id}-fullName`}>Name <span aria-hidden="true">*</span></label>
-    <input type="text" id={`${id}-fullName`} name="fullName" required maxlength="120" autocomplete="name" />
-    <p class="quote-mini__error" id={`${id}-fullName-error`} data-error-for="fullName" hidden></p>
-  </div>
+  <div class="quote-mini__row">
+    <div class="quote-mini__field">
+      <label for={`${id}-fullName`}>Name <span aria-hidden="true">*</span></label>
+      <input type="text" id={`${id}-fullName`} name="fullName" required maxlength="120" autocomplete="name" />
+      <p class="quote-mini__error" id={`${id}-fullName-error`} data-error-for="fullName" hidden></p>
+    </div>
 
-  <div class="quote-mini__field">
-    <label for={`${id}-email`}>Email <span aria-hidden="true">*</span></label>
-    <input type="email" id={`${id}-email`} name="email" required maxlength="200" autocomplete="email" />
-    <p class="quote-mini__error" id={`${id}-email-error`} data-error-for="email" hidden></p>
+    <div class="quote-mini__field">
+      <label for={`${id}-email`}>Email <span aria-hidden="true">*</span></label>
+      <input type="email" id={`${id}-email`} name="email" required maxlength="200" autocomplete="email" />
+      <p class="quote-mini__error" id={`${id}-email-error`} data-error-for="email" hidden></p>
+    </div>
   </div>
 
   <div class="quote-mini__field">
@@ -55,14 +57,14 @@ const accept = ALLOWED_UPLOAD_EXTENSIONS.join(',');
 
   <div class="quote-mini__field">
     <label for={`${id}-details`}>Message <span aria-hidden="true">*</span></label>
-    <textarea id={`${id}-details`} name="details" rows="4" required maxlength="4000"
+    <textarea id={`${id}-details`} name="details" rows="2" required maxlength="4000"
       placeholder="Tell us the vial, the count, and roughly how many you need."></textarea>
     <p class="quote-mini__error" id={`${id}-details-error`} data-error-for="details" hidden></p>
   </div>
 
   <div class="quote-mini__field">
     <label for={`${id}-artwork`}>Attach a file</label>
-    <p class="quote-mini__hint" id={`${id}-artwork-hint`}>Optional — PDF, image or ZIP, up to 10 MB.</p>
+    <p class="quote-mini__hint" id={`${id}-artwork-hint`}>Optional — PDF, image or ZIP (10 MB).</p>
     <input type="file" id={`${id}-artwork`} name="artwork" accept={accept}
       aria-describedby={`${id}-artwork-hint`} />
     <p class="quote-mini__error" id={`${id}-artwork-error`} data-error-for="artwork" hidden></p>
@@ -94,20 +96,32 @@ const accept = ALLOWED_UPLOAD_EXTENSIONS.join(',');
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: var(--radius);
-    padding: 1.2rem 1.25rem 1.35rem;
+    padding: 1rem 1.05rem 1.1rem;
+  }
+
+  /* Name and email sit side by side so the send button stays within reach. */
+  .quote-mini__row {
+    display: grid;
+    gap: 0.55rem;
+  }
+  @media (min-width: 26rem) {
+    .quote-mini__row {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 0.6rem;
+    }
   }
   .quote-mini__head h2 {
     font-size: 1.02rem;
     margin-bottom: 0.35rem;
   }
   .quote-mini__head p {
-    font-size: 0.82rem;
+    font-size: 0.8rem;
     color: var(--ink-muted);
-    line-height: 1.5;
-    margin: 0 0 1.1rem;
+    line-height: 1.45;
+    margin: 0 0 0.75rem;
   }
   .quote-mini__field {
-    margin-bottom: 0.85rem;
+    margin-bottom: 0.55rem;
   }
   .quote-mini label {
     display: block;
