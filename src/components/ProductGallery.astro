@@ -11,38 +11,61 @@ const { images, productName } = Astro.props;
 const [primary, ...rest] = images;
 ---
 
-<figure class="gallery">
+{/*
+  Every view is rendered into the main frame at full size and cross-faded, rather
+  than swapping the src on one image. <Picture> emits a <source srcset> that wins
+  over any src we would set, so src-swapping silently shows the old view.
+
+  The primary slide loads at high priority because it is the LCP element; the
+  others load at low priority so they are ready by the time anyone clicks a
+  thumbnail without competing for bandwidth first.
+*/}
+<figure class="gallery" data-gallery>
   <div class="gallery__main">
-    <Picture
-      src={productImage(primary!.file)}
-      alt={primary!.alt}
-      widths={[420, 640, 880]}
-      sizes="(min-width: 1000px) 540px, 92vw"
-      formats={['avif']}
-      fallbackFormat="webp"
-      loading="eager"
-      fetchpriority="high"
-      decoding="sync"
-    />
-    <figcaption>{primary!.caption}</figcaption>
+    <div class="gallery__stack">
+      {images.map((image, index) => (
+        <div class="gallery__slide" data-slide={String(index)} data-active={index === 0 ? 'true' : 'false'}>
+          <Picture
+            src={productImage(image.file)}
+            alt={image.alt}
+            widths={[420, 640, 880]}
+            sizes="(min-width: 1000px) 540px, 92vw"
+            formats={['avif']}
+            fallbackFormat="webp"
+            loading="eager"
+            fetchpriority={index === 0 ? 'high' : 'low'}
+            decoding={index === 0 ? 'sync' : 'async'}
+          />
+        </div>
+      ))}
+    </div>
+    <figcaption data-caption>{primary!.caption}</figcaption>
   </div>
 
   {
     rest.length > 0 && (
       <ul class="gallery__thumbs">
-        {rest.map((image) => (
+        {images.map((image, index) => (
           <li>
-            <Picture
-              src={productImage(image.file)}
-              alt={image.alt}
-              widths={[200, 320]}
-              sizes="(min-width: 1000px) 170px, 40vw"
-              formats={['avif']}
-              fallbackFormat="webp"
-              loading="lazy"
-              decoding="async"
-            />
-            <span>{image.caption}</span>
+            <button
+              type="button"
+              class="gallery__thumb"
+              data-thumb={String(index)}
+              aria-pressed={index === 0 ? 'true' : 'false'}
+              aria-label={`Show ${image.caption ?? image.alt}`}
+            >
+              <Picture
+                src={productImage(image.file)}
+                alt=""
+                widths={[200, 320]}
+                sizes="(min-width: 1000px) 170px, 40vw"
+                formats={['avif']}
+                fallbackFormat="webp"
+                loading="lazy"
+                decoding="async"
+              />
+              <span>{image.caption}</span>
+            </button>
           </li>
         ))}
       </ul>
@@ -61,11 +84,31 @@ const [primary, ...rest] = images;
     overflow: hidden;
     background: var(--surface-deep);
   }
+  .gallery__stack {
+    position: relative;
+  }
+  .gallery__slide {
+    opacity: 0;
+    transition: opacity 0.12s ease;
+  }
+  /* The first slide stays in flow so the frame keeps its height; the rest are
+     stacked on top of it. */
+  .gallery__slide[data-slide='0'] {
+    position: relative;
+  }
+  .gallery__slide:not([data-slide='0']) {
+    position: absolute;
+    inset: 0;
+  }
+  .gallery__slide[data-active='true'] {
+    opacity: 1;
+  }
   .gallery__main :global(img) {
     width: 100%;
-    height: auto;
+    height: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
+    display: block;
   }
   .gallery__main figcaption {
     font-size: 0.78rem;
@@ -86,16 +129,37 @@ const [primary, ...rest] = images;
   }
   .gallery__thumbs li {
     margin: 0;
+  }
+  .gallery__thumb {
+    display: block;
+    width: 100%;
+    padding: 0;
     border: 1px solid var(--line);
     border-radius: var(--radius);
     overflow: hidden;
     background: var(--surface-deep);
+    cursor: pointer;
+    text-align: left;
+    font: inherit;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .gallery__thumb:hover {
+    border-color: var(--ink-muted);
+  }
+  .gallery__thumb:focus-visible {
+    outline: 2px solid var(--accent, #0b5cab);
+    outline-offset: 2px;
+  }
+  .gallery__thumb[aria-pressed='true'] {
+    border-color: var(--ink, #111);
+    box-shadow: inset 0 0 0 1px var(--ink, #111);
   }
   .gallery__thumbs :global(img) {
     width: 100%;
     height: auto;
     aspect-ratio: 1 / 1;
     object-fit: cover;
+    display: block;
   }
   .gallery__thumbs span {
     display: block;
@@ -106,4 +170,33 @@ const [primary, ...rest] = images;
     border-top: 1px solid var(--line-soft);
     line-height: 1.45;
   }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gallery__slide {
+      transition: none;
+    }
+  }
 </style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-gallery]').forEach((gallery) => {
+    const slides = [...gallery.querySelectorAll<HTMLElement>('[data-slide]')];
+    const thumbs = [...gallery.querySelectorAll<HTMLButtonElement>('[data-thumb]')];
+    const caption = gallery.querySelector<HTMLElement>('[data-caption]');
+    if (slides.length < 2 || thumbs.length < 2) return;
+
+    // Captions live on the thumbnails already, so read them from there rather
+    // than duplicating the data into the script.
+    const captions = thumbs.map((t) => t.querySelector('span')?.textContent ?? '');
+
+    function show(index: number) {
+      slides.forEach((slide, i) => slide.setAttribute('data-active', String(i === index)));
+      thumbs.forEach((thumb, i) => thumb.setAttribute('aria-pressed', String(i === index)));
+      if (caption) caption.textContent = captions[index] ?? '';
+    }
+
+    thumbs.forEach((thumb, index) => {
+      thumb.addEventListener('click', () => show(index));
+    });
+  });
+</script>
