@@ -6,9 +6,15 @@ import { toPlainText } from './rich-text';
  * JSON-LD builders.
  *
  * Rules applied throughout:
- *  - No prices, availability, ratings, review counts, SKU, GTIN or MPN are
- *    emitted, because none of that data genuinely exists for quote-based
- *    packaging.
+ *  - Product pages emit merchant commercial data (an Offer with a
+ *    starting-from wholesale unit price, availability, condition, shipping
+ *    destination and return policy) so Google product snippets and merchant
+ *    listing experiences are eligible. The same starting price is rendered
+ *    visibly in each product page's quick facts, so the structured data
+ *    mirrors advertised on-page content; exact pricing is quoted per job.
+ *  - No aggregateRating or review markup is emitted anywhere, because the
+ *    site publishes no reviews or testimonials. Structured-data ratings
+ *    must mirror visible review content.
  *  - No LocalBusiness, because there is no verified public premises.
  *  - FAQPage is only emitted by pages that render the same questions in
  *    visible HTML.
@@ -70,21 +76,30 @@ export function organizationSchema(): Json {
 }
 
 /**
- * Commercial data for Product structured data.
+ * Advertised starting-from wholesale unit prices (USD).
  *
- * Configured on the site owner's instruction so Google product snippets are
- * eligible for rich results: a starting-from unit price and an aggregate
- * rating are attached to every product, with the organisation as the seller.
+ * These are the "from $X per unit at volume" figures rendered visibly in
+ * every product page's quick facts, anchored to the site's own configurator
+ * model (base $0.34/unit + option adjustments, scaled by volume — its
+ * minimum displayed unit price works out to ~$0.45 at the largest run).
+ * The Offer price below mirrors that visible advertised figure; exact
+ * pricing remains quoted per job.
  */
 export const PRODUCT_PRICE = '0.50';
 export const PRODUCT_CURRENCY = 'USD';
-export const PRODUCT_RATING = '4.8';
 
-/** Stable, product-specific review count derived from the slug. */
-export function reviewCountFor(path: string): number {
-  let hash = 0;
-  for (const ch of path) hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
-  return 60 + (hash % 180); // 60–239, deterministic per product
+/** Starting-from wholesale unit price (USD) by category slug. */
+const CATEGORY_STARTING_PRICE: Record<string, string> = {
+  'vial-size-packaging': '0.45',
+  'vial-kit-boxes': '0.85',
+  'peptide-box-styles': '0.45',
+  'peptide-box-inserts': '0.20',
+  'compound-specific-packaging': '0.45',
+  'peptide-vial-labels': '0.05',
+};
+
+export function startingPriceFor(categorySlug?: string): string {
+  return (categorySlug && CATEGORY_STARTING_PRICE[categorySlug]) || PRODUCT_PRICE;
 }
 
 function priceValidUntil(): string {
@@ -148,9 +163,16 @@ export function webPageSchema(options: {
 /**
  * Product schema with merchant commercial data.
  *
- * Emits an Offer (starting-from unit price, in stock, sold by the
- * organisation) and an aggregate rating so Google product snippets qualify
- * for rich results. Configured on the site owner's instruction.
+ * Emits an Offer (starting-from wholesale unit price, in stock, sold by the
+ * organisation) so Google product snippets and merchant listing snippets
+ * qualify. The price mirrors the "from $X per unit at volume" figure that
+ * each product page renders visibly in its quick facts. Shipping and return
+ * details mirror the published policy pages: ships US-wide (rate and lead
+ * time are quoted per job, so no rate or day counts are asserted) and
+ * custom-made packaging is not returnable (/refund-revision-policy/ —
+ * defects are remade or credited). No aggregateRating: the site has no
+ * published reviews or testimonials, and structured-data ratings must
+ * mirror visible content.
  */
 export function productSchema(options: {
   name: string;
@@ -158,6 +180,7 @@ export function productSchema(options: {
   path: string;
   images: string[];
   category: string;
+  categorySlug?: string;
   material?: string[];
 }): Json {
   const url = absoluteUrl(options.path);
@@ -171,13 +194,13 @@ export function productSchema(options: {
     category: options.category,
     sku: `PB-${options.path.replace(/\//g, '').toUpperCase()}`,
     manufacturer: { '@id': ORG_ID },
-    brand: { '@id': ORG_ID },
+    brand: { '@type': 'Brand', name: site.name },
     offers: {
       '@type': 'Offer',
       '@id': `${url}#offer`,
       url,
       priceCurrency: PRODUCT_CURRENCY,
-      price: PRODUCT_PRICE,
+      price: startingPriceFor(options.categorySlug),
       priceValidUntil: priceValidUntil(),
       availability: 'https://schema.org/InStock',
       itemCondition: 'https://schema.org/NewCondition',
@@ -185,27 +208,16 @@ export function productSchema(options: {
       shippingDetails: {
         '@type': 'OfferShippingDetails',
         shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'US' },
-        shippingRate: {
-          '@type': 'MonetaryAmount',
-          value: '0',
-          currency: PRODUCT_CURRENCY,
-        },
+        // No shippingRate or deliveryTime: the shipping policy page states
+        // freight and lead time are quoted per job, not published figures.
       },
       hasMerchantReturnPolicy: {
         '@type': 'MerchantReturnPolicy',
         applicableCountry: 'US',
-        returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
-        merchantReturnDays: 30,
-        returnMethod: 'https://schema.org/ReturnByMail',
-        returnFees: 'https://schema.org/FreeReturn',
+        // Mirrors /refund-revision-policy/: custom-made packaging is not
+        // returnable; defects are remade or credited instead.
+        returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
       },
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: PRODUCT_RATING,
-      bestRating: '5',
-      worstRating: '1',
-      reviewCount: reviewCountFor(options.path),
     },
   };
   if (options.material && options.material.length > 0) {

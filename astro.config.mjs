@@ -51,11 +51,17 @@ export default defineConfig({
      */
     csp: {
       algorithm: 'SHA-256',
+      // The ZeeOps chat widget (chat.zeeops.dev) needs script-src,
+      // connect-src and img-src; without all three the browser refuses to
+      // run the widget even though its <script> tag is in the page.
+      scriptDirective: {
+        resources: ["'self'", 'https://chat.zeeops.dev'],
+      },
       directives: [
         "default-src 'self'",
-        "img-src 'self' data:",
+        "img-src 'self' data: https://chat.zeeops.dev",
         "font-src 'self'",
-        "connect-src 'self'",
+        "connect-src 'self' https://chat.zeeops.dev",
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self'",

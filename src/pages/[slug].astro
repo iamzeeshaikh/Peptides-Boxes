@@ -23,6 +23,7 @@ import {
   graph,
   organizationSchema,
   productSchema,
+  startingPriceFor,
   webPageSchema,
 } from '../lib/schema';
 
@@ -51,6 +52,13 @@ const category: Category | null = kind === 'category' ? getCategory(slug) : null
 
 const parentCategory = product ? getCategory(product.category) : null;
 const page = product ?? category!;
+
+/**
+ * Advertised starting-from wholesale unit price. Rendered visibly in the
+ * quick facts so the Offer price in the Product JSON-LD mirrors on-page
+ * content; exact pricing is still quoted per job.
+ */
+const startingPrice = product ? startingPriceFor(parentCategory!.slug) : null;
 
 const crumbs = product
   ? [
@@ -86,6 +94,7 @@ const jsonLd = product
           new URL(productImage(image.file).src, site.url).toString(),
         ),
         category: parentCategory!.name,
+        categorySlug: parentCategory!.slug,
         material: product.facets.materials,
       }),
       faqSchema(product.faqs),
@@ -148,6 +157,10 @@ const jsonLd = product
                 <div>
                   <dt>Inserts</dt>
                   <dd>{product.facets.inserts.slice(0, 3).join(', ')}</dd>
+                </div>
+                <div>
+                  <dt>Wholesale pricing</dt>
+                  <dd>From ${startingPrice} per unit at volume — exact price quoted per job</dd>
                 </div>
               </dl>
 
