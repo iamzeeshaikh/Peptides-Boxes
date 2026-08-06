@@ -77,7 +77,7 @@ function formatDate(value: string): string {
             <a class="featured__media" href={`/blog/${featured.id}/`} tabindex="-1" aria-hidden="true">
               <Picture
                 src={productImage(featured.data.heroImage)}
-                alt=""
+                alt={featured.data.heroAlt}
                 widths={[420, 640, 900]}
                 sizes="(min-width: 900px) 480px, 92vw"
                 formats={['avif']}

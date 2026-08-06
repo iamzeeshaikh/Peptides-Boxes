@@ -21,7 +21,7 @@ const image = productImage(primary.file);
   <a class="product-card__media" href={product.path} tabindex="-1" aria-hidden="true">
     <Picture
       src={image}
-      alt=""
+      alt={primary.alt}
       widths={[280, 420, 560]}
       sizes="(min-width: 1100px) 280px, (min-width: 700px) 33vw, 90vw"
       formats={['avif']}

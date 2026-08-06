@@ -8,7 +8,7 @@ import { glob } from 'astro/loaders';
  * contents without any client-side work.
  */
 const blog = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
+  loader: glob({ pattern: ['**/*.md', '!**/._*'], base: './src/content/blog' }),
   schema: z.object({
     title: z.string(),
     /** H1 on the article page, when it differs from the meta title. */

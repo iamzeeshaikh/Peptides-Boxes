@@ -19,6 +19,8 @@ export async function listPages() {
   async function walk(dir) {
     const entries = await readdir(dir, { withFileTypes: true });
     for (const entry of entries) {
+      // Skip exFAT/macOS AppleDouble sidecar files (`._foo`).
+      if (entry.name.startsWith('._')) continue;
       const full = join(dir, entry.name);
       if (entry.isDirectory()) {
         if (entry.name === '_astro') continue;
