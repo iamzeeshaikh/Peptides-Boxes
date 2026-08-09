@@ -1,6 +1,7 @@
 ---
 import { Font } from 'astro:assets';
 import { site, absoluteUrl } from '../config/site';
+import { productImage } from '../lib/images';
 import AnnouncementBar from '../components/AnnouncementBar.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -35,6 +36,9 @@ const {
 } = Astro.props;
 
 const canonical = absoluteUrl(path);
+// Pages that don't nominate a hero still get shared and quoted by AI crawlers,
+// so they fall back to the same image the homepage uses rather than nothing.
+const shareImage = ogImage ?? absoluteUrl(productImage('luxury-peptide-packaging-3.png').src);
 const robots = indexable
   ? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
   : 'noindex, follow';
@@ -66,13 +70,13 @@ const robots = indexable
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    {ogImage && <meta property="og:image" content={ogImage} />}
-    {ogImage && <meta property="og:image:alt" content={title} />}
+    <meta property="og:image" content={shareImage} />
+    <meta property="og:image:alt" content={title} />
 
-    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-    {ogImage && <meta name="twitter:image" content={ogImage} />}
+    <meta name="twitter:image" content={shareImage} />
 
     <meta name="theme-color" content="#08192c" />
     <meta name="format-detection" content="telephone=no" />
