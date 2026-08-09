@@ -32,6 +32,14 @@ export function organizationSchema(): Json {
     name: site.name,
     legalName: site.legalName,
     url: `${site.url}/`,
+    // Google needs a logo on Organization to consider the knowledge-panel /
+    // brand treatments; without it the node was ineligible.
+    logo: {
+      '@type': 'ImageObject',
+      url: `${site.url}/apple-touch-icon.png`,
+      width: 180,
+      height: 180,
+    },
     description: site.shortDescription,
     slogan: site.tagline,
     knowsAbout: [
