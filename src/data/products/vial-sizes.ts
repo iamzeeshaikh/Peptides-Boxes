@@ -519,7 +519,7 @@ export const vialSizeProducts: Product[] = [
           { text: 'Supply print-ready PDF, fonts outlined, 300 dpi images, 3 mm bleed.' },
         ],
         outro: [
-          'Full file requirements, including how we handle spot colours and overprint, are on the [artwork guidelines](/artwork-guidelines/) page.',
+          'Full file requirements, including how we handle spot colours and overprint, are on the [artwork guidelines for print files](/artwork-guidelines/) page.',
         ],
       },
       {
@@ -583,7 +583,7 @@ export const vialSizeProducts: Product[] = [
       {
         q: 'Can the box hold a vial and a syringe or diluent ampoule together?',
         a: [
-          'Yes. The insert simply gains a second cavity profile. Mixed-component layouts are common and are covered in more depth on our [kit box](/vial-kit-boxes/) pages.',
+          'Yes. The insert simply gains a second cavity profile. Mixed-component layouts are common and are covered in more depth on our [multi-vial kit boxes](/vial-kit-boxes/) pages.',
         ],
       },
       {

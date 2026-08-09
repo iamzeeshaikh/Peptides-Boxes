@@ -42,7 +42,7 @@ export const categories: Category[] = [
           { term: 'Artwork can usually carry across', text: 'Colours, typography and finishing translate between sizes; the die line does not.' },
         ],
         outro: [
-          'If the volume is still moving, the practical sequence in our guide to [choosing boxes for 2ml, 3ml, 5ml and 10ml vials](/blog/how-to-choose-boxes-for-vial-sizes/) sets out what to lock down first.',
+          'If the volume is still moving, the practical sequence in our guide to [choosing boxes for common vial sizes](/blog/how-to-choose-boxes-for-vial-sizes/) sets out what to lock down first.',
         ],
       },
       {
@@ -55,7 +55,7 @@ export const categories: Category[] = [
           { term: 'A physical sample', text: 'Always more reliable than a drawing, and usually faster.' },
         ],
         outro: [
-          'If you are taking these yourself, our note on [where to measure a vial and what people get wrong](/blog/how-to-measure-a-vial-for-custom-packaging/) covers the method in five minutes.',
+          'If you are taking these yourself, our note on [how to measure a vial correctly](/blog/how-to-measure-a-vial-for-custom-packaging/) covers the method in five minutes.',
         ],
       },
     ],
@@ -164,7 +164,7 @@ export const categories: Category[] = [
           },
         ],
         outro: [
-          'That last threshold is the one that changes the structure rather than just the insert, and it is worked through on the [ten-vial page](/10-vial-kit-boxes/).',
+          'That last threshold is the one that changes the structure rather than just the insert, and it is worked through on the [ten-vial kit boxes](/10-vial-kit-boxes/).',
         ],
       },
       {
@@ -194,7 +194,7 @@ export const categories: Category[] = [
           { term: 'Position marking', text: 'Printed numbering or names so the user knows which is which.' },
         ],
         outro: [
-          'Cutting several unlike profiles into one component is normally a foam or formed-tray job — the [insert comparison](/custom-box-inserts/) covers which suits which count.',
+          'Cutting several unlike profiles into one component is normally a foam or formed-tray job — the [custom box insert options](/custom-box-inserts/) covers which suits which count.',
         ],
       },
     ],
@@ -473,7 +473,7 @@ export const categories: Category[] = [
         ],
         outro: [
           'Getting a fit sample made is stage four of a project and the cheapest place to catch a problem — the [full sequence is set out here](/how-to-order/).',
-          'Where every vial must sit at an identical height rather than merely be held, a [formed tray](/peptide-boxes-blister-tray/) is the only insert that guarantees it.',
+          'Where every vial must sit at an identical height rather than merely be held, a [blister tray peptide boxes](/peptide-boxes-blister-tray/) is the only insert that guarantees it.',
         ],
       },
     ],
@@ -574,7 +574,7 @@ export const categories: Category[] = [
           { term: 'They do not confer compliance', text: 'Packaging cannot make a product compliant with any regulation. That determination is yours.' },
         ],
         outro: [
-          'The full statement of scope and responsibility is set out on the [packaging disclaimer](/packaging-disclaimer/) page.',
+          'The full statement of scope and responsibility is set out on the [our packaging disclaimer](/packaging-disclaimer/) page.',
         ],
       },
       {
@@ -727,7 +727,7 @@ export const categories: Category[] = [
           { term: 'No overlaminate on a handled vial', text: 'Ink alone rubs off. A laminate or varnish is what makes print survive.' },
         ],
         outro: [
-          'Barcode sizing is the fifth, and it is a file-setup problem rather than a material one — the constraints are on the [artwork requirements](/artwork-guidelines/) page.',
+          'Barcode sizing is the fifth, and it is a file-setup problem rather than a material one — the constraints are on the [artwork requirements for printing](/artwork-guidelines/) page.',
         ],
       },
       {
@@ -738,7 +738,7 @@ export const categories: Category[] = [
           { term: 'Mixed supply', text: 'Some customers take rolls for production and sheets for sampling and internal use.' },
         ],
         outro: [
-          'Roll format has to match your applicator, and it is worth confirming core size and winding direction at the [quote stage](/request-a-quote/) rather than after production.',
+          'Roll format has to match your applicator, and it is worth confirming core size and winding direction at the [request a packaging quote](/request-a-quote/) rather than after production.',
         ],
       },
     ],

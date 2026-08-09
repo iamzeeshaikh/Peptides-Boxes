@@ -429,7 +429,7 @@ export const compoundProducts: Product[] = [
           { text: 'Responsibility for what appears on the pack rests entirely with you.' },
         ],
         outro: [
-          'File preparation requirements, including how to supply die lines and separations, are on the [artwork guidelines](/artwork-guidelines/) page.',
+          'File preparation requirements, including how to supply die lines and separations, are on the [artwork guidelines for print files](/artwork-guidelines/) page.',
         ],
       },
       {
@@ -1228,7 +1228,7 @@ export const compoundProducts: Product[] = [
           { term: 'Recyclable paper-based stock', text: 'Available when paired with paperboard cradles rather than foam.' },
         ],
         outro: [
-          'Kit cartons carry more weight than their size suggests once every position is filled, which is why board is specified against the loaded pack — see the [caliper guidance](/packaging-materials/).',
+          'Kit cartons carry more weight than their size suggests once every position is filled, which is why board is specified against the loaded pack — see the [board caliper and material guidance](/packaging-materials/).',
         ],
       },
       {

@@ -97,4 +97,4 @@ Nine of these ten are decisions made before anything is manufactured. That is th
 
 Spending an extra day at the specification stage — getting the vial measured properly, listing every component, settling the layout, deciding where labels will be applied — is the highest-return time in the whole project.
 
-If you would rather not work through it alone, send the vial and tell us how the pack travels. The [ordering process](/how-to-order/) is built to surface these questions before they become expensive.
+If you would rather not work through it alone, send the vial and tell us how the pack travels. The [how to place an order](/how-to-order/) is built to surface these questions before they become expensive.

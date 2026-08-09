@@ -138,7 +138,7 @@ export const faqGroups: FaqGroup[] = [
         q: 'What file format should artwork be supplied in?',
         a: [
           'Print-ready PDF, built on our supplied die line at 100%, with fonts outlined, images at 300 dpi at final size, 3 mm bleed and any spot colours named explicitly rather than converted.',
-          'Full requirements are on the [artwork guidelines](/artwork-guidelines/) page.',
+          'Full requirements are on the [artwork guidelines for print files](/artwork-guidelines/) page.',
         ],
       },
       {
@@ -230,7 +230,7 @@ export const faqGroups: FaqGroup[] = [
       {
         q: 'Where is the full disclaimer?',
         a: [
-          'On the [packaging disclaimer](/packaging-disclaimer/) page, which sets out the scope of what we supply and where responsibility rests in full.',
+          'On the [our packaging disclaimer](/packaging-disclaimer/) page, which sets out the scope of what we supply and where responsibility rests in full.',
         ],
       },
     ],

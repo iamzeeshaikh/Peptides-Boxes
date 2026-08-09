@@ -61,7 +61,7 @@ Internal box height is derived from this plus clearance, so that the lid or the 
 
 The distance from the base to the point where the straight body starts curving inward. This tells us how deep a cavity can be before it stops gripping useful glass, and it is what determines whether a raised paperboard platform will hold the vial at its body or slip up to its neck.
 
-It is also the number that sets the usable height of a [vial label](/custom-peptide-vial-labels/), since a label that runs onto the shoulder curve will lift at the edges.
+It is also the number that sets the usable height of a [custom peptide vial labels](/custom-peptide-vial-labels/), since a label that runs onto the shoulder curve will lift at the edges.
 
 ## The mistake almost everyone makes
 

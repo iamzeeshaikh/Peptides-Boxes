@@ -113,4 +113,4 @@ A loose vial rattling inside a foiled box undoes everything the exterior achieve
 
 ## Before you brief a designer
 
-Get the die line first. Panel proportions on a packaging structure are unforgiving, and artwork designed to a rectangle that does not match the actual carton has to be redrawn. Foil and emboss elements also need to be supplied as separate vector layers rather than as visual effects in the design file — the [artwork guidelines](/artwork-guidelines/) page sets out exactly how.
+Get the die line first. Panel proportions on a packaging structure are unforgiving, and artwork designed to a rectangle that does not match the actual carton has to be redrawn. Foil and emboss elements also need to be supplied as separate vector layers rather than as visual effects in the design file — the [artwork guidelines for print files](/artwork-guidelines/) page sets out exactly how.

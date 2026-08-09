@@ -111,7 +111,7 @@ export const policies: Policy[] = [
           { text: 'You can withdraw consent to be contacted at any time.' },
         ],
         outro: [
-          'Requests should be sent through the [contact page](/contact/) and we will respond within a reasonable period. Depending on where you live, you may have additional statutory rights, and we will honour those where they apply.',
+          'Requests should be sent through the [contact our packaging team](/contact/) and we will respond within a reasonable period. Depending on where you live, you may have additional statutory rights, and we will honour those where they apply.',
         ],
       },
       {
@@ -157,7 +157,7 @@ export const policies: Policy[] = [
           { text: 'We are not affiliated with, endorsed by or licensed by any pharmaceutical manufacturer or brand owner.' },
         ],
         outro: [
-          'The full scope statement is on the [packaging disclaimer](/packaging-disclaimer/) page and forms part of these terms.',
+          'The full scope statement is on the [our packaging disclaimer](/packaging-disclaimer/) page and forms part of these terms.',
         ],
       },
       {
@@ -200,7 +200,7 @@ export const policies: Policy[] = [
           { text: 'You are responsible for providing a correct and accessible delivery address.' },
         ],
         outro: [
-          'Dispatch and delivery detail is on the [shipping policy](/shipping-policy/) page.',
+          'Dispatch and delivery detail is on the [our shipping policy](/shipping-policy/) page.',
         ],
       },
       {
@@ -408,7 +408,7 @@ export const policies: Policy[] = [
           { term: '4. Quote the job reference', text: 'It lets us compare against the retained approved sample immediately.' },
         ],
         outro: [
-          'Raise it through the [contact page](/contact/) and it will be routed to the person who ran the job.',
+          'Raise it through the [contact our packaging team](/contact/) and it will be routed to the person who ran the job.',
         ],
       },
       {
@@ -616,7 +616,7 @@ export const policies: Policy[] = [
           'If any part of this site is difficult or impossible for you to use, please tell us. Describe what you were trying to do, which page, and what assistive technology or browser you were using if you know it.',
         ],
         outro: [
-          'Get in touch through the [contact page](/contact/). Accessibility problems are treated as defects and fixed, not logged as enhancements.',
+          'Get in touch through the [contact our packaging team](/contact/). Accessibility problems are treated as defects and fixed, not logged as enhancements.',
         ],
       },
       {

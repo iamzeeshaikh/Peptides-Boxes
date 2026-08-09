@@ -62,11 +62,11 @@ export const guides: Guide[] = [
           },
           {
             term: '4. The structure',
-            text: 'Folding, assembled or split. The [box styles](/peptide-box-styles/) hub compares all eight constructions, including where each fails.',
+            text: 'Folding, assembled or split. The [peptide box style options](/peptide-box-styles/) hub compares all eight constructions, including where each fails.',
           },
           {
             term: '5. The insert',
-            text: 'Paperboard, foam or formed tray, weighed against cost, protection and recyclability on the [inserts](/peptide-box-inserts/) hub.',
+            text: 'Paperboard, foam or formed tray, weighed against cost, protection and recyclability on the [peptide box inserts](/peptide-box-inserts/) hub.',
           },
           {
             term: '6. Material and print',
@@ -103,7 +103,7 @@ export const guides: Guide[] = [
           { text: 'We do not provide graphic design. Free design support means die lines, structural advice and preflight.' },
         ],
         outro: [
-          'The full statement of scope sits on the [packaging disclaimer](/packaging-disclaimer/) page.',
+          'The full statement of scope sits on the [our packaging disclaimer](/packaging-disclaimer/) page.',
         ],
       },
       {
@@ -283,7 +283,7 @@ export const guides: Guide[] = [
           { term: 'Laminated platform', text: 'Two bonded layers where a single sheet would flex.' },
         ],
         outro: [
-          'Grain direction matters more on inserts than on cartons: a fold running across the grain cracks, and a fold running with it does not. It is one reason we cut inserts rather than adapting generic ones — the detail is on the [packaging materials](/packaging-materials/) page.',
+          'Grain direction matters more on inserts than on cartons: a fold running across the grain cracks, and a fold running with it does not. It is one reason we cut inserts rather than adapting generic ones — the detail is on the [board and material options](/packaging-materials/) page.',
         ],
       },
       {
@@ -523,7 +523,7 @@ export const guides: Guide[] = [
           { term: 'Label films', text: 'Take CMYK, spot colour and variable data; protection comes from an overlaminate or UV varnish.' },
         ],
         outro: [
-          'What a substrate can carry is often what settles the finishing decision, which is why material and print are chosen together rather than in sequence — see [packaging materials](/packaging-materials/).',
+          'What a substrate can carry is often what settles the finishing decision, which is why material and print are chosen together rather than in sequence — see [board and material options](/packaging-materials/).',
         ],
       },
       {
@@ -536,7 +536,7 @@ export const guides: Guide[] = [
           { text: 'Ask for a physical sample on anything with foil, soft-touch or deboss. They do not proof on screen.' },
         ],
         outro: [
-          'File-level requirements, including how layers should be named, are set out on the [artwork guidelines](/artwork-guidelines/) page.',
+          'File-level requirements, including how layers should be named, are set out on the [artwork guidelines for print files](/artwork-guidelines/) page.',
         ],
       },
     ],
@@ -659,7 +659,7 @@ export const guides: Guide[] = [
           { term: 'Limits', text: 'Fine print detail — the flute structure shows through small reversed type — and surface finish.' },
         ],
         outro: [
-          'The point at which a printed carton should become a corrugated case is usually the loaded weight. Ten filled 10ml vials is roughly where we stop recommending folding board for a pack that ships on its own; the [shipping box](/peptide-shipping-boxes/) page covers the outer specification.',
+          'The point at which a printed carton should become a corrugated case is usually the loaded weight. Ten filled 10ml vials is roughly where we stop recommending folding board for a pack that ships on its own; the [peptide shipping boxes](/peptide-shipping-boxes/) page covers the outer specification.',
         ],
       },
       {
@@ -829,7 +829,7 @@ export const guides: Guide[] = [
           { term: 'Digital proof', text: 'For colour and layout sign-off before anything is made.' },
         ],
         outro: [
-          'What we do not check is content. Accuracy, claims, mandatory statements and regulatory requirements are yours to review. The file requirements are on the [artwork guidelines](/artwork-guidelines/) page.',
+          'What we do not check is content. Accuracy, claims, mandatory statements and regulatory requirements are yours to review. The file requirements are on the [artwork guidelines for print files](/artwork-guidelines/) page.',
         ],
       },
       {
@@ -1052,7 +1052,7 @@ export const guides: Guide[] = [
           { term: 'Delivery', text: 'By email for anything under 10 MB, or through a file transfer link for larger sets.' },
         ],
         outro: [
-          'Artwork is stage three of five; if you are not sure what has to happen before or after it, the [ordering sequence](/how-to-order/) sets it out.',
+          'Artwork is stage three of five; if you are not sure what has to happen before or after it, the [our ordering process](/how-to-order/) sets it out.',
         ],
       },
       {

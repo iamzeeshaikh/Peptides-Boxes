@@ -216,7 +216,7 @@ export const labelProducts: Product[] = [
           { text: 'If a thermal transfer zone is needed, mark it clearly as a separate layer.' },
         ],
         outro: [
-          'The complete file specification, including how we handle spot colours and separations, is on the [artwork guidelines](/artwork-guidelines/) page.',
+          'The complete file specification, including how we handle spot colours and separations, is on the [artwork guidelines for print files](/artwork-guidelines/) page.',
         ],
       },
       {

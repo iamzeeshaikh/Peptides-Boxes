@@ -386,7 +386,7 @@ export const boxStyleProducts: Product[] = [
           { term: 'E-flute corrugated', text: 'For larger cartons where a folding board would be too flexible; still tuck-end in principle.' },
         ],
         outro: [
-          'How caliper, coating and fibre direction affect a folded carton is covered in more depth on the [packaging materials](/packaging-materials/) page.',
+          'How caliper, coating and fibre direction affect a folded carton is covered in more depth on the [board and material options](/packaging-materials/) page.',
         ],
       },
       {
@@ -1828,7 +1828,7 @@ export const boxStyleProducts: Product[] = [
           { term: 'Recyclable paper-based construction', text: 'Possible with uncoated wraps and paperboard inserts, though foil and magnets have to be considered.' },
         ],
         outro: [
-          'Specialty wrap papers behave very differently from standard art paper under foil and deboss, which is why we choose them against physical swatches rather than from the [substrate reference](/packaging-materials/) alone.',
+          'Specialty wrap papers behave very differently from standard art paper under foil and deboss, which is why we choose them against physical swatches rather than from the [board and substrate reference](/packaging-materials/) alone.',
         ],
       },
       {
@@ -2077,7 +2077,7 @@ export const boxStyleProducts: Product[] = [
           { term: 'Kraft board', text: 'A strong contrast between brown board and a clear window.' },
         ],
         outro: [
-          'Removing board from a panel costs stiffness, so the caliper often has to rise to compensate — how caliper is specified against panel span is covered in the [materials reference](/packaging-materials/).',
+          'Removing board from a panel costs stiffness, so the caliper often has to rise to compensate — how caliper is specified against panel span is covered in the [board and material reference](/packaging-materials/).',
         ],
       },
       {
@@ -2119,7 +2119,7 @@ export const boxStyleProducts: Product[] = [
           { text: 'Artwork arrives as print-ready PDF with 3 mm bleed, outlined type and 300 dpi links.' },
         ],
         outro: [
-          'Setting up a window correctly in the artwork file is one of the most common places files go wrong — the layer conventions we need are on the [artwork guidelines](/artwork-guidelines/) page.',
+          'Setting up a window correctly in the artwork file is one of the most common places files go wrong — the layer conventions we need are on the [artwork guidelines for print files](/artwork-guidelines/) page.',
         ],
       },
       {

@@ -354,10 +354,10 @@ export const insertProducts: Product[] = [
           { term: 'E-flute corrugated', text: 'For partitions carrying heavier vials, where the flute adds stiffness.' },
           { term: 'Recycled board', text: 'Higher recycled content, with slightly less consistent folding behaviour.' },
           { term: 'Coated board', text: 'A laminated or coated surface where the insert needs to resist marking.' },
-          { term: 'Matching the carton', text: 'An insert cut from the same grade as its [folding carton](/tuck-end-peptide-boxes/) keeps the pack in one material and one delivery.' },
+          { term: 'Matching the carton', text: 'An insert cut from the same grade as its [tuck end peptide boxes](/tuck-end-peptide-boxes/) keeps the pack in one material and one delivery.' },
         ],
         outro: [
-          'Fibre direction matters more on inserts than on cartons. Folds running across the grain crack; folds running with it stay clean. It is one of the reasons we cut inserts rather than sourcing generic ones — the detail is covered on the [packaging materials](/packaging-materials/) page.',
+          'Fibre direction matters more on inserts than on cartons. Folds running across the grain crack; folds running with it stay clean. It is one of the reasons we cut inserts rather than sourcing generic ones — the detail is covered on the [board and material options](/packaging-materials/) page.',
         ],
       },
       {
@@ -627,7 +627,7 @@ export const insertProducts: Product[] = [
           { term: 'PVC', text: 'Very formable and inexpensive, though increasingly avoided on recyclability grounds.' },
           { term: 'PP', text: 'More flexible and heat-tolerant; less clear than PET.' },
           { term: 'Moulded pulp', text: 'A paper-based formed tray. Opaque, matte, and recyclable with paper — a genuine alternative when clarity is not needed.' },
-          { term: 'Choosing between them', text: 'Clarity, recyclability and cost pull in different directions; the [substrate reference](/packaging-materials/) sets out what each family gives up.' },
+          { term: 'Choosing between them', text: 'Clarity, recyclability and cost pull in different directions; the [board and substrate reference](/packaging-materials/) sets out what each family gives up.' },
         ],
         outro: [
           'If clarity is not essential, moulded pulp is worth considering: it forms like plastic, recycles like paper, and gives a distinctly different look. We will send samples of both so the difference is tangible.',
@@ -643,7 +643,7 @@ export const insertProducts: Product[] = [
           { term: 'Tray flange', text: 'A rim that rests on the box walls, transferring load away from the base.' },
         ],
         outro: [
-          'Flange design is what lets a loaded tray transfer weight into the box walls rather than the base panel — the load path that matters most on [higher-count packs](/10-vial-kit-boxes/).',
+          'Flange design is what lets a loaded tray transfer weight into the box walls rather than the base panel — the load path that matters most on [ten-vial kit boxes](/10-vial-kit-boxes/).',
         ],
       },
       {
@@ -929,7 +929,7 @@ export const insertProducts: Product[] = [
           { term: 'Plain outer', text: 'Some shippers deliberately keep the outside unbranded. We can supply completely plain cartons.' },
         ],
         outro: [
-          'Whatever is printed on the outer, keep the carrier label area matte and flat — the reasoning is the same as for any [applied-label zone](/artwork-guidelines/).',
+          'Whatever is printed on the outer, keep the carrier label area matte and flat — the reasoning is the same as for any [artwork and label zone guidelines](/artwork-guidelines/).',
         ],
       },
       {
