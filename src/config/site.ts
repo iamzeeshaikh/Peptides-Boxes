@@ -58,8 +58,8 @@ export const site = {
     label: 'Email us',
   } satisfies ContactChannel,
 
-  phone: fromEnv(env.PUBLIC_PHONE) ?? '+15033580443',
-  phoneDisplay: fromEnv(env.PUBLIC_PHONE_DISPLAY) ?? '(503) 358-0443',
+  phone: fromEnv(env.PUBLIC_PHONE) ?? '+15034614788',
+  phoneDisplay: fromEnv(env.PUBLIC_PHONE_DISPLAY) ?? '(503) 461-4788',
   address: {
     street: '639 70th St',
     locality: 'Brooklyn',
