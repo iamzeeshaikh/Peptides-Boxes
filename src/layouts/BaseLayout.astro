@@ -54,15 +54,18 @@ const robots = indexable
         strict CSP emits no hash for `is:inline` scripts. */}
     <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-S20Q6NTP0C"></script>
     <script>
-      const w = window as unknown as { dataLayer: unknown[] };
+      const w = window as unknown as { dataLayer: unknown[]; gtag?: (...args: unknown[]) => void };
       w.dataLayer = w.dataLayer || [];
       /* gtag.js reads the arguments object back out of the queue. */
       const gtag = function () {
         w.dataLayer.push(arguments);
       } as (...args: unknown[]) => void;
+      /* Exposed globally so /ga4-events.js can send the conversion events. */
+      w.gtag = gtag;
       gtag('js', new Date());
       gtag('config', 'G-S20Q6NTP0C');
     </script>
+    <script is:inline defer src="/ga4-events.js"></script>
 
     <title>{title}</title>
     <meta name="description" content={description} />
