@@ -50,6 +50,20 @@ const robots = indexable
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
+    {/* Google Analytics 4. The config runs from a bundled script because the
+        strict CSP emits no hash for `is:inline` scripts. */}
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-S20Q6NTP0C"></script>
+    <script>
+      const w = window as unknown as { dataLayer: unknown[] };
+      w.dataLayer = w.dataLayer || [];
+      /* gtag.js reads the arguments object back out of the queue. */
+      const gtag = function () {
+        w.dataLayer.push(arguments);
+      } as (...args: unknown[]) => void;
+      gtag('js', new Date());
+      gtag('config', 'G-S20Q6NTP0C');
+    </script>
+
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />

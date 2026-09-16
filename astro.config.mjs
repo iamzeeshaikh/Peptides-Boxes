@@ -55,13 +55,13 @@ export default defineConfig({
       // connect-src and img-src; without all three the browser refuses to
       // run the widget even though its <script> tag is in the page.
       scriptDirective: {
-        resources: ["'self'", 'https://chat.zeeops.dev'],
+        resources: ["'self'", 'https://chat.zeeops.dev', 'https://www.googletagmanager.com'],
       },
       directives: [
         "default-src 'self'",
-        "img-src 'self' data: https://chat.zeeops.dev",
+        "img-src 'self' data: https://chat.zeeops.dev https://*.google-analytics.com https://www.googletagmanager.com",
         "font-src 'self'",
-        "connect-src 'self' https://chat.zeeops.dev",
+        "connect-src 'self' https://chat.zeeops.dev https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com",
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self'",
