@@ -1,4 +1,7 @@
 ---
+import FaqList from '../components/FaqList.astro';
+import { faqsFor, faqHeading } from '../data/page-faqs';
+import { faqSchema as pageFaqSchema } from '../lib/schema';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import PageHero from '../components/PageHero.astro';
@@ -21,6 +24,7 @@ const jsonLd = graph([
     type: 'AboutPage',
   }),
   breadcrumbSchema(crumbs),
+  ...(faqsFor('/about/').length ? [pageFaqSchema(faqsFor('/about/'))] : []),
 ]);
 ---
 
@@ -142,6 +146,11 @@ const jsonLd = graph([
     </div>
   </section>
 
+  {faqsFor('/about/').length > 0 && (
+    <div class="section"><div class="wrap">
+      <FaqList faqs={faqsFor('/about/')} heading={faqHeading('/about/')} />
+    </div></div>
+  )}
   <CtaBand
     heading="Send us something awkward"
     body="Odd vial geometry, a kit with four unlike components, a pack that has been failing in transit. Those are the enquiries we find most useful."

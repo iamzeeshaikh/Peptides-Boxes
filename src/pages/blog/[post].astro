@@ -1,4 +1,7 @@
 ---
+import FaqList from '../../components/FaqList.astro';
+import { faqsFor, faqHeading } from '../../data/page-faqs';
+import { faqSchema as pageFaqSchema } from '../../lib/schema';
 import { getCollection, render } from 'astro:content';
 import { Picture } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -48,6 +51,7 @@ const jsonLd = graph([
     image: new URL(hero.src, site.url).toString(),
   }),
   breadcrumbSchema(crumbs),
+  ...(faqsFor(path).length ? [pageFaqSchema(faqsFor(path))] : []),
 ]);
 
 function formatDate(value: string): string {
@@ -152,6 +156,7 @@ function formatDate(value: string): string {
         )
       }
 
+      {faqsFor(path).length > 0 && <FaqList faqs={faqsFor(path)} heading={faqHeading(path)} />}
       <RelatedLinks items={post.data.related} heading={`Products this ${post.data.topic.toLowerCase()} guide relates to`} />
     </div>
   </article>

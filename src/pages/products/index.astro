@@ -1,4 +1,7 @@
 ---
+import FaqList from '../../components/FaqList.astro';
+import { faqsFor, faqHeading } from '../../data/page-faqs';
+import { faqSchema as pageFaqSchema } from '../../lib/schema';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import PageHero from '../../components/PageHero.astro';
@@ -28,6 +31,7 @@ const jsonLd = graph([
     items: products.map((product) => ({ name: product.name, path: product.path })),
   }),
   breadcrumbSchema(crumbs),
+  ...(faqsFor('/products/').length ? [pageFaqSchema(faqsFor('/products/'))] : []),
 ]);
 
 let cardIndex = 0;
@@ -92,6 +96,11 @@ let cardIndex = 0;
     ))
   }
 
+  {faqsFor('/products/').length > 0 && (
+    <div class="section"><div class="wrap">
+      <FaqList faqs={faqsFor('/products/')} heading={faqHeading('/products/')} />
+    </div></div>
+  )}
   <CtaBand
     heading="Not sure which of these you need?"
     body="Send the vial, the count and how the pack travels. We will point you at the right two or three pages and quote them side by side."

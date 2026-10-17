@@ -1,4 +1,7 @@
 ---
+import FaqList from '../../components/FaqList.astro';
+import { faqsFor, faqHeading } from '../../data/page-faqs';
+import { faqSchema as pageFaqSchema } from '../../lib/schema';
 import { getCollection } from 'astro:content';
 import { Picture } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -36,6 +39,7 @@ const jsonLd = graph([
     items: posts.map((post) => ({ name: post.data.title, path: `/blog/${post.id}/` })),
   }),
   breadcrumbSchema(crumbs),
+  ...(faqsFor('/blog/').length ? [pageFaqSchema(faqsFor('/blog/'))] : []),
 ]);
 
 function formatDate(value: string): string {
@@ -121,6 +125,11 @@ function formatDate(value: string): string {
     </div>
   </section>
 
+  {faqsFor('/blog/').length > 0 && (
+    <div class="section"><div class="wrap">
+      <FaqList faqs={faqsFor('/blog/')} heading={faqHeading('/blog/')} />
+    </div></div>
+  )}
   <CtaBand
     heading="Reading is no substitute for a sample"
     body="If a guide has answered your question but you still want to see the fit, send us a vial. We will cut a cavity, seat it and post it back."

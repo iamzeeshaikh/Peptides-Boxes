@@ -1,4 +1,7 @@
 ---
+import FaqList from '../components/FaqList.astro';
+import { faqsFor, faqHeading } from '../data/page-faqs';
+import { faqSchema as pageFaqSchema } from '../lib/schema';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import PageHero from '../components/PageHero.astro';
@@ -21,6 +24,7 @@ const jsonLd = graph([
     type: 'ContactPage',
   }),
   breadcrumbSchema(crumbs),
+  ...(faqsFor('/contact/').length ? [pageFaqSchema(faqsFor('/contact/'))] : []),
 ]);
 ---
 
@@ -139,6 +143,11 @@ const jsonLd = graph([
     </div>
   </section>
 
+  {faqsFor('/contact/').length > 0 && (
+    <div class="section"><div class="wrap">
+      <FaqList faqs={faqsFor('/contact/')} heading={faqHeading('/contact/')} />
+    </div></div>
+  )}
   <CtaBand
     heading="Skip the back and forth"
     body="The quote form asks the questions we would email you anyway. Fill in what you know and leave the rest blank — we will fill in the gaps."

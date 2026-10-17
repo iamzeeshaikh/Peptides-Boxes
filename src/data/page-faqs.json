@@ -1,0 +1,1504 @@
+{
+ "/about/": {
+  "h2": "Questions about who we are and what we make",
+  "faqs": [
+   {
+    "q": "Does Peptides Boxes make anything other than empty packaging?",
+    "a": "No. Everything we produce ships empty: folding cartons, rigid boxes, sleeves and trays, die-cut paperboard and EVA foam inserts, formed trays, printed vial labels and corrugated shipping outers. We do not manufacture, sell, prescribe or distribute peptides, medications or any vial contents, and we are not affiliated with any pharmaceutical manufacturer."
+   },
+   {
+    "q": "Why does Peptides Boxes design from the vial outward?",
+    "a": "A vial is heavy for its size, made of glass and top-heavy because the closure carries much of its mass. The gap between a cavity that holds it and one that lets it move is tiny, so we settle the cavity first, then the insert, the carton and the artwork proportions."
+   },
+   {
+    "q": "Is every insert design fit-tested before a production run?",
+    "a": "Yes. Each insert is fit-tested with the customer's own vial before a run is released. A loaded sample is closed, inverted and shaken, and if it makes a noise the specification changes. That is why we ask for physical vials rather than drawings."
+   },
+   {
+    "q": "What claims will Peptides Boxes refuse to make about its packaging?",
+    "a": "We do not state temperature hold times for insulated packaging, make blanket recyclability claims for builds with film windows, foam or magnets, or suggest that packaging makes a product meet any regulation. We also publish no testimonials, borrowed logos or statistics that we cannot verify."
+   },
+   {
+    "q": "Will you tell me when foam or a single row is unnecessary?",
+    "a": "Often, yes. Foam is more protective than a die-cut paperboard platform, but for a light vial traveling inside an outer case that money usually does more in the print or the interior. Single-row layouts photograph well and cost more to ship than a grid, so we quote both."
+   },
+   {
+    "q": "Which kinds of businesses does Peptides Boxes work with?",
+    "a": "Laboratories, clinics, pharmacies, compounding facilities, distributors, research suppliers, wellness brands and private-label businesses, in short anyone who needs glass vials packaged properly. Each customer stays responsible for its own product and its lawful supply; we provide the empty packaging around it."
+   },
+   {
+    "q": "Who writes the packaging guides on the Peptides Boxes site?",
+    "a": "The Peptides Boxes editorial team writes them from production experience, covering measurement, materials, structures, printing and shipping. They carry no individual byline because they reflect the collective knowledge of the people who specify and make the packaging, and they contain no medical or regulatory guidance."
+   },
+   {
+    "q": "Does Peptides Boxes offer design support for box artwork?",
+    "a": "We supply the die line for your structure, preflight your artwork for bleed, resolution, color space, fold clearance, registration and barcode sizing, and flag production problems before printing. Content accuracy and any mandatory statements remain your responsibility, and we do not review them."
+   },
+   {
+    "q": "Where does Peptides Boxes ship finished packaging orders?",
+    "a": "Anywhere in the United States, to business or residential addresses. Orders going outside the US are quoted case by case. We do not guarantee delivery times, and the production clock for any job starts only when the artwork and the sample have been approved."
+   },
+   {
+    "q": "What kind of awkward inquiry does Peptides Boxes welcome?",
+    "a": "Odd vial geometry, a kit with four unlike components, or a pack that keeps failing in transit. Those are the jobs we find most useful, because the answer usually comes from quoting two or three structures side by side. The [how to order page](/how-to-order/) explains how a project runs from there."
+   }
+  ]
+ },
+ "/blog/": {
+  "h2": "Which guide answers which packaging question",
+  "faqs": [
+   {
+    "q": "Which guide explains how to measure a vial correctly?",
+    "a": "Read How to Measure a Vial for Custom Packaging. It covers the four measurements that matter, body diameter, cap diameter, total height over the cap and shoulder height, and explains why measuring the body but not the cap is the mistake that stops cartons working."
+   },
+   {
+    "q": "Which guides cover inserts and vial movement in transit?",
+    "a": "Two. EVA Foam vs Cardboard Inserts for Vial Packaging settles the material with one question, whether the box travels alone or inside a case. How Custom Inserts Help Reduce Vial Movement explains that most damage comes from hours of vibration, lists four gaps to check, and shows why reducing void beats adding cushioning."
+   },
+   {
+    "q": "Which guide covers the differences between 2ml and 10ml packaging?",
+    "a": "How to Choose Boxes for 2ml, 3ml, 5ml and 10ml Vials. It treats each size as its own problem: tolerance at 2ml, overlap at 3ml, economics at 5ml and structure at 10ml, where filled mass roughly triples compared with the smallest size."
+   },
+   {
+    "q": "Which article should I read before placing a first order?",
+    "a": "Common Mistakes to Avoid When Ordering Custom Vial Boxes. Nine of its ten mistakes happen before anything is manufactured: measuring the body but not the cap, designing before the die line exists, sending one vial, laminating the label area and approving from a screen proof alone. The [how to order sequence](/how-to-order/) surfaces the same questions early."
+   },
+   {
+    "q": "Which guides should I read before briefing a designer?",
+    "a": "Two of them. The Artwork Setup Guide for Custom Vial Boxes explains die lines, bleed, spot colors and separation layers, and Printing and Finishing Options for Peptide Boxes ranks where a finite budget should go, with structure and interior ahead of decorative effects."
+   },
+   {
+    "q": "Is there a guide on planning a kit with several components?",
+    "a": "Yes, How to Design a Multi-Vial Kit Box. It covers gathering every component before design starts, grid versus row layouts, designing for the half-used state, position numbering, and choosing between individual cavities and a tray at around six positions."
+   },
+   {
+    "q": "Which guide helps decide between one vial per box or a kit?",
+    "a": "Single-Vial Boxes vs Multi-Vial Kit Boxes. It compares cost per vial, packing and picking speed, presentation and protection, and suggests a hybrid of a premium starter box with a plain refill carton sharing the same tray footprint."
+   },
+   {
+    "q": "Where do the guides discuss labels for refrigerated vials?",
+    "a": "Waterproof Label Options for Small Vials. It explains why the temperature at application matters more than storage temperature, compares BOPP, polyester, vinyl, coated paper and synthetic paper facestocks, and covers adhesives, overlaminates and barcode placement on a small curve."
+   },
+   {
+    "q": "Which article covers insulated shippers and cold-chain packaging decisions?",
+    "a": "Packaging Considerations for Temperature-Sensitive Shipments. It is direct about what no supplier can promise, namely how long a shipper holds temperature, and sets out what can be specified: liner types, board grade for the coolant weight, dedicated coolant cavities and moisture barriers."
+   },
+   {
+    "q": "Which guide compares paperboard, rigid board and corrugated?",
+    "a": "Choosing Paperboard, Rigid Board or Corrugated Packaging. It replaces the usual price-ladder view with two questions, how much weight the box carries and whether a customer or a warehouse sees it, and covers caliper, flute types, recyclability and grain direction."
+   }
+  ]
+ },
+ "/products/": {
+  "h2": "Choosing the right format from this range",
+  "faqs": [
+   {
+    "q": "Which structure suits a vial set that is reopened often?",
+    "a": "A rigid box with a concealed magnetic closure, or a flip top whose hinged lid stays attached. Both survive repeated opening better than a tuck end carton, whose tuck flaps wear. If the set is kept and presented, choose rigid; if it is simply opened repeatedly, a flip top usually costs less."
+   },
+   {
+    "q": "What separates sleeve-and-tray boxes from two-piece lid-and-base boxes?",
+    "a": "In a sleeve and tray the drawer carries the vial weight and the printed sleeve carries the brand, and the tray flange keeps a part-used pack organized. A two-piece box lifts a separate lid clear of a base with no hinge and no glued seam under load, but its fit tolerance has to be right."
+   },
+   {
+    "q": "Which vial size page should I start from if my vial is 3ml?",
+    "a": "The 3ml Peptide Vial Boxes page, because 3ml is the crossover size. Many 3ml vials share a body diameter with 2ml vials and differ only in height, so that page covers dual-fit cavities that tolerate the height difference instead of forcing a second carton."
+   },
+   {
+    "q": "What is different about the 10ml peptide vial boxes?",
+    "a": "Mass. A filled 10ml vial is far heavier than a 2ml one, so these boxes use deeper cavities that support more of the vial height, heavier board, and structures such as auto-lock bottoms or two-piece bases that resist crushing under load. Windows move away from the corners."
+   },
+   {
+    "q": "Which kit box count usually switches from cavities to a tray?",
+    "a": "Around six. Below that, individual cavities are usually cheaper. At six and above, a fitted tray formed, folded or die-cut in one piece supports the whole footprint with less material and is one placement on a packing line, which is why the 6-Vial Kit Boxes page leads with trays."
+   },
+   {
+    "q": "Which insert should I pick from foam, cardboard or blister tray?",
+    "a": "Die-cut cardboard inserts locate a vial by geometry, ship flat and recycle with the carton. EVA foam absorbs impact, so it suits boxes that ship alone or are opened repeatedly. Blister or molded trays hold every vial at an identical height and suit contents that are seen, sealed or machine-loaded."
+   },
+   {
+    "q": "Are the compound-specific boxes different from the standard vial boxes?",
+    "a": "They are the same empty packaging formats, organized by the pack problems a particular product type tends to present: two-component packs, opaque cartons for light exclusion, mixed-format kits or high-count plain cartons for over-labeling downstream. We supply packaging only and never the compounds themselves."
+   },
+   {
+    "q": "Which label materials are offered for the listed vial sizes?",
+    "a": "Waterproof, oil-resistant film labels sized to 2ml, 3ml, 5ml and 10ml vials, supplied on rolls or sheets, with variable data, batch fields and barcode-ready layouts. They can be run alongside the boxes using a shared spot-color reference so carton and label match."
+   },
+   {
+    "q": "Why are there no prices shown on the product listings?",
+    "a": "Nothing in the range is a stock item. Every carton, cavity and label is cut to the vial you send, and the count per box and whether it ships alone or in a case change the structure, so specification comes first. Send those details through the [peptide packaging quote form](/request-a-quote/) and we quote two or three formats side by side."
+   },
+   {
+    "q": "Which display or window format shows the vial without opening?",
+    "a": "Window Peptide Boxes use a die-cut opening with a clear film patch so the vial is visible in a closed carton. Peptide Display Boxes go further for counters, with a printed header and a tiered base holding six or more vials at a readable angle; they are built to be looked at, not stored."
+   }
+  ]
+ },
+ "/contact/": {
+  "h2": "What to send and what happens next",
+  "faqs": [
+   {
+    "q": "What should I include in a first inquiry about vial boxes?",
+    "a": "Your vial dimensions or, better, a physical sample; how many vials share one box; whether that box ships alone or inside a case; anything else that shares the box, such as a syringe or leaflet; an approximate quantity; and whether you are working to a fixed deadline."
+   },
+   {
+    "q": "Can I post vials to Peptides Boxes for fit testing?",
+    "a": "Yes, and it is the single most useful thing you can send. Email first so we can confirm where to send them and what to write on the parcel. Three or four empty vials from the batch you will actually run let us design the cavity for the real range."
+   },
+   {
+    "q": "Why must the vials I send be empty?",
+    "a": "We are a packaging manufacturer and are not equipped or licensed to receive, store or handle filled vials, medications, compounds or any regulated material. Anything of that kind is refused. Empty vials give us everything we need: shoulder profile, closure overhang and how the glass seats in a cavity."
+   },
+   {
+    "q": "Does the quote form replace an email inquiry?",
+    "a": "It covers the same ground with fewer round trips, because the [quote form for peptide packaging](/request-a-quote/) asks the questions we would otherwise have to email you about. Fill in what you know and leave the rest blank. If you prefer to describe the problem in your own words, email reaches the same people."
+   },
+   {
+    "q": "What happens after I send my inquiry?",
+    "a": "We read it and come back with questions if anything is ambiguous, then reply with a proposed structure, insert and material. If that looks right, we issue a die line and make a sample with your vial in it, and that sample is what you approve before any run is released."
+   },
+   {
+    "q": "Can Peptides Boxes advise whether my product may be sold?",
+    "a": "No. Whether a product may lawfully be manufactured, supplied, marketed or shipped is a question for you and your regulatory advisers. We also do not source peptides or vial contents, review label content for mandatory statements, or certify thermal or transit performance."
+   },
+   {
+    "q": "Should I mention my artwork status when I contact you?",
+    "a": "Yes. Vial, count and journey settle most of the specification, and artwork comes after the die line exists. Tell us whether your artwork is finished, in progress or not started, and we will time the die line and proof stages around it rather than waiting on files."
+   },
+   {
+    "q": "What are the contact hours for Peptides Boxes?",
+    "a": "Phone and email inquiries are handled Monday to Friday, 9:00 AM to 6:00 PM Eastern Time. The quote form can be submitted at any time. Include your vial dimensions, count per box and approximate quantity so the reply can carry a specification rather than a list of questions."
+   },
+   {
+    "q": "How is the information I send to Peptides Boxes used?",
+    "a": "Only to answer your inquiry. We use the vial details, quantities and artwork you send to prepare a specification and quote and for nothing else. The privacy policy sets out the details, and the packaging disclaimer sets out the full scope of what we do and do not do."
+   },
+   {
+    "q": "Can I ask about an existing order through the contact email?",
+    "a": "Yes. The same email address handles quotes, artwork questions and existing orders, so mention the job or the vial it was built around and we can pick the thread up. For a repeat run, say if the vial supplier has changed, because cavity fit is tied to the original vial."
+   }
+  ]
+ },
+ "/request-a-quote/": {
+  "h2": "Filling in the quote form well",
+  "faqs": [
+   {
+    "q": "What is the least I need to know to request a quote?",
+    "a": "The vial and roughly how many you need. That is genuinely enough to start, and we fill in the rest. Vial dimensions or a physical sample, the count per box and whether the box ships alone or inside a case decide most of the specification."
+   },
+   {
+    "q": "Which three answers on the form decide most of the specification?",
+    "a": "The vial, ideally a physical sample rather than a measurement; the count, meaning how many vials share one box; and the journey, whether the box ships on its own or inside a case. Everything after those three is refinement of structure, insert, board and print."
+   },
+   {
+    "q": "What happens after I submit the quote form?",
+    "a": "We read it and come back with questions if anything is ambiguous. You then receive a proposed structure, insert and material with a price. If it looks right, we issue a die line and make a sample, and approval of that sample is what releases the run."
+   },
+   {
+    "q": "Should I give an exact quantity or a range?",
+    "a": "An approximate figure is fine at this stage. A range is useful because quotes often compare two or three structures, and the cost gap between, say, foam and a paperboard insert changes with volume. We can refine the number once the structure is settled."
+   },
+   {
+    "q": "What file types can I attach to the quote form?",
+    "a": "PDF, AI, EPS, SVG, ZIP, PNG, JPG, JPEG, TIF and TIFF files up to 10 MB. Attaching artwork is optional. Large or multi-file artwork is better sent by email once we reply, and artwork is only needed after the die line has been issued anyway."
+   },
+   {
+    "q": "Can I request a quote for labels only?",
+    "a": "Yes. Leave the box fields blank if you are ordering labels only, and tell us the vial size, the temperature at which labels are applied, the temperature they live at afterward, whether you need rolls or sheets, and whether any variable data such as lot numbers is required."
+   },
+   {
+    "q": "Should I mention a fixed deadline on the quote form?",
+    "a": "Yes, tell us if you are working to a fixed date. Lead time is quoted per job and the clock starts at artwork and sample approval, so knowing the deadline early lets us sequence the die line, proof and sample stages, or suggest a simpler structure if time is tight."
+   },
+   {
+    "q": "Can you work out box dimensions from my vial measurements?",
+    "a": "Yes. If you do not have box dimensions, send the vial dimensions instead, body diameter, cap diameter, height over the cap and shoulder height, and we derive the cavity and carton from them. A physical vial is better still, since it settles shoulder profile and closure overhang."
+   },
+   {
+    "q": "Does the quoted job include a die line and sample?",
+    "a": "Yes. Samples and die lines are part of the job rather than extras. Once you accept the proposed structure, we issue the die line, make a physical sample and fit-test it with your vial. That sample, loaded and shaken, is what you approve before production."
+   },
+   {
+    "q": "What does Peptides Boxes not supply with a quoted order?",
+    "a": "Peptides, medications, vials, closures, coolant or vial contents of any kind. We manufacture empty packaging: cartons, rigid boxes, inserts, trays, labels and shipping outers. Packaging does not make a product meet any regulation, and the full scope is set out in the [full packaging scope disclaimer](/packaging-disclaimer/)."
+   }
+  ]
+ },
+ "/blog/artwork-setup-guide-for-custom-vial-boxes/": {
+  "h2": "Questions about setting up vial box artwork",
+  "faqs": [
+   {
+    "q": "What goes wrong if the die line is scaled or redrawn?",
+    "a": "A redrawn or scaled die line is the most common reason a file goes back. Panels will not align with the cutting tool, and the error usually only shows on a physical sample. Use ours at 100 percent, on its own clearly named non-printing layer."
+   },
+   {
+    "q": "How much bleed and safety margin does a vial carton need?",
+    "a": "Extend background color and images at least 3 mm past every trim edge, including into the flaps. Keep anything critical at least 4 mm inside the trim, and keep text and barcodes 3 to 4 mm clear of every fold line, because ink crazes at a crease."
+   },
+   {
+    "q": "Should carton artwork be built in CMYK or RGB?",
+    "a": "CMYK. Files supplied in RGB are converted automatically and the conversion rarely matches what was on screen. Name spot colors by their PMS reference and leave them as spots; a spot converted to process prints as a four-color build with run-to-run variation."
+   },
+   {
+    "q": "When is rich black wrong on a small carton?",
+    "a": "For small text. Rich black, meaning black with added cyan, magenta and yellow, suits large solid areas but causes registration fringing on small type. Set small type as 100 percent K only. On a 2ml or 3ml carton, most of the type counts as small."
+   },
+   {
+    "q": "How should foil, emboss and spot UV be supplied in the file?",
+    "a": "As separate operations, each on its own clearly named layer, supplied as vector paths set to overprint, never as a Photoshop effect or layer style. A mock-up showing gold text cannot be turned into a foil die; we need the shape of the foil area as a vector."
+   },
+   {
+    "q": "How do I set up a window in the artwork file?",
+    "a": "Mark the window on a die layer, not as a white shape. Leave a printed border of at least 3 mm around the opening to hide the film glue line, keep small type away from the cut, and check what sits on the opposite inner panel, because it will be visible."
+   },
+   {
+    "q": "Which typographic choices fail on 2ml and 3ml cartons?",
+    "a": "Small text reversed out of dark panels, hairline rules and very light typeface weights all break up at small sizes. Solid dark text on a light ground survives reduction far better. Check barcode magnification too, since every symbology has a size below which scanning fails."
+   },
+   {
+    "q": "Why does the glue seam matter for artwork placement?",
+    "a": "The seam overlaps the rear panel by a few millimeters and sits slightly proud, so artwork there is partly obscured and labels applied over it lift. Reserve a flat matte area away from the seam and the creases if a pharmacy or distributor labels the carton downstream."
+   },
+   {
+    "q": "What does a print-ready packaging PDF need to contain?",
+    "a": "One file per component, fonts outlined or fully embedded, linked images at 300 dpi at final size, the die line present but non-printing, separation layers named for what they are, and one PDF page per die line. Lid, base, carton and insert are separate components with separate files."
+   },
+   {
+    "q": "What does preflight check and what does it leave to me?",
+    "a": "Preflight covers production risk: bleed, resolution, color space, fold clearance, print-to-die registration, barcode sizing, minimum stroke widths on foil and whether separations are usable. It does not check content, claims or mandatory statements; that review is yours. The full file specification is in the [artwork guidelines for print files](/artwork-guidelines/)."
+   }
+  ]
+ },
+ "/blog/common-mistakes-ordering-custom-vial-boxes/": {
+  "h2": "Avoiding the mistakes this guide describes",
+  "faqs": [
+   {
+    "q": "Why is measuring only the vial body such a costly mistake?",
+    "a": "The closure is usually the widest point on a vial, and the vial passes cap-first through a die-cut hole during loading. An insert cut to the body diameter will not accept the vial at all, and that is the single most common reason tooling has to be remade."
+   },
+   {
+    "q": "What goes wrong when designers start before the die line?",
+    "a": "Carton proportions are set by the vial and the count, not by the designer. Artwork built to a rectangle that turns out not to match the structure has to be redrawn. Confirm the vial, agree the structure, get the die line, then design onto it."
+   },
+   {
+    "q": "Why should tray tooling wait until the vial is final?",
+    "a": "Formed tray tooling is vial-specific and not adjustable. If the diameter changes, the tool is remade. If there is any chance of a supplier or format change, delay tooling or choose an insert type that is cheaper to revise, such as a die-cut paperboard platform."
+   },
+   {
+    "q": "What happens when a cavity is tuned to one vial?",
+    "a": "Glass varies within a batch and more between batches, so a cavity tuned to one sample can be uncomfortably tight for the next. A tight cavity slows loading and risks the crimp seal. Three or four vials from the batch you will run let the cavity be designed for the real range."
+   },
+   {
+    "q": "When does upgrading to foam waste money?",
+    "a": "When the box travels inside an outer case. The case absorbs the impact, so a die-cut paperboard platform does the locating job for a fraction of the cost. Foam earns its money on posted packs, heavy vials and boxes opened repeatedly, and the article's comparison sets out where each wins."
+   },
+   {
+    "q": "Why specify a large solid brand color as a PMS spot?",
+    "a": "Four process inks each varying within tolerance compound into a visible shift between runs, and a solid background shows it because there is nothing else to look at. A named PMS spot removes that and also matches a lid to a base, or a carton to a label, printed separately."
+   },
+   {
+    "q": "Where should a downstream label area sit on the carton?",
+    "a": "On a flat panel that is matte or uncoated, away from creases and away from the glue seam. Gloss laminate is designed to resist marking and it resists adhesive too. Measure the actual label and reserve the area with a margin before the artwork is finalized."
+   },
+   {
+    "q": "Why list every possible component before the insert is designed?",
+    "a": "A syringe, an ampoule, a leaflet or a desiccant sachet each needs its own cavity profile. Adding one after the insert is designed usually means redesigning the insert and often the carton too. Tell us about everything that might go in the box, including items you are unsure about."
+   },
+   {
+    "q": "Is a single row of vials ever the right layout?",
+    "a": "Sometimes. A row communicates an order of use in a way a grid cannot, and that can justify the higher dimensional-weight freight a long box attracts. It should be a decision rather than a default, so both layouts are quoted and the difference is visible before you commit."
+   },
+   {
+    "q": "What can a screen proof not show me about a vial box?",
+    "a": "Soft-touch texture, foil brightness, deboss depth, board weight, lid friction, and whether the vial actually sits properly in the cavity. For anything with a fitted insert or premium finish, approve from a physical sample: load it, close it, invert it and shake it. The [how to place an order](/how-to-order/) sequence is built around that step."
+   }
+  ]
+ },
+ "/blog/eva-foam-vs-cardboard-inserts/": {
+  "h2": "Foam or paperboard: the questions that decide it",
+  "faqs": [
+   {
+    "q": "How does EVA foam hold a vial differently from paperboard?",
+    "a": "Foam is closed-cell and compresses. The cavity is cut fractionally smaller than the vial so the wall pushes back, which both grips the glass and absorbs energy in a drop. Paperboard holds through geometry: a punched hole with relief tabs locates the vial while the box floor carries its weight."
+   },
+   {
+    "q": "Does the box shipping inside a case change the insert choice?",
+    "a": "It settles it. Inside a case, the case absorbs impact and the insert only has to stop movement, which a die-cut paperboard platform does at a fraction of foam's cost. Posted on its own, the insert is the only impact protection, and that is when foam earns its money."
+   },
+   {
+    "q": "Why does a filled 10ml vial push the choice toward foam?",
+    "a": "A filled 10ml vial carries enough momentum to tear a single-layer paperboard hole in a drop. Foam, or twin-wall paperboard as a middle option, spreads that load across more material. For 2ml, 3ml and 5ml vials inside a case, a folded deck is well within its limits."
+   },
+   {
+    "q": "Does repeated opening wear out a paperboard insert?",
+    "a": "Yes. Every removal flexes the relief tabs a little further and after several cycles the grip weakens. Foam tolerates the cycle far better. If the box is opened once and discarded, that wear never happens and paperboard remains the sensible choice."
+   },
+   {
+    "q": "Why does foam suit kits with mixed component shapes?",
+    "a": "One block can carry a round vial cavity, a syringe channel and a curved ampoule cradle, each milled to its own item, where a folded paperboard deck struggles with anything that lacks a flat base. Foam also presents well: a flush black surface makes labeled vials read cleanly on opening."
+   },
+   {
+    "q": "How does the cost gap between foam and paperboard behave with volume?",
+    "a": "Foam typically costs several times a comparable paperboard insert. The gap is widest at low volumes, where foam cutting is labor-intensive and paperboard die-cutting amortizes quickly, and it narrows at high volume without closing. Foam can sometimes replace a platform, a partition and void fill in one piece."
+   },
+   {
+    "q": "Why does switching to foam after a breakage often not help?",
+    "a": "Because the breakage is frequently not an insert problem. A box too big for its contents lets the whole pack accelerate inside the shipper before hitting something. Reducing void space fixes that and costs less. Foam in an oversized box only gives the loose pack something soft to arrive with."
+   },
+   {
+    "q": "What happens if foam density is left unspecified?",
+    "a": "Too soft, and a heavy vial settles under load and vibration until the cavity takes a set and stops gripping. Too firm, and every insertion takes force, the cavity mouth tears and users struggle to remove the vial. Density is selected against vial weight and opening frequency, then confirmed on a sample."
+   },
+   {
+    "q": "What is twin-wall paperboard and when is it enough?",
+    "a": "Two bonded layers, or a partition folded with double walls, giving noticeably more strength than a single deck while staying entirely in the paper stream. For a 10ml vial inside an outer case it is often the right answer: more capable than a single platform, cheaper than foam, recyclable with the carton."
+   },
+   {
+    "q": "What is the one-minute decision between foam and paperboard?",
+    "a": "Box ships on its own: foam. Vial is 10ml or heavier: foam or twin-wall paperboard. Pack must recycle in one stream: paperboard or molded pulp. Opened repeatedly: foam. None of those: paperboard, and put the saving into the printing. The [custom box inserts comparison](/custom-box-inserts/) covers all three insert types."
+   }
+  ]
+ },
+ "/blog/how-custom-inserts-reduce-vial-movement/": {
+  "h2": "Questions about vibration, gaps and restraint",
+  "faqs": [
+   {
+    "q": "Why do vials break when nothing dramatic happened in transit?",
+    "a": "Because vibration, not impact, did the damage. A parcel spends hours on belts and in vehicles, and a vial free to move by two millimeters moves that far several hundred thousand times, working closures loose, abrading labels and enlarging whatever gap already existed until the movement matters."
+   },
+   {
+    "q": "What is the difference between cushioning and restraint?",
+    "a": "Cushioning addresses impact, a single high-energy event, by compressing and dissipating energy over a longer time. Restraint addresses vibration by removing the room to move. An insert can provide both, but through different properties, and it helps to know which problem you are solving."
+   },
+   {
+    "q": "What is the simplest test of whether an insert holds a vial?",
+    "a": "Open the loaded box and turn it over. The vial should stay where it was put without the lid. If it needs the lid to hold it, the vial has room to move and it will use that room over hours of vibration."
+   },
+   {
+    "q": "Which four gaps allow a vial to move inside a pack?",
+    "a": "Radial, around the vial body; vertical, between the closure and the underside of the lid; between vials, where glass can touch glass; and between the box and the shipper. The fourth is the one most often missed and usually the cheapest to fix, as the [peptide shipping boxes page](/peptide-shipping-boxes/) explains."
+   },
+   {
+    "q": "How is vertical movement under the lid removed?",
+    "a": "With a thin foam lid pad. A vial can be perfectly held radially and still bounce vertically against the lid, which is a frequently overlooked gap. The pad closes the space between the top of the closure and the lid without changing the cavity."
+   },
+   {
+    "q": "Why does glass-on-glass contact need a physical wall?",
+    "a": "Glass against glass is the most damaging contact in a pack. Two vials sharing a cavity or a shallow depression will meet once the box is dropped, and distance alone does not help at that point. Each vial needs its own cell with a wall between them."
+   },
+   {
+    "q": "Why is sizing the box to its contents cheaper than cushioning?",
+    "a": "Empty space lets contents accelerate before they hit something. Soft material in an oversized box gives them something gentler to arrive at but does not stop them arriving. A box sized so nothing can accelerate uses less material and ships less air, so it costs less as well."
+   },
+   {
+    "q": "How deep should a cavity be for a 10ml vial?",
+    "a": "Foam and tray cavities for 10ml vials are specified to support at least half the vial height. A cavity that grips only at the shoulder concentrates the load on a narrow band, which is where paperboard tears and foam takes a permanent set."
+   },
+   {
+    "q": "What does a loaded-sample shake test involve?",
+    "a": "Loading the box with the customer's actual vials, closing it, inverting it, shaking it and listening, then opening it to check for movement marks in the cavity. Packs that will be opened repeatedly are cycled, and loaded samples get low drops onto corners. A rattle changes the specification."
+   },
+   {
+    "q": "Who provides documented transit evidence for a finished pack?",
+    "a": "An accredited laboratory testing your final packed configuration. We supply samples in whatever configuration you want tested and adjust the specification around the results. Our own shake and drop checks catch rattles before release, but they are not a certificate and we do not present them as one."
+   }
+  ]
+ },
+ "/blog/how-to-choose-boxes-for-vial-sizes/": {
+  "h2": "Questions about packaging the four vial sizes",
+  "faqs": [
+   {
+    "q": "Why are 2ml and 10ml vials packaged so differently?",
+    "a": "Filled mass roughly triples between the two and height increases by around fifteen millimeters. A light object only needs locating; a heavy one needs restraining and cushioning. Somewhere between, the packaging problem changes character, which is why the four sizes are treated as four different problems."
+   },
+   {
+    "q": "Why is precision more important than strength for 2ml vials?",
+    "a": "A 2ml vial is short, light and top-heavy, so it tips readily and does not weigh enough to seat itself. A cavity two millimeters too wide lets it rock, which chips glass and scuffs labels; a millimeter too tight forces the packer to press on the crimp seal. Board caliper barely matters."
+   },
+   {
+    "q": "What is the usual symptom when a 3ml vial outgrows a 2ml carton?",
+    "a": "The vial stands proud of the insert and the lid closes onto the closure rather than onto board. The fix is a deeper carton or a dual-depth insert with one cavity diameter and two cavity depths, so both fill volumes seat correctly and finish level."
+   },
+   {
+    "q": "Why does 3ml supplier drift matter for the insert?",
+    "a": "Two vials both sold as 3ml can differ in shoulder profile and closure diameter. If a supplier change is possible, say so early, because adjusting insert tooling is far cheaper than replacing a carton whose die line was set around the first vial."
+   },
+   {
+    "q": "Why is 5ml described as an economics problem?",
+    "a": "The 5ml vial is wide enough to sit stably and tall enough to grip, so the physics takes care of itself. The remaining question is cost: insert or print, and whether a window is worth the board it removes. For most projects a straight tuck end carton with a die-cut paperboard insert is the honest answer."
+   },
+   {
+    "q": "What structural changes does a 10ml vial force?",
+    "a": "Cavity depth to at least half the vial height, heavier board caliper, an auto-lock bottom or two-piece structure instead of a plain tuck bottom, and windows moved away from corners. Above about ten vials the pack stops being a carton and becomes a case."
+   },
+   {
+    "q": "Which packaging decisions are most expensive to change later?",
+    "a": "In rough order: the vial itself, because formed tray tooling is vial-specific; the count per box, which sets the die line; the layout, since row and grid produce different freight; then insert type, materials and finishing, and finally artwork, which can change up to printing if the die line has not moved."
+   },
+   {
+    "q": "Which design elements carry across a family of vial sizes?",
+    "a": "Artwork, color, typography and finishing translate easily, so a coherent range is straightforward. The die line does not: proportions change, and a 10ml carton is not a scaled 5ml carton. Tell us about the whole family at the start so case footprints or tray dimensions can be shared."
+   },
+   {
+    "q": "What should I do if my fill volume is still undecided?",
+    "a": "Send both candidate vials. We will say honestly whether one carton can serve both with a dual-depth insert or whether two die lines is the cleaner answer, and quote both so the difference is visible before any tooling is cut."
+   },
+   {
+    "q": "Why can a 10ml carton feel flimsy in board that works at 2ml?",
+    "a": "Because the unsupported panel span is longer. A taller carton needs more caliper than a compact one with the same footprint, and the 10ml vial adds weight on top. The [10ml peptide vial boxes page](/10ml-peptide-vial-boxes/) covers the structures that resist crushing under that load."
+   }
+  ]
+ },
+ "/blog/how-to-design-a-multi-vial-kit-box/": {
+  "h2": "Questions about laying out a kit box",
+  "faqs": [
+   {
+    "q": "Why should kit design start with every component, not the main vial?",
+    "a": "The most common kit failure is an insert designed around the principal vial with everything else squeezed in afterward. A diluent vial, an ampoule, a syringe and a leaflet each need their own cavity profile, and adding one later usually means redesigning the insert and sometimes the carton."
+   },
+   {
+    "q": "How does an ampoule cavity differ from a vial cavity?",
+    "a": "A vial has a flat base, so a punched hole or milled cavity with the base on the box floor works. An ampoule has no flat base and needs a curved cradle supporting it along its length. A syringe needs a channel with relief at the plunger flange."
+   },
+   {
+    "q": "Where should a leaflet go inside a kit box?",
+    "a": "Beneath the insert deck, not beside the vials, where it can slide under one and lift it out. Swabs and small accessories need their own shallow recess or they migrate around the box. Each item that shares the box gets a profile cut for it."
+   },
+   {
+    "q": "How much bigger is a single row of six than two rows of three?",
+    "a": "Two rows of three gives roughly a 130 by 95 mm footprint; a single row of six gives roughly 190 by 45 mm. The row looks better open and implies an order of use, but the long box lands in higher dimensional-weight bands on every parcel."
+   },
+   {
+    "q": "What is the cheaper alternative to a longer kit box for a syringe?",
+    "a": "A grid with a channel down the middle for the syringe or the leaflet. That is nearly always cheaper than making the box longer, because it keeps the footprint compact and avoids the dimensional-weight penalty that a single row attracts on every shipment."
+   },
+   {
+    "q": "What design pattern makes a kit look wrong once vials are removed?",
+    "a": "A shared tray with shallow depressions, so remaining vials tip into vacated spaces. A pack looks right full but spends most of its life partly empty. Individual cavities deep enough to hold a lone vial, a regular grid and printed position numbering keep a part-used pack readable."
+   },
+   {
+    "q": "How do printed position labels compare with a lid diagram?",
+    "a": "Printed position labels directly beside each cavity are unambiguous and the cheapest option. A lid diagram faces the user while the box is open, but only on a hinged or lift-off lid, and it must match the physical orientation of the cavities; a mirrored map is worse than none."
+   },
+   {
+    "q": "At what loaded weight does a tuck-in bottom stop being adequate?",
+    "a": "From about four filled 5ml vials upward. A plain tuck-in flap puts the whole load on a glued flap, the first thing to fail in a drop. The alternatives in rough cost order are an auto-lock bottom, a two-piece lid and base, a sleeve and tray, then rigid magnetic."
+   },
+   {
+    "q": "Why do kit economics flip at about six positions?",
+    "a": "Cutting six cavities into a foam block removes material you still pay for and leaves thin webs between pockets. A one-piece tray supports the whole footprint with less material, holds its shape and is one placement on a packing line instead of six. Have both quoted at your real volume."
+   },
+   {
+    "q": "What is the last step before approving a kit sample?",
+    "a": "Load it, approve it, then take three vials out and look at it again. That ten-second check catches the problem photographs never show: how the pack reads when partly used. The [6-vial kit boxes page](/6-vial-kit-boxes/) covers the count where a tray starts to win."
+   }
+  ]
+ },
+ "/blog/how-to-measure-a-vial-for-custom-packaging/": {
+  "h2": "Questions about measuring vials for packaging",
+  "faqs": [
+   {
+    "q": "Which tool do I need to measure a vial accurately?",
+    "a": "A digital caliper, which is inexpensive. A steel rule gets close enough to start a conversation but not close enough to cut tooling from. Take readings from more than one vial, since glass varies within a batch and more between batches."
+   },
+   {
+    "q": "Where exactly is body diameter measured on a vial?",
+    "a": "Across the widest part of the straight glass body, ignoring shoulder and base, in two places at ninety degrees to each other. Molded vials are rarely perfectly round, and the difference between the two readings tells us how much variation the cavity must tolerate. Foam is cut against this number."
+   },
+   {
+    "q": "Why is cap diameter the measurement that matters most?",
+    "a": "The closure, usually a flip cap or crimp skirt, is almost always the widest part of the vial, and the vial passes cap-first through a die-cut hole during loading. A hole sized to the body will not accept the cap at all. It is the one measurement most people skip."
+   },
+   {
+    "q": "How is total height over the cap used?",
+    "a": "Internal box height is derived from it plus clearance, so the lid or top flap never rests on the crimp seal. Measure from the base to the highest point of whatever closure is fitted, not to the top of the glass or to the shoulder."
+   },
+   {
+    "q": "What does shoulder height tell the insert designer?",
+    "a": "How deep a cavity can be before it stops gripping straight glass, and whether a raised paperboard platform holds the vial at its body or slips up to the neck. It also sets the usable height of a label, since a label running onto the shoulder curve lifts."
+   },
+   {
+    "q": "Does it matter whether a vial is molded or tubing glass?",
+    "a": "Yes. Molded vials have thicker walls and more dimensional variation; tubing vials are more consistent and slightly narrower for the same nominal volume. Tell us which, along with the closure type, because flip caps, plain crimp seals and screw caps behave differently in a cavity."
+   },
+   {
+    "q": "Does hand or machine loading change the cavity specification?",
+    "a": "It changes cavity chamfer and fit tolerance more than the dimensions do, so tell us which applies. Also say whether the vial is filled at the point of packing, since a filled vial is heavier and that changes both the insert and the board specification."
+   },
+   {
+    "q": "What should I send with the measurements for a full specification?",
+    "a": "Two more facts: how many vials go in one box and whether that box ships on its own or inside an outer case. With the vial numbers, that is enough for a full specification, because board caliper and insert type follow from those inputs."
+   },
+   {
+    "q": "What does a physical vial show that caliper readings cannot?",
+    "a": "Shoulder profile, closure overhang, glass finish and how the vial behaves when pushed into a cavity. Postage costs little compared with insert tooling cut to the wrong dimension, so send two or three vials from the batch you will run and the cavity is designed around the real range."
+   },
+   {
+    "q": "What happens to the numbers once I have them?",
+    "a": "They map onto a carton format and an insert type: cap diameter sets the opening on a die-cut paperboard insert, body diameter sets a foam cavity, and height over the cap sets the box. The [vial size packaging overview](/vial-size-packaging/) shows where each size lands."
+   }
+  ]
+ },
+ "/blog/packaging-for-temperature-sensitive-shipments/": {
+  "h2": "Questions about cold-chain shipping packaging",
+  "faqs": [
+   {
+    "q": "Why will no supplier quote a hold time for my shipper?",
+    "a": "Because hold time depends on product mass and starting temperature, coolant type and quantity, ambient temperature along the route, duration, handling events, vehicle and season. Change any one and the answer changes. A figure quoted without seeing your configuration comes from a laboratory test of something else."
+   },
+   {
+    "q": "Which insulating liner types can be specified for a shipper?",
+    "a": "Expanded polystyrene, the bulky traditional option; polyurethane panels, thinner for comparable insulation; paper-based liners that go into paper recycling but behave differently and must be tested; foil-faced bubble, the thinnest, cheapest and least insulating; and insulated corrugated, a single-material shipper with an integrated layer."
+   },
+   {
+    "q": "How is the outer board grade chosen for a cold shipment?",
+    "a": "Against the loaded weight including coolant, and the stacking height. Gel packs are heavy, so a board grade chosen for the product alone is under-specified once coolant goes in. The outer also needs a dedicated coolant cavity so the pack cannot shift onto the product."
+   },
+   {
+    "q": "How is gel-pack condensation kept away from the corrugated?",
+    "a": "With a moisture barrier, a coated inner surface, or a liner that physically separates coolant from board. Untreated corrugated absorbs the sweat and loses compression strength as it does, a slow failure that shows up as crushed cases rather than warm product. Design it in rather than discover it."
+   },
+   {
+    "q": "Why does empty space cost twice in a temperature-sensitive shipment?",
+    "a": "It gives contents room to accelerate, which is the mechanical problem, and it adds air that has to be brought down to temperature and kept there, which shortens coolant performance. A shipper sized to its load with dividers filling gaps performs better on both counts than a larger box with more insulation."
+   },
+   {
+    "q": "Does an insulated shipper replace the product box?",
+    "a": "No. The shipper protects the box; the box and its insert hold the vial. Relying on a shipper alone to immobilize glass is how vials get damaged inside packaging that performed exactly as intended thermally. Secondary packaging still matters in a cold shipment."
+   },
+   {
+    "q": "What does validating a cold-chain pack actually involve?",
+    "a": "Testing the complete packed configuration, product, insert, box, coolant and outer together, on your route and in the relevant season, through an accredited laboratory where the evidence has to stand up. Any change of vial, insert, coolant or board invalidates earlier results and calls for a re-test."
+   },
+   {
+    "q": "What does Peptides Boxes supply instead of a thermal guarantee?",
+    "a": "Samples built in whatever configuration you want to test, and a specification that changes based on what your testing shows. We supply outer cartons, insulated mailers, liners, dividers, coolant cavities, tamper-evident sealing and printed handling markings. We do not supply coolant, monitors, product or certification."
+   },
+   {
+    "q": "Which three facts let you propose a cold shipper specification?",
+    "a": "What is inside, how many, and what the whole thing weighs when packed; the carrier and typical transit duration; and whether coolant is used, with its type and size. From those we specify board grade, liner type, dividers and coolant accommodation and make samples."
+   },
+   {
+    "q": "Is a paper-based insulated liner equivalent to foam?",
+    "a": "Not automatically. Molded or padded paper liners go into paper recycling streams, which foam does not, but they behave differently from EPS or polyurethane and the difference has to be tested in your configuration rather than assumed. The [peptide shipping boxes page](/peptide-shipping-boxes/) details liner types and gel-pack accommodation."
+   }
+  ]
+ },
+ "/blog/paperboard-rigid-board-or-corrugated/": {
+  "h2": "Questions about choosing a substrate",
+  "faqs": [
+   {
+    "q": "What is folding paperboard good and bad at?",
+    "a": "Good at print quality, cost, flat shipping, fine die-cut detail and fast hand assembly. Poor at carrying weight, surviving repeated opening, holding shape once empty and resisting compression in a stack. Use it for a retail or product carton that travels inside something else."
+   },
+   {
+    "q": "What is the difference between SBS and kraft board?",
+    "a": "SBS is the bright clay-coated white grade most cartons use; kraft is the unbleached brown alternative. Both are single-ply folding paperboard, printed flat, die-cut, creased and glued once, so the choice between them is about appearance and print surface rather than structure."
+   },
+   {
+    "q": "Why does caliper matter more on a taller carton?",
+    "a": "Because the unsupported panel span is longer. A taller carton needs more caliper than a compact one with the same footprint, which is why a 10ml single-vial carton feels flimsy in the same board that works perfectly for a 2ml vial."
+   },
+   {
+    "q": "How is a rigid box constructed?",
+    "a": "Thick, dense recycled chipboard is cut flat, cornered and then wrapped in a separately printed sheet. The board gives structure; the wrap gives the surface. It holds its shape when empty, takes a deep emboss or deboss and survives repeated opening, but it cannot ship flat."
+   },
+   {
+    "q": "Why is freight volume the hidden cost of rigid boxes?",
+    "a": "Rigid boxes cannot ship flat, so a pallet holds a small fraction of what the same pallet holds in flat cartons. That applies to every delivery and every month of storage, so it is a real and recurring cost rather than a one-off inconvenience."
+   },
+   {
+    "q": "What do the corrugated flute sizes mean in practice?",
+    "a": "E-flute is thin and prints reasonably, B-flute is the general transit workhorse, C-flute cushions more, and BC double-wall carries serious weight. Corrugated excels at compression strength, impact resistance and stacking, but small reversed type shows the flute lines through it."
+   },
+   {
+    "q": "How many filled 10ml vials before a printed carton is no longer recommended?",
+    "a": "Roughly ten, for a pack shipping on its own. At that point the weight concentrates on a glued bottom flap, the first thing to fail in a drop. Below it, folding board with an auto-lock bottom can carry several filled vials; a carton held inside a case stays on folding board."
+   },
+   {
+    "q": "What stops a paper-based box being single-stream recyclable?",
+    "a": "What gets added. A plastic laminate film has to be separated from board, a film window patch is a different material, magnets in a rigid box must be removed, and foam inserts are not paper. An aqueous coating, a paperboard or molded pulp insert and an unfilmed window keep it in one stream."
+   },
+   {
+    "q": "What does grain direction do to a carton fold?",
+    "a": "Paperboard has a fiber direction. Folds running with the grain crease cleanly; folds running across it crack, far more readily in very dry conditions. We set grain when cutting, so you need not specify it, but it is the usual culprit behind cracked creases rather than board quality."
+   },
+   {
+    "q": "Which three facts settle the substrate before anything else?",
+    "a": "The loaded weight of the pack, whether it travels inside anything, and whether a customer or a warehouse sees it. We quote across families where it is a genuine choice so the cost difference is visible. Board grades and coatings are detailed on the [packaging materials page](/packaging-materials/)."
+   }
+  ]
+ },
+ "/blog/printing-and-finishing-options-for-peptide-boxes/": {
+  "h2": "Questions about print and finish choices",
+  "faqs": [
+   {
+    "q": "Why does a solid background show CMYK variation so clearly?",
+    "a": "Four inks each within tolerance compound into a visible shift between runs, and a solid area gives the eye nothing else to look at. A pre-mixed spot ink lays the same color every time and is the only reliable way to match a lid to a base or a carton to a label."
+   },
+   {
+    "q": "Is a one- or two-color carton a downgrade?",
+    "a": "No. A single spot or a brand color plus black costs substantially less than process and suits information-led packaging such as research supply, trade cases and distributor cartons. A confident two-color carton often looks better than a mediocre four-color one."
+   },
+   {
+    "q": "Why is inside printing described as good value?",
+    "a": "It is a second pass on the reverse of the sheet, and on flip top and two-piece structures the inner surface faces the customer for the whole time the box is open. Per dollar it is one of the better-value additions available and is routinely overlooked."
+   },
+   {
+    "q": "How do matte, gloss and soft-touch laminations differ?",
+    "a": "Matte is the sensible default: less glare, fewer fingerprints, easier small type, and a good base for spot UV. Gloss gives more saturation and impact at distance but shows handling marks and can block in warm storage. Soft-touch is the most noticed upgrade and works best on rigid board."
+   },
+   {
+    "q": "What does an aqueous coating give up compared with laminate?",
+    "a": "Some protection. It is a light water-based seal, less protective than a laminate film, but it keeps the carton in a standard paper recycling stream, which a plastic laminate does not. Each coating or laminate is a separate operation with its own setup cost and lead time."
+   },
+   {
+    "q": "What is the difference between foil, deboss and combination foil-deboss?",
+    "a": "Hot foil transfers metallic or pigment foil from a heated die and reads most strongly on a dark wrap. A blind deboss is an impression with no ink or foil, quiet and comparatively inexpensive. Combination foil and deboss strikes foil into a recess in one pass with one die, so it costs less than both separately."
+   },
+   {
+    "q": "Why does emboss disappoint on folding board?",
+    "a": "An emboss is a raised impression and needs thickness to hold. Rigid board takes a deep emboss or deboss; folding board only holds a shallow one. Similarly, foil sits unevenly on corrugated because of the flute structure, and gloss laminate on a hinge can craze with repeated folding."
+   },
+   {
+    "q": "Which finish combinations fight each other?",
+    "a": "Gloss lamination with spot UV, because there is no contrast between the two and very little visible difference results. Three effects on one panel compete and read as busy. Pairings that work: soft-touch wrap with blind deboss, matte lamination with spot UV on one element, and dark wrap with hot foil."
+   },
+   {
+    "q": "In what order should a finite packaging budget be spent?",
+    "a": "Structure first, because weight and squareness are felt before anything is read; then the interior, a fitted cavity and printed inner lid; then surface, soft-touch or a good uncoated paper; then one decorative effect executed properly on one element. A loose vial undoes everything the exterior achieved."
+   },
+   {
+    "q": "Why should finishes be chosen from swatches rather than a screen?",
+    "a": "Soft-touch texture, foil brightness and deboss depth do not translate to a monitor. Tell us the look you are after and swatches go out before we quote. Foil and emboss elements also need to be supplied as separate vector layers, as the [artwork guidelines for print files](/artwork-guidelines/) set out."
+   }
+  ]
+ },
+ "/blog/single-vial-boxes-vs-multi-vial-kit-boxes/": {
+  "h2": "Questions about one vial per box versus kits",
+  "faqs": [
+   {
+    "q": "Why does a multi-vial box always cost less per vial?",
+    "a": "One carton, one insert and one set of finishing serve six vials instead of six of everything. The saving is not proportional, because a six-vial box uses more board, needs a stronger structure and often a tray, so the per-vial figure falls steadily rather than dramatically."
+   },
+   {
+    "q": "How does freight differ between single-vial and multi-vial packs?",
+    "a": "Six vials in one box is one parcel; six single boxes is six parcels, or one larger parcel with more void in it. Freight follows packaging cost in the same direction, so the per-vial delivered cost favors the kit when orders are for several units."
+   },
+   {
+    "q": "Which format is faster on a packing line?",
+    "a": "Multi-vial boxes: one carton to erect, one insert to place, one closure to seal. At any volume that difference is real money. Single-vial boxes are faster to pick, though, so if a typical order is one unit the single box is the efficient format despite costing more."
+   },
+   {
+    "q": "Why is a single vial the harder presentation problem?",
+    "a": "A single-vial box has to make one small object feel like a complete product, with no row of vials creating rhythm and no tray filling the space. Everything rests on the opening moment, so a fitted cavity, a printed inner lid and a considered interior carry the whole effect."
+   },
+   {
+    "q": "Why does a lone vial need more protection than a set?",
+    "a": "It has no neighbors to help hold it and will find every millimeter of free space. Vials in a kit constrain each other, provided each sits in its own cell and glass never touches glass. That is why a single-vial box shipping alone usually needs foam, while a kit inside a case can use paperboard."
+   },
+   {
+    "q": "When does single-vial packaging make more sense than a kit?",
+    "a": "Direct-to-customer sales where a typical order is one unit, products dispensed individually and over-labeled at the point of dispensing, and high-value items where packaging cost is small relative to the product. Kits belong to courses used over a period and products where the set is the proposition."
+   },
+   {
+    "q": "What is the starter-box and refill-carton hybrid?",
+    "a": "A premium multi-vial starter box the customer keeps, and a plain refill carton at a fraction of the cost sharing the same tray footprint. The customer gets the presentation once and the economics improve on every repeat order, but both packs must be designed together from the start."
+   },
+   {
+    "q": "How should I model single-vial against multi-vial cost?",
+    "a": "Compare total cost per vial delivered, not cost per box. Add packaging cost per vial, freight per vial for a typical order, handling time and damage rate if you have one. We quote the first line in both formats; the other three are yours and usually decide it."
+   },
+   {
+    "q": "Can I leave cavities empty in a multi-vial box to cover two counts?",
+    "a": "No. A partly filled pack looks like an error, the remaining vials are less well restrained, and you pay for board you are not using. If you need two counts, two die lines is the right answer; the artwork carries over and only the tooling changes."
+   },
+   {
+    "q": "Will you price the same vials in both formats?",
+    "a": "Yes. We quote the same vials as a single-vial pack and as a multi-vial kit so the per-unit difference is a number rather than an assumption. The [single vial packaging boxes page](/single-vial-packaging-boxes/) sets out what one vial on its own needs from a box."
+   }
+  ]
+ },
+ "/blog/waterproof-label-options-for-small-vials/": {
+  "h2": "Questions about labels on refrigerated vials",
+  "faqs": [
+   {
+    "q": "Why does application temperature matter more than storage temperature?",
+    "a": "Adhesives need to flow slightly to wet out against the glass and form a bond. A standard permanent adhesive applied to an already-cold vial may never bond at all, looking fine for a while and then falling off in the fridge. Once bonded, most adhesives tolerate cold storage well."
+   },
+   {
+    "q": "Which facestock is the usual choice for vial labels?",
+    "a": "BOPP polypropylene film, in white, clear or matte. It is genuinely waterproof, tear-resistant and unaffected by condensation. Polyester is more rigid and chemically resistant for labels that meet alcohol wipes or oils; vinyl conforms to tight curves but scratches more easily."
+   },
+   {
+    "q": "When is coated paper acceptable for a vial label?",
+    "a": "Only for dry, short-life applications. Coated paper prints well and costs little, but it wrinkles, discolors and delaminates in damp conditions. Synthetic paper gives the matte, natural look of uncoated paper while staying water-resistant. For anything refrigerated, use a film."
+   },
+   {
+    "q": "What does a cold-temperature adhesive solve?",
+    "a": "Labels applied to vials that are already cold. It is formulated to wet out and bond at low application temperatures. Freezer-grade goes a step further for sustained sub-zero storage and is unnecessary for ordinary refrigeration. Removable and tamper-evident adhesives serve different jobs again."
+   },
+   {
+    "q": "How does an overlaminate differ from a UV varnish?",
+    "a": "An overlaminate is a clear film over the printed label and gives the most reliable protection against abrasion, alcohol wipes and oils, adding slight thickness. UV varnish is a cured coating, thinner and cheaper with slightly less protection. Ink on its own abrades, and an illegible label is a failure."
+   },
+   {
+    "q": "How do moisture and curvature each cause edge lift?",
+    "a": "Moisture swells a paper facestock, and the fix is a film. Curvature is the label wrapping onto the shoulder, where the surface curves in two directions and the edge cannot lie flat; the fix is sizing the label to the straight body section only."
+   },
+   {
+    "q": "How tall can a label be on a small vial?",
+    "a": "From just above the base to just below where the shoulder begins to curve. That usable height is almost always less than people assume, which is why we ask for a physical vial rather than a nominal height before sizing the label."
+   },
+   {
+    "q": "Why do linear barcodes fail when wrapped around a narrow vial?",
+    "a": "The bars distort around the curve, and reducing a code below its minimum magnification causes scan failures at the point of use. Orienting the bars parallel to the vial axis helps; a QR or DataMatrix code tolerates curvature far better and fits a small square area more efficiently."
+   },
+   {
+    "q": "What do I need to tell you for roll labels?",
+    "a": "The core size and winding direction your applicator needs, because getting either wrong stops a line. Rolls are required for automated application and more economical at volume; sheets suit short runs and hand application. Many customers take rolls for production and sheets for sampling."
+   },
+   {
+    "q": "Can lot numbers be printed in the run or overprinted later?",
+    "a": "Both. Variable data printing adds a lot number, date, sequence position or serialized code to each label within one run from a data file you supply. Alternatively we leave an unlaminated thermal transfer zone for inline overprinting at your facility. The [custom peptide vial labels page](/custom-peptide-vial-labels/) covers the options."
+   }
+  ]
+ },
+ "/locations/": {
+  "h2": "More questions about supplying packaging nationwide",
+  "faqs": [
+   {
+    "q": "Can samples and the production run ship to different addresses?",
+    "a": "Yes. Tell us each address when you order. A fit sample can go to whoever holds the vials while the production run goes to a packer or a home address in another state. Business and residential addresses are both fine, and we quote freight for each destination separately."
+   },
+   {
+    "q": "Do rigid boxes arrive assembled wherever in the country they ship?",
+    "a": "Yes. Rigid wrapped boxes travel assembled, so they take more freight volume than cartons. Folding cartons, die-cut inserts, partitions and folded trays travel flat and banded in counted bundles. If storage at your end is tight, say so and we will bias the quote toward components that ship collapsed."
+   },
+   {
+    "q": "Do we need to visit you to specify packaging from another state?",
+    "a": "No. Nothing in the process requires a visit. You post vials, we send the die line and proofs electronically, swatches and a physical sample come to you by courier, and the production run ships to your address. Every state is handled the same way."
+   },
+   {
+    "q": "How should out-of-state buyers send vials for measurement?",
+    "a": "Post three or four vials from the batch you will actually run, not a single showroom sample, and note how many go in a box and whether the box ships on its own. That one parcel replaces most measurement questions, and the steps are set out in [how ordering works from start to finish](/how-to-order/)."
+   },
+   {
+    "q": "What storage details help you choose materials for my region?",
+    "a": "The temperature range the packs sit in, how humid the space is, how long cartons are held before use, and whether labels are applied to cold or damp vials. Those four answers decide adhesives, coatings and lid fit far more than the state name does."
+   }
+  ]
+ },
+ "/locations/arizona/": {
+  "h2": "More Arizona heat and dry-air packaging questions",
+  "faqs": [
+   {
+    "q": "Should Arizona shipments use foam or a cardboard insert in warm transit?",
+    "a": "Die-cut cardboard inserts are indifferent to heat but do not absorb impact. Closed-cell EVA foam absorbs impact, and for Arizona we lean toward a firmer density so the cavity does not take a set when the parcel sits warm under load. Which one applies depends on whether the box ships inside an outer case."
+   },
+   {
+    "q": "Can you send Arizona sample cartons for a summer storage test?",
+    "a": "Yes. Request the sample in the adhesive, laminate and closure you intend to run, leave it in the vehicle or storage unit it will actually live in, and report what happened to the seams, labels and surface. We adjust the specification from that rather than from an assumption."
+   },
+   {
+    "q": "Do flat cartons stored in Arizona dry air cling together?",
+    "a": "They can. Very dry board builds static, so flat cartons stick to each other and slow hand feeding on a line. Banding in smaller counted bundles and letting stock sit in the packing area before use both help, and a matte surface clings less than gloss film."
+   },
+   {
+    "q": "Which closure suits Arizona cartons kept in unconditioned storage?",
+    "a": "An auto-lock bottom or a two-piece structure. Both carry load through the board itself rather than through a hot-melt glue seam that can creep under sustained heat. A plain glued tuck bottom is fine for a light single vial held in air-conditioned space, but not for weight stored warm."
+   },
+   {
+    "q": "Does a two-piece lid get stiff in Arizona's dry air?",
+    "a": "It can. Dry board stiffens and shrinks slightly, so a friction lid that was correct at production can become tight in storage. If your packs are stored dry for months, tell us and we will set the lid clearance a fraction looser and confirm it on the sample."
+   }
+  ]
+ },
+ "/locations/california/": {
+  "h2": "More questions from California brands and practices",
+  "faqs": [
+   {
+    "q": "Do you send wrap and coating swatches to California brands before quoting?",
+    "a": "Yes. Brand-led packaging is chosen by hand, so we post physical wrap, foam and coating swatches before pricing anything. Soft-touch and uncoated finishes register in the hand before any graphic does, and a swatch is the only reliable way to compare them."
+   },
+   {
+    "q": "Is a sleeve and tray box a cheaper option for California wellness brands?",
+    "a": "Usually, yes. A sleeve and tray gives a considered opening action in folding board at a lower cost than a rigid magnetic box, and both components ship flat. Rigid construction still wins for starter kits customers keep, so we often quote the two side by side."
+   },
+   {
+    "q": "Can a California aesthetic practice start with a small presentation run?",
+    "a": "Yes. Low minimums are available, so a practice can run a modest first quantity of rigid or sleeve-and-tray boxes, see how patients respond, and reorder. The die line, retained sample and spot-color references are kept against the job so the reorder matches."
+   },
+   {
+    "q": "What interior finishes do California direct-to-consumer packs usually use?",
+    "a": "Colored foam, wrapped board platforms and printed inner lids are the three we specify most, because the end customer opens the box rather than a packer. Each is chosen against a physical swatch, and the approach is explained on our [layered luxury peptide packaging page](/luxury-peptide-packaging/)."
+   },
+   {
+    "q": "Should a California brand box carry one finishing effect or several?",
+    "a": "One, executed well. A single foil mark, deboss or spot UV area on a restrained panel reads as more expensive than three effects competing for attention. Spend the saving below the lid, where the customer looks for longest, rather than on a second outer effect."
+   }
+  ]
+ },
+ "/locations/colorado/": {
+  "h2": "More Colorado altitude and dry-air packaging questions",
+  "faqs": [
+   {
+    "q": "Should Colorado buyers mention air freight when requesting a quote?",
+    "a": "Yes, early. If packs fly regularly we steer the specification toward open formed trays, cartons and film labels, none of which care about pressure change. Only a sealed blister pocket needs special seal attention, and knowing the route lets us avoid specifying one unnecessarily."
+   },
+   {
+    "q": "How do we check a Colorado sample survives a flight?",
+    "a": "Ship the sample on the actual route, including the altitude change, with your real vial seated in it. Open it critically and look for a bulged pocket, a stressed seal or movement marks. Pressure effects only appear in real transit, so this is the cheapest meaningful test."
+   },
+   {
+    "q": "Should two-piece lids be cut looser for Colorado dry storage?",
+    "a": "Often, yes. Dry board stiffens, and a friction lid correct at production can become tight after months in low humidity. We set the clearance slightly looser for packs stored and used dry, then confirm the feel on the physical sample before the run."
+   },
+   {
+    "q": "Is a wrapped rigid hinge better for Colorado flip-top boxes?",
+    "a": "Yes, where the box is opened repeatedly. A creased board hinge dries out and cracks with flexing; a wrapped rigid hinge tolerates dry flexing far better. For a carton opened once, a crease running with the grain is usually sufficient."
+   },
+   {
+    "q": "Will a corrugated shipper behave differently at Colorado altitude?",
+    "a": "The corrugated case itself is open, so pressure change does nothing to it. What changes in Colorado is dryness: board is stiffer and creases crack more readily, so grain direction is specified on the case and we recommend board grade against the stacking height rather than guessing. The structure stays the same as for [any other shipping box](/peptide-shipping-boxes/)."
+   }
+  ]
+ },
+ "/locations/florida/": {
+  "h2": "More Florida humidity and moisture packaging questions",
+  "faqs": [
+   {
+    "q": "Should Florida stacked master cases use a heavier board grade?",
+    "a": "Sometimes. Corrugated loses compression strength as it takes up moisture, and that matters most for cases stacked several high in unconditioned storage. We grade board to the loaded weight and stacking height, and for sustained humidity we also consider a coated inner surface."
+   },
+   {
+    "q": "Which label facestock do you recommend for Florida refrigerated vials?",
+    "a": "A film facestock, BOPP or PET, with an overlaminate. Condensation forms the moment a vial leaves cold storage in a humid room, and a coated paper label absorbs it and wrinkles. Film does not, and the overlaminate protects the print from wiping."
+   },
+   {
+    "q": "Can Florida buyers test label samples on their own cold vials?",
+    "a": "Yes. We send sample labels in the facestock and adhesive we propose, you apply them to vials taken straight from your refrigerator, and you report whether the edges lift at the shoulder. The adhesive is confirmed from that result, not from a data sheet."
+   },
+   {
+    "q": "What should Florida buyers tell you about where packs are stored?",
+    "a": "Whether storage is refrigerated, unconditioned or both, and for how long. A short humid journey does little to board; months in an unconditioned unit does a lot. Those two facts decide between an aqueous coating, a laminate and rigid construction."
+   },
+   {
+    "q": "Do humid conditions affect foam inserts in Florida packs?",
+    "a": "Closed-cell EVA foam does not take up moisture, so the cavity fit stays stable. Die-cut paperboard inserts do soften with the carton around them, which can loosen relief tabs over a long humid storage period. If you store for months, that is an argument for [an EVA foam insert](/peptide-boxes-eva-foam-insert/) in Florida."
+   }
+  ]
+ },
+ "/locations/georgia/": {
+  "h2": "More Georgia direct-to-customer mailer questions",
+  "faqs": [
+   {
+    "q": "Which corrugated flute suits a Georgia fulfillment mailer?",
+    "a": "E-flute in most cases. It survives the parcel network, ships flat, is light enough not to inflate postage, and prints well enough for consumer-facing artwork. Heavier flutes add protection a foam insert already provides and cost more in freight on every unit."
+   },
+   {
+    "q": "Can a Georgia mailer have a tear strip for opening?",
+    "a": "Yes. A tear strip gives the customer a controlled opening action and shows whether the parcel was opened in transit. It is cut into the die line rather than added afterward, so it needs to be specified before tooling, and we check it on the sample."
+   },
+   {
+    "q": "How are Georgia mailers supplied to a packing line?",
+    "a": "Flat, banded in fixed counts you choose, with the foam block supplied separately or fitted before dispatch where the freight makes sense. A self-locking mailer erects in one motion, the foam drops in as one placement, and the tape strip closes it."
+   },
+   {
+    "q": "What foam color works best inside a printed Georgia mailer?",
+    "a": "Black, in most builds. Against a printed inner surface, black foam reads as deliberate and hides scuffs, while bare natural board looks unfinished. Colored foam is available if the brand calls for it, chosen against a physical swatch rather than a screen."
+   },
+   {
+    "q": "Should windows or die-cuts go near the corners of a Georgia mailer?",
+    "a": "No. Parcels land on their corners, which is where crush damage starts, so any window or cut-out belongs on a face panel well away from them. The [corrugated flip top mailer structure](/flip-top-peptide-boxes/) keeps board solid at every corner for exactly that reason."
+   }
+  ]
+ },
+ "/locations/illinois/": {
+  "h2": "More Illinois master-case and pallet questions",
+  "faqs": [
+   {
+    "q": "What pallet details should Illinois distributors send with a quote?",
+    "a": "The pallet footprint, the maximum stacking height, any target units per layer and how the pallet is wrapped or stored. From those we size the master case to tile the footprint cleanly and then size the product box to fill the case without void."
+   },
+   {
+    "q": "Do Illinois master cases ship flat or assembled?",
+    "a": "Flat. Corrugated master cases, product cartons, partitions and folded trays all travel collapsed and banded, which keeps inbound freight low. Only rigid wrapped boxes arrive assembled, and if an Illinois job includes them we flag the storage volume before you commit."
+   },
+   {
+    "q": "Does an interlocking layer pattern matter for Illinois pallet loads?",
+    "a": "Yes. A column stack puts every case directly on the one below and is prone to leaning; a pattern that interlocks between layers is noticeably more stable in a trailer. Case dimensions that allow an interlocking pattern are part of what we design for."
+   },
+   {
+    "q": "How does dimensional weight affect Illinois parcel shipments of kits?",
+    "a": "On parcel services, volume is often billed before actual weight, so void inside a kit box and air inside the case are both paid for. A grid layout and a case sized to its contents reduce that bill on every shipment, which is why we quote layouts side by side."
+   },
+   {
+    "q": "Can Illinois buyers get sample cases to test on a pallet?",
+    "a": "Yes. We make a small number of master cases in the proposed board grade and dimensions so you can load them with real product boxes, check how they tile on your pallet and stack them to the intended height before the run is approved."
+   }
+  ]
+ },
+ "/locations/indiana/": {
+  "h2": "More Indiana high-count case questions",
+  "faqs": [
+   {
+    "q": "Do you send Indiana packers both a partition and a tray sample?",
+    "a": "Yes. Timing the two on your own line with your own vials is the only honest way to find the crossover point. A partition grid is cheaper to buy, a formed tray loads in one placement, and the difference per unit multiplied by your volume decides it."
+   },
+   {
+    "q": "Does one-color printing suit Indiana high-count trade cases?",
+    "a": "Yes, in most cases. A trade case needs product identification and handling marks, not brand presentation, and one color on kraft or white board delivers that at the lowest cost. Process color on a case nobody outside the chain sees is money better spent on board grade."
+   },
+   {
+    "q": "How do you decide the case size for Indiana volume runs?",
+    "a": "From two limits: the weight one person should lift repeatedly, and the board per vial. Larger cases use less board per unit but get heavy fast. We set the count where the loaded case stays comfortable to handle and then grade the board to that load."
+   },
+   {
+    "q": "Do shared partition walls reduce board use in Indiana cases?",
+    "a": "Yes. Interlocking partitions share every internal wall between two cells, while individual cavities each carry their own. At thousands of cases the saving in board is real, which is part of why partitions win on material cost even where trays win on assembly time."
+   },
+   {
+    "q": "Is a formed tray worth tooling for Indiana bacteriostatic water cases?",
+    "a": "It depends on volume and your assembly labor. Tooling is paid once; partition assembly is paid on every unit. For a high-count case that runs repeatedly the tray usually pays back, and we quote both against your actual quantity so the comparison is concrete, as set out on [the custom box inserts page](/custom-box-inserts/)."
+   }
+  ]
+ },
+ "/locations/maryland/": {
+  "h2": "More Maryland kit clarity and interior questions",
+  "faqs": [
+   {
+    "q": "Should a Maryland cavity map match the orientation the box opens?",
+    "a": "Yes, exactly. A diagram that is mirrored relative to the physical layout is worse than none, because the user trusts it and picks the wrong cavity. We lay the map out on the inner lid in the orientation the box actually opens and check it on the sample."
+   },
+   {
+    "q": "Is a flip top or two-piece better for Maryland practitioner kits?",
+    "a": "A flip top keeps the inner lid attached and facing the user for the whole time the box is open, which makes it the strongest position for a cavity map. A two-piece box presents the interior clearly too, but the lid and any map on it get set aside."
+   },
+   {
+    "q": "Does the outer panel of a Maryland kit suit instructions or identification?",
+    "a": "Identification. Outer panels are read before the box is opened, so they work for the product name and a reference code. Instructions belong where they are seen during use: the inner lid or position labels printed beside each cavity on the insert."
+   },
+   {
+    "q": "Do you proof the Maryland inner lid and insert together?",
+    "a": "Yes. The lid diagram, the printed insert and any sequenced vial labels are proofed as one set so the numbering matches across all three. Approval of that proof is binding, so check the sequence against how your kit is actually used before signing it off."
+   },
+   {
+    "q": "Is a loose card enough for a Maryland kit map?",
+    "a": "It is the weakest option. A card offers more space than a lid, but it is the first thing discarded or misplaced, and then the map is gone. For a [four-vial kit box](/4-vial-kit-boxes/) we would print position names on the insert first and treat a card as a supplement."
+   }
+  ]
+ },
+ "/locations/massachusetts/": {
+  "h2": "More Massachusetts tolerance and repeatability questions",
+  "faqs": [
+   {
+    "q": "Is a Massachusetts fit sample tested by inversion and shaking?",
+    "a": "Yes. Seat your real vial in the sample, close it, invert it and shake it. The vial either stays put or it does not, which is a repeatable pass or fail rather than an opinion about tightness. Do it with several vials from the batch, not one."
+   },
+   {
+    "q": "Does a 2 ml carton need tighter tolerances for Massachusetts lab work?",
+    "a": "It is the least forgiving format. A small cavity has little margin, so vial-to-vial variation shows up as a loose or tight fit faster than it does on a larger carton. That is why the [2 ml vial box](/2ml-peptide-vial-boxes/) is where we most insist on cutting from several vials."
+   },
+   {
+    "q": "Do Massachusetts research cartons usually need full-color printing?",
+    "a": "Usually not. Research supply cartons are information-led, so plain board or one-color printing with generous reference and batch fields is the common specification. The budget goes into the insert and the variable-data label instead, which is where identification actually lives."
+   },
+   {
+    "q": "Is a formed tray more repeatable than foam for Massachusetts labs?",
+    "a": "Position to position, yes. A formed tray comes from tooling, so every pocket is dimensionally the same across the run. Foam cavities are cut and can vary slightly, which is acceptable for most work but matters where fit is measured rather than judged."
+   },
+   {
+    "q": "Should Massachusetts foam cavities be an interference or clearance fit?",
+    "a": "Interference. Foam grips by compression, so the cavity is cut fractionally smaller than the vial. Paperboard inserts work the other way, with a hole fractionally larger than the vial held by relief tabs. We record which fit was used and the dimensions, so a reorder reproduces it."
+   }
+  ]
+ },
+ "/locations/michigan/": {
+  "h2": "More Michigan cold-weather packaging questions",
+  "faqs": [
+   {
+    "q": "Does gloss lamination stiffen on Michigan flip-top hinges in cold?",
+    "a": "Yes. A gloss film is less flexible when cold, and on a hinge that is opened repeatedly it can crack or delaminate at the fold. Matte lamination stays more flexible, and a wrapped rigid hinge tolerates cold flexing better than any creased board hinge."
+   },
+   {
+    "q": "What two temperatures do Michigan label buyers need to supply?",
+    "a": "The temperature of the vial surface when the label goes on, and the temperature the labeled vial lives at afterward. The first decides whether a cold-temperature adhesive is needed to form a bond; the second decides whether that adhesive must be freezer grade."
+   },
+   {
+    "q": "Can we test a Michigan label sample on a cold vial first?",
+    "a": "Yes. Apply sample labels in the unheated or refrigerated area where labeling actually happens, to vials at their real temperature, and leave them in service. Edge lift or rotation after a few handling cycles tells us the adhesive is wrong before a run is printed. Options are listed on [the custom vial labels page](/custom-peptide-vial-labels/)."
+   },
+   {
+    "q": "Should Michigan cartons warm up before being erected?",
+    "a": "Yes, where possible. Board brought in from a cold area is more brittle and creases crack instead of folding cleanly. Letting bundles reach room temperature before erecting them solves most of it, and specifying grain direction along the fold handles the rest."
+   },
+   {
+    "q": "Are film facestocks better than paper for Michigan cold storage?",
+    "a": "Yes. When a cold vial is moved into a warm room, condensation forms on the label immediately. Paper facestock absorbs it and wrinkles; a film facestock sheds it. Pair the film with the correct application-temperature adhesive and the label survives repeated moves in and out of the cold."
+   }
+  ]
+ },
+ "/locations/minnesota/": {
+  "h2": "More Minnesota sub-zero and gloved-handling questions",
+  "faqs": [
+   {
+    "q": "Which closure opens most easily with gloves on in Minnesota?",
+    "a": "With gloves on, yes. A magnet opens with a straight pull, while a tight friction lid needs grip that a gloved hand does not have. On a [rigid wrapped box](/rigid-peptide-boxes/) the magnet also avoids a creased hinge that cold board tends to crack."
+   },
+   {
+    "q": "Can you send a Minnesota sample for a gloved-handling test?",
+    "a": "Yes. Open the sample, lift a vial from each cavity and start the tray or sleeve while wearing the gloves your staff actually use. If a finger relief is too small or a tab is invisible to a gloved hand, we enlarge it on the die line before the run."
+   },
+   {
+    "q": "Does paper facestock survive Minnesota freeze-thaw cycling?",
+    "a": "No. Paper becomes brittle in sustained sub-zero storage and delaminates as frost forms and melts repeatedly. A film facestock does not, and an overlaminate protects the print through repeated frosting and handling. Pair it with a freezer-grade adhesive applied at the right temperature."
+   },
+   {
+    "q": "Should Minnesota foam cavities be cut looser than usual?",
+    "a": "Slightly, where the pack is handled in gloves. A cavity tuned to the limit of bare-handed dexterity can be impossible to use gloved. We ease the fit a fraction, add generous finger relief beside every cavity, and confirm on a sample that the vial still passes the inversion test."
+   },
+   {
+    "q": "Do small die-cut tabs work on Minnesota kits opened in gloves?",
+    "a": "Rarely. A small tab is effectively invisible to a gloved hand. Sleeves and trays get a larger thumb notch, flip tops get a wider lift tab, and tuck flaps are sized so they can be started with a thumb rather than a fingernail."
+   }
+  ]
+ },
+ "/locations/new-jersey/": {
+  "h2": "More New Jersey over-labeling and trade carton questions",
+  "faqs": [
+   {
+    "q": "Should the New Jersey over-label zone avoid the glue seam?",
+    "a": "Yes. The glue seam sits slightly proud of the panel, so a label applied across it never lies flat and lifts at the ridge. We position the clear zone on a flat panel away from the seam and every crease, and we show that position on the die line."
+   },
+   {
+    "q": "Can New Jersey repackers post us the actual label they apply?",
+    "a": "Yes, and it is the most reliable way to design the zone. We measure the label, add a margin for hand application, and set the surface finish in that area to matte or uncoated so the adhesive holds. The label goes back to you with the sample."
+   },
+   {
+    "q": "Is uncoated board the best surface for New Jersey downstream labeling?",
+    "a": "It takes label adhesive most reliably of all, so for fully plain trade cartons we usually recommend uncoated kraft or white board. Where the rest of the carton is laminated, a matte or uncoated panel in the label position gives the same result."
+   },
+   {
+    "q": "Which carton bottom suits a weight-carrying New Jersey trade unit?",
+    "a": "When the carton carries real weight, yes. A multi-count carton of filled vials on a glued tuck bottom can open under load; an auto-lock bottom carries it through the board. The structure difference is explained on the [tuck end carton page](/tuck-end-peptide-boxes/)."
+   },
+   {
+    "q": "Can a New Jersey carton carry one-color identification plus a blank panel?",
+    "a": "Yes. A product code or brand mark printed in one color with a defined blank panel for the downstream label is a common middle option between a fully plain carton and full artwork. It keeps print cost low and still identifies the unit before the label goes on."
+   }
+  ]
+ },
+ "/locations/new-york/": {
+  "h2": "More New York counter and storage questions",
+  "faqs": [
+   {
+    "q": "Do formed trays take more storage than flat inserts for New York clinics?",
+    "a": "Yes, considerably. Formed trays nest but still occupy many times the volume of die-cut paperboard inserts, which ship and store flat. If stockroom space is the constraint, a folded paperboard tray or a flat insert erected at packing time is usually the better choice."
+   },
+   {
+    "q": "How many tiers suit a compact New York counter display?",
+    "a": "Two, in most cases. A two-tier unit keeps every label visible when full within a modest footprint and depth, which is what a crowded counter allows. Larger floor-standing formats rarely survive in a busy clinic or pharmacy, so we size for the counter, not the stockroom."
+   },
+   {
+    "q": "Will a rigid box cost New York retailers storage space?",
+    "a": "Yes. Rigid boxes arrive assembled and take their full volume on the shelf from day one. That is worth it for a premium unit, but if space is tight a sleeve and tray or an auto-lock carton gives a considered presentation while storing flat until needed."
+   },
+   {
+    "q": "Can New York buyers test a loaded display sample for tipping?",
+    "a": "Yes. We supply a sample [counter display unit](/peptide-display-boxes/) so you can load it with your own vials and check that the header height and the base footprint stay stable on your actual counter. Header height against stability is confirmed on that loaded sample, not on a drawing."
+   },
+   {
+    "q": "How deep can a New York counter display be?",
+    "a": "Only as deep as the counter allows before the unit gets pushed to the back. Measure the usable depth and tell us, and we design the footprint, tiering and header to that figure. A shallower unit that stays at the front outsells a deeper one that disappears."
+   }
+  ]
+ },
+ "/locations/north-carolina/": {
+  "h2": "More North Carolina research labeling questions",
+  "faqs": [
+   {
+    "q": "How do you proof North Carolina variable-data labels before printing?",
+    "a": "We place sample records from your data file into the label layout and show several positions on the proof, so you can see how a long lot number or date fits. You verify that the data is correct; we check that it prints legibly and that any code is sized to scan."
+   },
+   {
+    "q": "Can North Carolina labels leave an unlaminated thermal transfer zone?",
+    "a": "Yes. We leave a defined area of the label without overlaminate so an inline thermal transfer printer at your site can add batch or fill data after labeling. The rest of the label stays protected, and the zone is marked on the proof."
+   },
+   {
+    "q": "Are printed blank fields practical on a 5 ml North Carolina label?",
+    "a": "Only if they are sized large enough to actually write in, which a small label rarely allows. Where the field does not fit on the vial label, we move it to an information panel on the [5 ml vial carton](/5ml-peptide-vial-boxes/), where it can be boxed at a usable size."
+   },
+   {
+    "q": "Is kraft board acceptable for North Carolina research cartons?",
+    "a": "Yes, and it suits the context. Kraft or plain white board with one- or two-color printing gives a functional appearance, keeps cost low, and leaves the budget for the variable-data label where the real identification lives. It also recycles with a die-cut paperboard insert."
+   },
+   {
+    "q": "Do North Carolina research cartons need a generous information panel?",
+    "a": "Usually, yes. Reference codes, storage notes and batch fields need room, and a cramped panel is where print becomes illegible. We plan the panel at die-line stage so the information area is sized first and the structure drawn around it rather than squeezed in afterward."
+   }
+  ]
+ },
+ "/locations/ohio/": {
+  "h2": "More Ohio repeat-run color consistency questions",
+  "faqs": [
+   {
+    "q": "Should Ohio brands send an existing carton before reordering?",
+    "a": "Yes. From the physical carton we can tell whether the brand color was run as a spot or a process build, what board and finish were used, and therefore why a reprint drifted. That is quicker and more reliable than working from an artwork file alone."
+   },
+   {
+    "q": "Does changing board grade affect Ohio reprint color?",
+    "a": "Yes. The same ink prints differently on coated and uncoated board, and a switch in caliper or whiteness shifts the result even with the identical spot ink. We lock the substrate along with the ink reference on the job record so a reorder repeats both."
+   },
+   {
+    "q": "Does matte or gloss lamination shift Ohio carton color?",
+    "a": "It shifts how the color is perceived. Gloss deepens and saturates a solid; matte lifts and softens it. Neither is wrong, but changing from one to the other between runs will look like a color drift, so the finish is recorded with the color and kept constant."
+   },
+   {
+    "q": "Is a two-color carton a good choice for Ohio repeat runs?",
+    "a": "Yes. A named spot brand color plus black covers most information-led cartons, costs less than process color, and reproduces the same way on every run because a pre-mixed ink does not vary. The trade-offs are set out on [our printing and finishes page](/printing-finishes/)."
+   },
+   {
+    "q": "How should Ohio artwork files name a spot color?",
+    "a": "As the named spot swatch in the file, not converted to a CMYK build. Our preflight checks for that specifically, because a spot that has been flattened to process at export will print as a process build and drift exactly the way you were trying to avoid."
+   }
+  ]
+ },
+ "/locations/pennsylvania/": {
+  "h2": "More Pennsylvania contract-packing assembly questions",
+  "faqs": [
+   {
+    "q": "Should Pennsylvania co-packers tell you about machine loading early?",
+    "a": "Yes, at specification stage. Machine loading changes the draft angle and flange design on a formed tray and the lead-in on a foam cavity, and those are tooling decisions. Raising it after the die line is cut means paying for tooling twice."
+   },
+   {
+    "q": "Does a tuck-in bottom cost Pennsylvania packers time?",
+    "a": "Yes. A tuck-in bottom needs four flaps folded in sequence on every carton, which is cheaper to buy but slower on a line that erects thousands. An auto-lock bottom pops into shape in one motion and carries more weight, so we quote both and let the labor saving decide."
+   },
+   {
+    "q": "Is a one-piece foam block faster for Pennsylvania lines?",
+    "a": "Yes. A single block with all cavities cut into it is one placement per box; six individual cavities are six placements. The block costs more per piece than loose cavities, but across a contract run the placement time usually outweighs the difference, and the [EVA foam insert density](/peptide-boxes-eva-foam-insert/) is set for loading speed."
+   },
+   {
+    "q": "Does an open-base two-piece help Pennsylvania loading throughput?",
+    "a": "Yes. A two-piece base has no flaps around the opening, so the operator drops vials straight into the insert without anything in the way, then fits the lid. On a carton with tuck flaps the hands have to work around them on every unit."
+   },
+   {
+    "q": "Does foam density change loading speed on Pennsylvania lines?",
+    "a": "Directly. Foam that is too firm makes every insertion take force and slows the operator; foam that is too soft lets vials work loose in transit. We match the density to the vial on the sample and add a slight chamfer at the cavity mouth so hand loading is faster."
+   }
+  ]
+ },
+ "/locations/tennessee/": {
+  "h2": "More Tennessee parcel-network survivability questions",
+  "faqs": [
+   {
+    "q": "How should Tennessee shippers run a sample transit test?",
+    "a": "Pack the sample exactly as you would ship it, send it to yourself on your hardest route rather than your easiest, and open it critically looking for movement marks inside, not just visible damage. Tell us what you find and we adjust the specification and make new samples."
+   },
+   {
+    "q": "Are tuck flaps acceptable on Tennessee parcel shippers?",
+    "a": "Not as the outer closure. Hours of belt vibration and repeated drops work a tuck flap open. A locking flap with a tape strip stays closed through automated sorting, and the tuck flap can still be used on the product carton inside."
+   },
+   {
+    "q": "Does belt abrasion lift label edges on Tennessee parcels?",
+    "a": "It can, on an uncoated box. Sorting belts mark unlaminated board and catch at label edges. A laminated or aqueous-coated surface resists the abrasion, and the carrier label itself goes on a flat matte panel away from creases so its edges stay down."
+   },
+   {
+    "q": "Why is a single-vial parcel vulnerable in Tennessee sorting?",
+    "a": "Because a light parcel with one small item inside gets thrown furthest and lands hardest, and any gap lets the vial accelerate before it hits something. A [single-vial packaging box](/single-vial-packaging-boxes/) needs positive retention in the insert and a box sized to leave no void."
+   },
+   {
+    "q": "Does sustained vibration loosen vials in Tennessee shipments?",
+    "a": "Yes, anything not positively retained. A vial resting in a space rather than held by the insert walks loose over hours of vibration, and the marks are visible inside the sample when you open it. Retention by the cavity, not cushioning volume, is the fix."
+   }
+  ]
+ },
+ "/locations/texas/": {
+  "h2": "More Texas distribution and trade case questions",
+  "faqs": [
+   {
+    "q": "Should Texas trade cases use twin-wall partitions?",
+    "a": "For heavy multi-count cases, yes. Twin-wall partitions separate the vials and stiffen the case at the same time, which matters when a loaded case sits three high on a pallet in a hot trailer. Lighter cases with fewer vials can use single-wall partitions."
+   },
+   {
+    "q": "Do Texas distributors need process color on trade cases?",
+    "a": "Rarely. A trade unit needs product identification and handling marks, and one-color printing on kraft or white board delivers that at the lowest cost. If a distributor applies its own label downstream, a reserved matte zone matters more than any printed artwork."
+   },
+   {
+    "q": "Does coolant weight count when you grade a Texas case?",
+    "a": "Yes. We grade board against what the case actually carries when packed, including gel packs or other coolant, not against the product boxes alone. Corrugated also loses compression strength as it takes up moisture, so condensation from coolant is part of the same calculation."
+   },
+   {
+    "q": "Should a Texas case be one large grid or two smaller cases?",
+    "a": "It depends on assembly time and lifting. A large partition grid takes disproportionately longer to assemble and the loaded case gets heavy. Two smaller cases often cost less in total once labor and handling are counted, so we quote both for [high-count case formats](/bacteriostatic-water-packaging-boxes/)."
+   },
+   {
+    "q": "Why avoid stock-size cases for Texas distribution runs?",
+    "a": "Because a case picked from a stock list is almost never sized to its contents. The void costs money twice: once in freight volume on every long in-state run, and again in damage when contents accelerate inside the box. A case specified to the real load avoids both."
+   }
+  ]
+ },
+ "/locations/virginia/": {
+  "h2": "More Virginia multi-component kit insert questions",
+  "faqs": [
+   {
+    "q": "How is a syringe held in a Virginia kit insert?",
+    "a": "In a channel cut to the barrel, with a relief where the plunger flange sits so the syringe lies flat and cannot rock. The channel is cut from the actual syringe you send, because barrel and flange dimensions vary between suppliers."
+   },
+   {
+    "q": "Where does a card or leaflet sit in a Virginia kit?",
+    "a": "In its own slot beneath or beside the tray, never loose on top. A loose card slides under a vial during transit and lifts it out of its cavity. The slot is cut into the insert so the card has a place and the kit stays tidy after use."
+   },
+   {
+    "q": "Can Virginia kit vial labels use different accent colors?",
+    "a": "Yes. Using one design language with a clearly different accent color per component is the simplest way to stop a vial and its diluent being confused. The labels are produced with the carton so the accent colors match the inner lid diagram."
+   },
+   {
+    "q": "Do swabs need their own recess in a Virginia kit?",
+    "a": "Yes. Small accessories left in loose space migrate under vials and lift them. A shallow recess of their own keeps swabs where the user expects them and keeps the vial cavities doing their job. It costs very little to add at die-line stage."
+   },
+   {
+    "q": "How thick is the wall between Virginia kit cavities?",
+    "a": "It depends on the material and the components either side. Foam needs enough wall to grip both items without one cavity distorting the next; board needs enough to stay rigid. We set it on the sample, and the logic is worked through on the [three-component HCG kit page](/hcg-vial-boxes/)."
+   }
+  ]
+ },
+ "/locations/washington/": {
+  "h2": "More Washington paper-based packaging questions",
+  "faqs": [
+   {
+    "q": "Can a Washington carton have an open die-cut instead of a film window?",
+    "a": "Yes. An unfilmed opening keeps the carton a single material, so it stays in the paper stream. The trade-off is that the opening gives no protection from dust or handling, so it suits a vial that sits in a cavity below the cut rather than one that touches it."
+   },
+   {
+    "q": "Do magnets break single-stream recycling on Washington rigid boxes?",
+    "a": "Yes. A magnetic closure has to be removed before the board can go into a paper stream. If the premium feel of a wrapped rigid box matters, an uncoated wrap with a friction lid or a tuck flap closure keeps the whole construction paper-based."
+   },
+   {
+    "q": "Does an aqueous coating protect Washington cartons as well as laminate?",
+    "a": "No, and we say so. An aqueous coating gives light scuff protection and slows moisture uptake a little while staying recyclable with the board. A laminate film protects more but has to be separated. For dry indoor storage the coating is usually enough."
+   },
+   {
+    "q": "Which printing suits kraft or recycled board for Washington brands?",
+    "a": "One- or two-color printing. Recycled and kraft substrates are darker and more absorbent, so heavy process color looks muddy, while a spot color and black on uncoated board reads as considered rather than cheap. We proof on the actual board so the result is not a surprise."
+   },
+   {
+    "q": "Will you say when a paper insert cannot protect Washington vials?",
+    "a": "Yes. A die-cut paperboard insert locates a vial but does not absorb impact, so for a box that ships alone through a parcel network we will tell you it is not enough rather than let it through. The comparison is on the [peptide box inserts hub](/peptide-box-inserts/)."
+   }
+  ]
+ },
+ "/artwork-guidelines/": {
+  "h2": "Artwork file questions, answered before preflight",
+  "faqs": [
+   {
+    "q": "Should small text on a carton use rich black or plain black?",
+    "a": "Use 100 percent K for small type. Rich black builds four inks on top of each other, and any registration drift shows as a colored fringe around fine letters. Save rich black for large solid areas, where the extra ink gives a deeper, more even black."
+   },
+   {
+    "q": "How should the foil or spot UV layer be set up?",
+    "a": "Draw the exact shape to be foiled or varnished as a vector in solid black on its own layer, named for the process, and set it to overprint. Supply it separately from the color artwork; a visual effect in the design file cannot be used to make a die."
+   }
+  ]
+ },
+ "/compound-specific-packaging/": {
+  "h2": "Compound-specific packaging formats, common questions",
+  "faqs": [
+   {
+    "q": "Which compound-specific page should I use for a mixed-format pack?",
+    "a": "Go by the components, not the name. A pack with a vial, a pen or a prefilled syringe belongs with the tirzepatide format, because component length drives the structure; a powder vial paired with a solvent vial follows the glutathione two-component layout. Send every component and we will confirm the structure."
+   },
+   {
+    "q": "Where should storage text go on a small compound carton?",
+    "a": "On a panel that stays visible after the pack is opened, printed as solid dark text on a light ground rather than reversed out. We can advise on legibility and placement; what the text must say, and whether it is required at all, is a decision for you and your advisers."
+   },
+   {
+    "q": "Why does the label carry more information than the carton?",
+    "a": "Because the vial travels on its own once it leaves the carton, so whatever has to stay with the product is printed on the label. The carton then needs less copy and more clear space, which is why label material and adhesive are specified in the same job as the box."
+   },
+   {
+    "q": "Can the same carton artwork cover several compound-specific formats?",
+    "a": "Colors, typography and finishing can carry across a range, which keeps the shelf presence consistent. The die line cannot, because each format is sized from its own components, so a semaglutide single-vial carton and an HCG kit carton are separate structures that share only the artwork."
+   }
+  ]
+ },
+ "/custom-box-inserts/": {
+  "h2": "Choosing between foam, paperboard and trays",
+  "faqs": [
+   {
+    "q": "What is a stepped foam cavity and when is it used?",
+    "a": "A cavity with a wider mouth for the closure and a narrower section below it, so the foam grips the vial body without forcing the cap through a tight opening. It suits crimp-sealed vials where the cap is wider than the glass, which is most of them."
+   },
+   {
+    "q": "When should a paperboard insert use twin-wall partitions?",
+    "a": "When the vials are heavier, typically the 10ml format, or when the carton itself needs stiffening. Double-thickness cells resist tearing where a single layer would, and the extra wall adds rigidity to the carton. It stays paper, so the pack still recycles in one stream."
+   }
+  ]
+ },
+ "/custom-peptide-packaging/": {
+  "h2": "How a custom packaging project fits together",
+  "faqs": [
+   {
+    "q": "Why does the vial come before the box structure?",
+    "a": "Because every internal dimension derives from the vial's body diameter, cap diameter, height and filled weight. Choosing a structure first means redrawing it once the vial arrives. Settle the vial, then the count, then the journey, and the structure follows from those three without rework, as [the five-stage ordering sequence](/how-to-order/) sets out."
+   },
+   {
+    "q": "What is a direct-to-customer pack in your project types?",
+    "a": "A printed corrugated mailer with a foam insert that does the job of both product box and shipper. It suits brands posting single packs to home addresses, because there is no separate outer case to buy, and the foam supplies the only impact protection the parcel gets."
+   },
+   {
+    "q": "Can two or three vial sizes share one case footprint?",
+    "a": "Often, if the range is planned together. Each size gets its own die line, but the cartons can be proportioned so they pack into the same outer case and share a pallet pattern. Planning them separately usually produces three footprints and three case specifications."
+   },
+   {
+    "q": "What does trade supply packaging usually look like?",
+    "a": "Plain or one-color cartons with a reserved over-label zone, packed in partitioned corrugated cases. Unit cost dominates, so finishing is minimal and the carton exists to protect the vial and carry an applied label. We quote the case alongside the carton so the two are sized together."
+   }
+  ]
+ },
+ "/how-to-order/": {
+  "h2": "Ordering questions, stage by stage",
+  "faqs": [
+   {
+    "q": "Can I send filled vials for the fit sample?",
+    "a": "No. Send empty vials from the same batch, with the closure fitted, because the cavity is cut from the glass and the cap, not from the contents. We are not equipped to receive filled vials, medications or any regulated material, so check every vial is empty before posting it."
+   },
+   {
+    "q": "How should I test a kit sample before approving it?",
+    "a": "Load it with the actual components, close it, invert it and shake it. Then remove three vials and look at the pack half-used, because that is the state it spends most of its life in. If anything moves or a remaining vial can topple, tell us and the specification changes."
+   }
+  ]
+ },
+ "/packaging-materials/": {
+  "h2": "Board, flute and insert material questions",
+  "faqs": [
+   {
+    "q": "Which corrugated flute suits a retail-facing case versus transit?",
+    "a": "E-flute for anything the customer sees, because its thin profile prints acceptably and folds cleanly. B-flute is the transit workhorse, with good crush resistance for its weight. C-flute cushions better but stacks slightly less well, and BC double-wall is reserved for heavy loads or tall pallet stacks."
+   },
+   {
+    "q": "When is kraft board a better choice than SBS?",
+    "a": "When the artwork is bold, one or two colors, and the brand wants a materially honest look. Kraft folds well and takes an aqueous coating, but its brown base limits contrast, so fine type, gradients and photographic imagery belong on bleached SBS board."
+   }
+  ]
+ },
+ "/peptide-box-inserts/": {
+  "h2": "Insert questions for vial packaging",
+  "faqs": [
+   {
+    "q": "Which insert should I choose for a box opened and reclosed often?",
+    "a": "Foam. A paperboard hole relies on relief tabs that widen a little every time the vial is pulled and replaced, and after enough cycles they stop gripping. Closed-cell foam compresses and returns, so the interference fit survives weekly use; [compare the three insert technologies](/custom-box-inserts/) before deciding."
+   },
+   {
+    "q": "Does the shipping box replace the need for a fitted insert?",
+    "a": "No. An outer case absorbs impact, but something still has to stop the vial sliding and rotating inside its carton. Traveling inside a case does change the specification: paperboard is usually enough there, whereas a carton posted on its own needs foam to supply the cushioning."
+   },
+   {
+    "q": "What makes an insert fail even when it protects well?",
+    "a": "Being impossible to unload. If the end user has to pry a vial out with a tool, the pack has failed regardless of how well it survived transit. A relief scallop beside each cavity, and a fit that grips without locking, are specified alongside the protection."
+   },
+   {
+    "q": "Which insert holds every vial at exactly the same height?",
+    "a": "A formed tray. Vacuum-formed pockets come from the same tooling, so every vial sits at the same height and angle, which matters where the contents are seen through a window, sealed, or loaded by machine. Cut cavities and folded holes vary slightly from unit to unit."
+   }
+  ]
+ },
+ "/peptide-box-styles/": {
+  "h2": "Box structure questions before you specify",
+  "faqs": [
+   {
+    "q": "Which box construction suits a pack opened repeatedly over weeks?",
+    "a": "A hinged flip top or a magnetic rigid box. A tuck flap softens with every opening and a friction lid on folding board loosens, so neither holds up on a pack used weekly. Rigid construction also keeps its shape once the box is empty."
+   },
+   {
+    "q": "What are the three construction families you build from?",
+    "a": "Folded, assembled and split. Folded cartons are one board with one glued seam, shipped flat and cheapest by a wide margin. Assembled boxes are cut, cornered and wrapped rigid board, shipped built and several times the cost. Split builds separate the load-bearing tray from the printed sleeve."
+   },
+   {
+    "q": "Where does a tuck end carton fail under load?",
+    "a": "At the bottom flaps. A plain tuck-in base gives way once the loaded weight rises, the flaps soften with repeated opening, and the carton collapses when empty. Past a few filled vials, an auto-lock bottom or a two-piece build is the sensible step up."
+   },
+   {
+    "q": "Is a counter display a variant of a vial box?",
+    "a": "No, it is a different product. A display unit is designed around a printed header and a tiered base that presents vials at a readable angle, not around a cavity. It is specified for being looked at on a counter rather than stored, shipped or kept."
+   }
+  ]
+ },
+ "/peptide-vial-labels/": {
+  "h2": "Vial label questions on material and layout",
+  "faqs": [
+   {
+    "q": "Why is the usable label height the straight body only?",
+    "a": "Because the shoulder curves. Any part of a label that wraps onto the curve lifts at the edges within days, taking the print with it. Label height is set from the straight section of the vial body, which is also the dimension that sizes the insert cavity."
+   },
+   {
+    "q": "What must a roll label match on an automatic applicator?",
+    "a": "Core diameter and winding direction. If either is wrong the roll will not run, and the problem only appears when production labels arrive. Confirm both at quote stage; some customers take rolls for the applicator and sheets for sampling and hand application alongside them."
+   },
+   {
+    "q": "How do I check the batch field is big enough?",
+    "a": "Print the label at actual size and write in the field with the pen your staff will use. A field that looks generous on screen at 400 percent is often too small at 22 mm label height. Variable data printed during production avoids the handwriting problem entirely."
+   },
+   {
+    "q": "What conditions does a vial label have to survive?",
+    "a": "Condensation, refrigeration, alcohol wipes, oils and repeated handling, which is more than most printed items face. Facestock answers the moisture, an overlaminate or varnish answers the abrasion, and adhesive answers the temperature; [the custom vial label options](/custom-peptide-vial-labels/) cover each of the three."
+   }
+  ]
+ },
+ "/printing-finishes/": {
+  "h2": "Print and finish questions before you specify",
+  "faqs": [
+   {
+    "q": "Why avoid gloss lamination combined with spot UV?",
+    "a": "Because there is no contrast between them. Spot UV reads as a gloss highlight against a matte base; on a gloss laminate the highlight disappears and only the cost remains. Pair spot UV with matte lamination and keep it to one element on the panel."
+   },
+   {
+    "q": "Is two-color printing enough for a clinical carton layout?",
+    "a": "Usually. A spot brand color plus black covers most information-led and technical layouts at well below process cost, and the spot ink reproduces the same on every run. Move to CMYK only when the artwork contains photographic imagery or gradients that two inks cannot build."
+   }
+  ]
+ },
+ "/vial-kit-boxes/": {
+  "h2": "Kit box questions by vial count",
+  "faqs": [
+   {
+    "q": "Is a channel for a syringe cheaper than a longer box?",
+    "a": "Usually, yes. Leaving a strip beside the vial positions for a syringe, leaflet or diluent keeps the footprint compact, whereas lengthening the box adds board, caliper and freight. The channel is cut into the same insert, so there is no second component to assemble."
+   },
+   {
+    "q": "How does depth staggering keep unlike components level?",
+    "a": "Each cavity is cut to its own component, then its depth is set so a short ampoule and a taller vial finish at the same height at the top of the insert. The pack looks ordered, the lid closes evenly, and nothing stands proud to take an impact first."
+   },
+   {
+    "q": "Why are kit cavities never cut to an average size?",
+    "a": "Because a cavity averaged between two components is loose on the smaller one and tight on the larger, so neither is held. Each component gets its own profile, with a physical wall between them. Send the actual vial, ampoule or syringe rather than its nominal dimensions."
+   },
+   {
+    "q": "What goes in the quote when you compare kit layouts?",
+    "a": "Two arrangements priced side by side, with freight included in both. The shipping difference between a single row and a grid is often larger than the difference in box cost, so we show the loaded-pack dimensions and case count for each; see [a worked kit box design example](/blog/how-to-design-a-multi-vial-kit-box/)."
+   }
+  ]
+ },
+ "/vial-size-packaging/": {
+  "h2": "Vial size questions from 2ml to 10ml",
+  "faqs": [
+   {
+    "q": "Why does the cap diameter set the insert opening?",
+    "a": "Because the vial passes cap-first through a die-cut hole, so the hole must clear the cap, which is usually the widest point. The body then sits in that opening with a little play, which is why cap and body diameters are both needed for any size."
+   },
+   {
+    "q": "Why do 5ml and 10ml cartons need separate die lines?",
+    "a": "Because both diameter and height change between them, so no panel dimension survives. Colors, typography and finishing translate directly, and the two cartons can look like a matched range, but the structure is drawn fresh and the insert is cut from the larger vial."
+   },
+   {
+    "q": "What should I lock down before tooling a formed tray?",
+    "a": "The fill volume and the exact vial. Tray tooling is cut to one vial's diameter, height and shoulder, and redoing it is not cheap. If the volume is still moving, run the first batch in a die-cut paperboard or foam insert, which can change without tooling."
+   },
+   {
+    "q": "Why are 2ml vials a tolerance problem rather than strength?",
+    "a": "Because the vial is light and short. A cavity a millimeter too wide lets it rock and tip, while board strength is never the issue at that weight. Precision in the die-cut hole and the insert depth matters more than caliper at this size."
+   }
+  ]
+ }
+}

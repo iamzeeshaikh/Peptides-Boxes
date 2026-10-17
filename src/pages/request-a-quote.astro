@@ -1,4 +1,7 @@
 ---
+import FaqList from '../components/FaqList.astro';
+import { faqsFor, faqHeading } from '../data/page-faqs';
+import { faqSchema as pageFaqSchema } from '../lib/schema';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import PageHero from '../components/PageHero.astro';
@@ -21,6 +24,7 @@ const jsonLd = graph([
       'Send your vial dimensions, count and quantity and we will return a structure, an insert recommendation and a price.',
   }),
   breadcrumbSchema(crumbs),
+  ...(faqsFor('/request-a-quote/').length ? [pageFaqSchema(faqsFor('/request-a-quote/'))] : []),
 ]);
 ---
 
@@ -93,6 +97,11 @@ const jsonLd = graph([
       </aside>
     </div>
   </section>
+  {faqsFor('/request-a-quote/').length > 0 && (
+    <div class="section"><div class="wrap">
+      <FaqList faqs={faqsFor('/request-a-quote/')} heading={faqHeading('/request-a-quote/')} />
+    </div></div>
+  )}
 </BaseLayout>
 
 <style>

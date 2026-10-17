@@ -1,4 +1,5 @@
 ---
+import { withExtras } from '../../data/page-faqs';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import PageHero from '../../components/PageHero.astro';
@@ -34,7 +35,7 @@ const jsonLd = graph([
     description: location.seo.description,
   }),
   breadcrumbSchema(crumbs),
-  faqSchema(location.faqs),
+  faqSchema(withExtras(location.path, location.faqs)),
 ]);
 ---
 
@@ -62,7 +63,7 @@ const jsonLd = graph([
         </p>
       </div>
 
-      <FaqList faqs={location.faqs} heading={`Packaging questions from ${location.state}`} />
+      <FaqList faqs={withExtras(location.path, location.faqs)} heading={`Packaging questions from ${location.state}`} />
       <RelatedLinks items={location.related} heading={`Products suited to ${location.state} conditions`} />
     </div>
   </div>

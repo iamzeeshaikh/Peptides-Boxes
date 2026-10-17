@@ -1,4 +1,5 @@
 ---
+import { withExtras } from '../data/page-faqs';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import ProductGallery from '../components/ProductGallery.astro';
@@ -97,7 +98,7 @@ const jsonLd = product
         categorySlug: parentCategory!.slug,
         material: product.facets.materials,
       }),
-      faqSchema(product.faqs),
+      faqSchema(withExtras(product.path, product.faqs)),
     ])
   : graph([
       organizationSchema(),
@@ -108,7 +109,7 @@ const jsonLd = product
         items: categoryProducts.map((item) => ({ name: item.name, path: item.path })),
       }),
       breadcrumbSchema(crumbs),
-      faqSchema(category!.faqs),
+      faqSchema(withExtras(category!.path, category!.faqs)),
     ]);
 
 ---
@@ -189,7 +190,7 @@ const jsonLd = product
                 caption={`${product.name} — made-to-order specification`}
               />
               <FaqList
-                faqs={product.faqs}
+                faqs={withExtras(product.path, product.faqs)}
                 heading={`${product.name}: questions we are asked`}
               />
               <RelatedLinks items={product.related} heading="Where customers usually look next" />
@@ -255,7 +256,7 @@ const jsonLd = product
 
         <section class="section">
           <div class="wrap category-body">
-            <FaqList faqs={category.faqs} heading={`${category.name}: common questions`} />
+            <FaqList faqs={withExtras(category.path, category.faqs)} heading={`${category.name}: common questions`} />
             <RelatedLinks items={category.related} heading="Related decisions" />
           </div>
         </section>
