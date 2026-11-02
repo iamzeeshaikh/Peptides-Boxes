@@ -696,28 +696,6 @@ const headImage = image ? productImage(image.file) : null;
     }
   }
 
-  .cfg__summary-toggle {
-      display: flex;
-    }
-    .cfg__rows,
-    .cfg__aside-note {
-      display: none;
-    }
-    .cfg__summary.is-open .cfg__rows {
-      display: block;
-      max-height: 40vh;
-      overflow-y: auto;
-    }
-    .cfg__estimate {
-      padding: 0.7rem 0.9rem 0.75rem;
-    }
-    .cfg__estimate-note {
-      display: none;
-    }
-    .cfg__summary.is-open .cfg__estimate-note {
-      display: block;
-    }
-  }
 
   .cfg__summary-toggle {
     display: none;
@@ -739,6 +717,19 @@ const headImage = image ? productImage(image.file) : null;
     font-size: 0.78rem;
     font-weight: 500;
     color: var(--ink-muted);
+  }
+  /* Phones: the toggle replaces the always-open list (must follow the base rule). */
+  @media (max-width: 61.99rem) {
+    .cfg__summary-toggle {
+      display: flex;
+    }
+    .cfg__summary.is-open .cfg__rows {
+      max-height: 40vh;
+      overflow-y: auto;
+    }
+    .cfg__head-img {
+      max-width: 11rem;
+    }
   }
   .cfg__summary-inner {
     background: var(--surface);
