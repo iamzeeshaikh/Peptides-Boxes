@@ -104,8 +104,8 @@ export const INSERT_OPTIONS = [
   'Die-cut paperboard',
   'EVA foam',
   'Folded partitions',
-  'Moulded or blister tray',
-  'Moulded pulp',
+  'Molded or blister tray',
+  'Molded pulp',
   'No insert needed',
 ];
 
@@ -215,7 +215,7 @@ export const quoteFields: QuoteField[] = [
     kind: 'text',
     required: false,
     maxLength: 200,
-    placeholder: 'e.g. CMYK outside, one PMS colour, inside print',
+    placeholder: 'e.g. CMYK outside, one PMS color, inside print',
     span: 'half',
   },
   {
@@ -271,7 +271,7 @@ const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 /** Hidden field naming which form variant was submitted. */
 export const FORM_TYPE_FIELD = 'formType';
-/** Hidden field carrying the page a short-form enquiry came from. */
+/** Hidden field carrying the page a short-form inquiry came from. */
 export const SOURCE_PAGE_FIELD = 'sourcePage';
 
 /** Fields required on the compact form embedded across the site. */
@@ -293,7 +293,7 @@ export function validateQuote(form: FormData): {
   const formType: 'full' | 'short' =
     form.get(FORM_TYPE_FIELD) === 'short' ? 'short' : 'full';
 
-  // Where a short-form enquiry originated (product/category/page title).
+  // Where a short-form inquiry originated (product/category/page title).
   const sourcePage = (form.get(SOURCE_PAGE_FIELD) ?? '').toString().trim().slice(0, 160);
   if (sourcePage) values.sourcePage = sourcePage;
 

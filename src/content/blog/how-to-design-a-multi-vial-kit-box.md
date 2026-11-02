@@ -94,7 +94,7 @@ The alternatives, in rough order of cost:
 
 - **Auto-lock bottom carton** — the base locks itself and carries load properly. Still ships flat.
 - **Two-piece lid and base** — base walls carry the weight, no glued seam in the load path.
-- **Sleeve and tray** — the tray flange rests on the box walls, transferring load into them. Also the best structure for keeping a part-used pack organised.
+- **Sleeve and tray** — the tray flange rests on the box walls, transferring load into them. Also the best structure for keeping a part-used pack organized.
 - **Rigid magnetic** — same strength, plus a closure that survives repeated opening.
 
 ## Cavities or a tray?
@@ -103,7 +103,7 @@ Around six positions, the economics flip.
 
 Cutting six individual cavities into a foam block removes a lot of material you still pay for and leaves thin webs between the pockets. A tray — formed, folded or die-cut as one piece — supports across the whole footprint using less material, holds its shape better, and is one placement rather than six on a packing line.
 
-Below six, individual cavities are usually cheaper. Above six, a tray usually wins on both material and labour. It is worth having both quoted at your actual volume rather than assuming.
+Below six, individual cavities are usually cheaper. Above six, a tray usually wins on both material and labor. It is worth having both quoted at your actual volume rather than assuming.
 
 ## A workable sequence
 

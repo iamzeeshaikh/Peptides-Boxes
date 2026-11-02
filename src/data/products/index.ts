@@ -6,7 +6,7 @@ import { insertProducts } from './inserts';
 import { compoundProducts } from './compounds';
 import { labelProducts } from './labels';
 
-/** Every product page on the site, in catalogue order. */
+/** Every product page on the site, in catalog order. */
 export const products: Product[] = [
   ...vialSizeProducts,
   ...kitProducts,

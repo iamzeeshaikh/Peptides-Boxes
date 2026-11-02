@@ -1,7 +1,7 @@
 import type { Product } from '../types';
 
 /**
- * Box styles — pages organised by construction rather than by contents.
+ * Box styles — pages organized by construction rather than by contents.
  * Each one is written from the structure outward: how it is made, what it
  * costs, where it fails, and which vial formats it genuinely suits.
  */
@@ -13,16 +13,16 @@ export const boxStyleProducts: Product[] = [
     h1: 'Rigid Peptide Boxes with Magnetic Closure',
     category: 'peptide-box-styles',
     summary:
-      'Wrapped greyboard construction with a concealed magnet closure — the format for vial sets that are presented, kept and reopened.',
+      'Wrapped grayboard construction with a concealed magnet closure — the format for vial sets that are presented, kept and reopened.',
     intro: [
-      'A rigid box is built rather than folded. A greyboard shell is cut, cornered and then wrapped in a printed sheet, which is why the walls stay perfectly square and why the box does not collapse when it is emptied.',
+      'A rigid box is built rather than folded. A grayboard shell is cut, cornered and then wrapped in a printed sheet, which is why the walls stay perfectly square and why the box does not collapse when it is emptied.',
       'The magnetic closure is what makes it practical for vial sets. A lid that clicks shut and stays shut lets the same box be opened repeatedly over a course of use without the closure loosening — something a tuck flap will not do.',
     ],
     images: [
       {
         file: 'rigid-peptide-boxes-1.png',
         alt: 'White rigid box with blue edges open to show five blue-capped vials in a fitted white insert',
-        caption: 'Wrapped greyboard shell with a contrasting printed edge.',
+        caption: 'Wrapped grayboard shell with a contrasting printed edge.',
       },
       {
         file: 'rigid-peptide-boxes-2.png',
@@ -31,7 +31,7 @@ export const boxStyleProducts: Product[] = [
       },
       {
         file: 'rigid-peptide-boxes-3.png',
-        alt: 'Purple rigid magnetic box open flat with ten amber vials seated in two rows of moulded cavities',
+        alt: 'Purple rigid magnetic box open flat with ten amber vials seated in two rows of molded cavities',
         caption: 'Ten-cavity layout inside a rigid base with a hinged magnetic lid.',
       },
     ],
@@ -39,11 +39,11 @@ export const boxStyleProducts: Product[] = [
       {
         heading: 'How a rigid box is actually made',
         body: [
-          'The core is greyboard, typically between 1.5 mm and 3 mm thick. It is cut flat, the corners are taped or stayed, and the assembled shell is wrapped in a printed and laminated paper. The wrap is what you see and touch; the greyboard is what gives the box its rigidity.',
-          'The magnet sits between the greyboard and the wrap, so it is invisible from the outside. Its strength is chosen against the lid size and weight — too weak and the lid drifts open, too strong and the box is unpleasant to open.',
+          'The core is grayboard, typically between 1.5 mm and 3 mm thick. It is cut flat, the corners are taped or stayed, and the assembled shell is wrapped in a printed and laminated paper. The wrap is what you see and touch; the grayboard is what gives the box its rigidity.',
+          'The magnet sits between the grayboard and the wrap, so it is invisible from the outside. Its strength is chosen against the lid size and weight — too weak and the lid drifts open, too strong and the box is unpleasant to open.',
         ],
         list: [
-          { term: 'Greyboard thickness', text: 'Heavier board for larger lids and heavier contents; thinner board where the box is small.' },
+          { term: 'Grayboard thickness', text: 'Heavier board for larger lids and heavier contents; thinner board where the box is small.' },
           { term: 'Wrap material', text: 'Printed art paper, uncoated fine paper, textured stock or specialty paper.' },
           { term: 'Magnet placement', text: 'Concealed in the lid lip and the front wall, positioned so the lid closes flush.' },
           { term: 'Corner treatment', text: 'Stayed corners give a clean external line and stop the shell racking.' },
@@ -69,9 +69,9 @@ export const boxStyleProducts: Product[] = [
           'The rigid shell is only half the build. The insert determines how the box reads when it opens.',
         ],
         list: [
-          { term: 'EVA foam', text: 'The most common pairing. Milled cavities in a colour chosen against the wrap.' },
+          { term: 'EVA foam', text: 'The most common pairing. Milled cavities in a color chosen against the wrap.' },
           { term: 'Wrapped board tray', text: 'A paperboard tray wrapped in the same paper as the box, for a fully coordinated interior.' },
-          { term: 'Moulded tray', text: 'Formed pockets, used when vials must sit at a precise height or behind a window.' },
+          { term: 'Molded tray', text: 'Formed pockets, used when vials must sit at a precise height or behind a window.' },
           { term: 'Fabric-covered platform', text: 'A premium interior finish for presentation sets.' },
         ],
       },
@@ -90,11 +90,14 @@ export const boxStyleProducts: Product[] = [
       {
         heading: 'Materials',
         list: [
-          { term: 'Rigid chipboard (greyboard)', text: 'The structural core. Recycled content is standard.' },
-          { term: 'Printed art paper wrap', text: 'The usual surface; takes CMYK, spot colour and lamination.' },
+          { term: 'Rigid chipboard (grayboard)', text: 'The structural core. Recycled content is standard.' },
+          { term: 'Printed art paper wrap', text: 'The usual surface; takes CMYK, spot color and lamination.' },
           { term: 'Uncoated and textured wraps', text: 'Linen, felt-marked and laid papers for a more tactile finish.' },
           { term: 'Kraft wrap', text: 'An unbleached surface for a plainer, more natural look.' },
           { term: 'Recyclable paper-based construction', text: 'Achievable when the wrap is uncoated and the insert is paperboard rather than foam.' },
+        ],
+        outro: [
+          'Wrap choice is where a rigid box starts to feel expensive, and our guide to [luxury peptide packaging with foil and soft-touch](/luxury-peptide-packaging/) shows which wrap, finish and interior pairings are worth paying for.',
         ],
       },
       {
@@ -103,10 +106,10 @@ export const boxStyleProducts: Product[] = [
           'Printing happens on the flat wrap before it is applied, which means the graphics have to be laid out with the wrap allowance in mind — including the turn-in that folds around each edge.',
         ],
         list: [
-          { term: 'CMYK process', text: 'Full-colour artwork across the wrap, including the turn-in.' },
-          { term: 'PMS spot colour', text: 'Strongly recommended for solid colour backgrounds, which are common on rigid boxes and show any variation.' },
+          { term: 'CMYK process', text: 'Full-color artwork across the wrap, including the turn-in.' },
+          { term: 'PMS spot color', text: 'Strongly recommended for solid color backgrounds, which are common on rigid boxes and show any variation.' },
           { term: 'Inside wrap printing', text: 'A separate printed sheet for the interior surfaces of the lid and base.' },
-          { term: 'One-colour on kraft', text: 'A clean, restrained option that suits laboratory-facing brands.' },
+          { term: 'One-color on kraft', text: 'A clean, restrained option that suits laboratory-facing brands.' },
         ],
       },
       {
@@ -118,7 +121,7 @@ export const boxStyleProducts: Product[] = [
           { term: 'Soft-touch coating', text: 'The single most effective finish on a rigid box; the thickness makes the tactile difference obvious.' },
           { term: 'Matte lamination', text: 'A calm surface that suits clinical and scientific brands.' },
           { term: 'Foil stamping', text: 'Hot foil on the lid — the classic rigid box treatment.' },
-          { term: 'Embossing and debossing', text: 'The greyboard core takes a deep, crisp impression.' },
+          { term: 'Embossing and debossing', text: 'The grayboard core takes a deep, crisp impression.' },
           { term: 'Spot UV', text: 'Gloss detail over a matte wrap.' },
         ],
         outro: [
@@ -140,7 +143,7 @@ export const boxStyleProducts: Product[] = [
           { term: '1. Contents and constraint', text: 'Send the vials, and tell us any external size limit the finished box must respect.' },
           { term: '2. Wrap and finish selection', text: 'We will send material swatches so the wrap is chosen physically rather than on screen.' },
           { term: '3. Quote', text: 'Priced against quantity, wrap, insert and finishing.' },
-          { term: '4. Die line, proof and sample', text: 'A physical sample is essential on rigid work — wrap colour and soft-touch feel do not proof on screen.' },
+          { term: '4. Die line, proof and sample', text: 'A physical sample is essential on rigid work — wrap color and soft-touch feel do not proof on screen.' },
           { term: '5. Production', text: 'Boards cut, shells assembled, wraps applied, inserts fitted, boxes packed assembled.' },
         ],
         outro: [
@@ -152,7 +155,7 @@ export const boxStyleProducts: Product[] = [
         list: [
           { text: 'Work on the wrap die line, which includes the turn-in — artwork must extend into it.' },
           { text: 'Avoid placing critical detail exactly on a corner; the wrap curves slightly as it turns.' },
-          { text: 'Solid backgrounds should be specified as spot colours wherever possible.' },
+          { text: 'Solid backgrounds should be specified as spot colors wherever possible.' },
           { text: 'Foil and emboss artwork is supplied as separate vector layers, not as effects.' },
           { text: 'Supply print-ready PDF with 3 mm bleed on the outer edge and all type outlined.' },
         ],
@@ -179,12 +182,12 @@ export const boxStyleProducts: Product[] = [
     ],
     specs: [
       { label: 'Product', value: 'Rigid peptide boxes with magnetic closure' },
-      { label: 'Construction', value: 'Cut greyboard shell, stayed corners, printed wrap applied over the shell' },
-      { label: 'Board thickness', value: 'Typically 1.5–3 mm greyboard, specified to lid size and content weight' },
+      { label: 'Construction', value: 'Cut grayboard shell, stayed corners, printed wrap applied over the shell' },
+      { label: 'Board thickness', value: 'Typically 1.5–3 mm grayboard, specified to lid size and content weight' },
       { label: 'Closure', value: 'Concealed magnet, double-magnet flap, ribbon pull, or magnet-free lift-off lid' },
       { label: 'Wrap materials', value: 'Printed art paper, uncoated fine paper, textured stock, kraft' },
-      { label: 'Inserts', value: 'EVA foam, wrapped board tray, moulded tray, fabric-covered platform' },
-      { label: 'Printing', value: 'CMYK, PMS spot, inside wrap printing, one-colour' },
+      { label: 'Inserts', value: 'EVA foam, wrapped board tray, molded tray, fabric-covered platform' },
+      { label: 'Printing', value: 'CMYK, PMS spot, inside wrap printing, one-color' },
       { label: 'Finishes', value: 'Soft-touch, matte lamination, hot foil, emboss, deboss, spot UV' },
       { label: 'Delivery format', value: 'Assembled, nested with layer protection' },
       { label: 'Contents supplied', value: 'Empty packaging only — no vials, no vial contents' },
@@ -193,7 +196,7 @@ export const boxStyleProducts: Product[] = [
       {
         q: 'Why is a rigid box so much more expensive than a carton?',
         a: [
-          'Because it is assembled rather than folded. The greyboard is cut and cornered, the wrap is printed and laminated separately, and the two are brought together by hand or on a specialised machine. There are simply more operations.',
+          'Because it is assembled rather than folded. The grayboard is cut and cornered, the wrap is printed and laminated separately, and the two are brought together by hand or on a specialized machine. There are simply more operations.',
         ],
       },
       {
@@ -211,13 +214,13 @@ export const boxStyleProducts: Product[] = [
       {
         q: 'How much bigger is a rigid box than its contents?',
         a: [
-          'Noticeably. The greyboard walls, the wrap turn-in and the insert together typically add 20–30 mm on each axis over the bare contents. If you have an external size limit, give it to us first.',
+          'Noticeably. The grayboard walls, the wrap turn-in and the insert together typically add 20–30 mm on each axis over the bare contents. If you have an external size limit, give it to us first.',
         ],
       },
       {
         q: 'Can I see the wrap material before committing?',
         a: [
-          'Yes, and you should. Wrap colour, texture and soft-touch feel do not translate to a screen. We send physical swatches before the sample stage.',
+          'Yes, and you should. Wrap color, texture and soft-touch feel do not translate to a screen. We send physical swatches before the sample stage.',
         ],
       },
       {
@@ -233,15 +236,15 @@ export const boxStyleProducts: Product[] = [
         ],
       },
       {
-        q: 'Do rigid boxes ship flat?',
+        q: 'Do rigid magnetic boxes ship flat?',
         a: [
           'No. They arrive assembled, so plan storage space accordingly. Collapsible rigid constructions exist but they compromise the squareness that makes a rigid box worth buying.',
         ],
       },
       {
-        q: 'What foam colour options are there?',
+        q: 'What foam color options are there?',
         a: [
-          'Black and white are standard, with other colours available depending on quantity. We recommend choosing the foam against a physical wrap swatch rather than against the artwork file.',
+          'Black and white are standard, with other colors available depending on quantity. We recommend choosing the foam against a physical wrap swatch rather than against the artwork file.',
         ],
       },
       {
@@ -287,8 +290,8 @@ export const boxStyleProducts: Product[] = [
       capacity: '1–12 vials',
       boxStyle: 'Rigid magnetic',
       materials: ['Rigid chipboard', 'Printed art paper wrap', 'Textured wrap', 'Kraft wrap'],
-      inserts: ['EVA foam', 'Wrapped board tray', 'Moulded tray', 'Fabric-covered platform'],
-      printing: ['CMYK', 'PMS', 'Inside wrap printing', 'One-colour'],
+      inserts: ['EVA foam', 'Wrapped board tray', 'Molded tray', 'Fabric-covered platform'],
+      printing: ['CMYK', 'PMS', 'Inside wrap printing', 'One-color'],
       finishes: ['Soft-touch', 'Matte lamination', 'Hot foil', 'Emboss', 'Deboss', 'Spot UV'],
     },
   },
@@ -308,7 +311,7 @@ export const boxStyleProducts: Product[] = [
     images: [
       {
         file: 'tuck-end-peptide-boxes-1.png',
-        alt: 'Teal and white tuck end peptide carton standing upright beside a clear vial of lyophilised powder',
+        alt: 'Teal and white tuck end peptide carton standing upright beside a clear vial of lyophilized powder',
         caption: 'Closed carton showing the flat panels a tuck end gives you to print on.',
       },
       {
@@ -386,7 +389,7 @@ export const boxStyleProducts: Product[] = [
           { term: 'E-flute corrugated', text: 'For larger cartons where a folding board would be too flexible; still tuck-end in principle.' },
         ],
         outro: [
-          'How caliper, coating and fibre direction affect a folded carton is covered in more depth on the [board and material options](/packaging-materials/) page.',
+          'How caliper, coating and fiber direction affect a folded carton is covered in more depth on the [board and material options](/packaging-materials/) page.',
         ],
       },
       {
@@ -395,7 +398,7 @@ export const boxStyleProducts: Product[] = [
           { term: 'Die-cut paperboard platform', text: 'The natural partner — same material family, ships flat alongside the carton.' },
           { term: 'Folded partitions', text: 'For multi-vial cartons; each vial gets its own cell.' },
           { term: 'EVA foam', text: 'Possible, though it partly defeats the flat-shipping advantage of a folding carton.' },
-          { term: 'Moulded tray', text: 'Used where the carton has a window and the vials must sit at a set height.' },
+          { term: 'Molded tray', text: 'Used where the carton has a window and the vials must sit at a set height.' },
         ],
         outro: [
           'For a carton that ships flat, a [die-cut cardboard insert](/peptide-boxes-cardboard-insert/) keeps the whole pack in one material and one shipment.',
@@ -404,9 +407,9 @@ export const boxStyleProducts: Product[] = [
       {
         heading: 'Printing a folding carton',
         list: [
-          { term: 'CMYK process', text: 'Full-colour artwork across all six panels.' },
-          { term: 'PMS spot colour', text: 'For brand-critical solids that must match across repeat runs.' },
-          { term: 'One- and two-colour', text: 'Where unit cost matters most — common on research and distributor cartons.' },
+          { term: 'CMYK process', text: 'Full-color artwork across all six panels.' },
+          { term: 'PMS spot color', text: 'For brand-critical solids that must match across repeat runs.' },
+          { term: 'One- and two-color', text: 'Where unit cost matters most — common on research and distributor cartons.' },
           { term: 'Inside printing', text: 'A second pass on the reverse of the board; visible when the flaps open.' },
         ],
       },
@@ -414,7 +417,7 @@ export const boxStyleProducts: Product[] = [
         heading: 'Finishing',
         list: [
           { term: 'Matte lamination', text: 'The most common. Adds scuff resistance and a calm surface.' },
-          { term: 'Gloss lamination', text: 'Higher colour saturation for image-led artwork.' },
+          { term: 'Gloss lamination', text: 'Higher color saturation for image-led artwork.' },
           { term: 'Aqueous coating', text: 'A lighter seal that keeps the carton in a paper recycling stream.' },
           { term: 'Spot UV', text: 'Gloss detail over matte; works well on a logo or a molecular graphic.' },
           { term: 'Foil stamping', text: 'Possible on folding board, though the effect is flatter than on rigid board.' },
@@ -437,7 +440,7 @@ export const boxStyleProducts: Product[] = [
           { term: '1. Vial, count and weight', text: 'These decide whether you need a plain tuck or an auto-lock bottom.' },
           { term: '2. Structure and quote', text: 'We propose a variant and price it at your quantity.' },
           { term: '3. Die line', text: 'A flat die line showing panels, folds, bleed and glue seam.' },
-          { term: '4. Digital proof and sample', text: 'Colour on screen, then a physical carton you can fold and load.' },
+          { term: '4. Digital proof and sample', text: 'Color on screen, then a physical carton you can fold and load.' },
           { term: '5. Production', text: 'Printed, laminated, die-cut, stripped, glued, counted and packed flat.' },
         ],
         outro: [
@@ -450,7 +453,7 @@ export const boxStyleProducts: Product[] = [
           { text: 'Never redraw the die line — use the file we supply, at 100%.' },
           { text: 'Keep critical content 4 mm inside every fold and trim edge.' },
           { text: 'Remember the glue seam overlaps the rear panel; artwork there will be partly hidden.' },
-          { text: 'Extend background colour 3 mm beyond every trim edge, including into the flaps.' },
+          { text: 'Extend background color 3 mm beyond every trim edge, including into the flaps.' },
           { text: 'Supply print-ready PDF with outlined fonts and 300 dpi linked images.' },
         ],
       },
@@ -461,7 +464,7 @@ export const boxStyleProducts: Product[] = [
           { text: 'Glue seams are pull-tested.' },
           { text: 'Auto-lock bottoms are loaded and checked on sample cartons.' },
           { text: 'Print-to-die registration is verified, which matters most on window cartons.' },
-          { text: 'Colour is monitored against the approved proof or PMS reference.' },
+          { text: 'Color is monitored against the approved proof or PMS reference.' },
         ],
       },
       {
@@ -479,9 +482,9 @@ export const boxStyleProducts: Product[] = [
       { label: 'Variants', value: 'Straight tuck end, reverse tuck end, auto-lock (crash-lock) bottom' },
       { label: 'Construction', value: 'Single die-cut board, one glued side seam, ships flat' },
       { label: 'Materials', value: 'SBS paperboard, kraft paperboard, recyclable paper-based stock, E-flute corrugated' },
-      { label: 'Inserts', value: 'Die-cut paperboard platform, folded partitions, EVA foam, moulded tray' },
+      { label: 'Inserts', value: 'Die-cut paperboard platform, folded partitions, EVA foam, molded tray' },
       { label: 'Die-cut features', value: 'Window with film patch, thumb notch, tear strip, hang hole, locking flap' },
-      { label: 'Printing', value: 'CMYK, PMS spot, one- and two-colour, inside printing' },
+      { label: 'Printing', value: 'CMYK, PMS spot, one- and two-color, inside printing' },
       { label: 'Finishes', value: 'Matte or gloss lamination, aqueous coating, spot UV, foil, shallow emboss or deboss' },
       { label: 'Delivery format', value: 'Flat, banded in counted bundles' },
       { label: 'Contents supplied', value: 'Empty packaging only — no vials, no vial contents' },
@@ -526,7 +529,7 @@ export const boxStyleProducts: Product[] = [
       {
         q: 'Will the glue seam show?',
         a: [
-          'The seam sits on a rear vertical edge and overlaps the back panel by a few millimetres. It is visible if you look for it, but it is positioned so it never crosses front-panel artwork.',
+          'The seam sits on a rear vertical edge and overlaps the back panel by a few millimeters. It is visible if you look for it, but it is positioned so it never crosses front-panel artwork.',
         ],
       },
       {
@@ -538,7 +541,7 @@ export const boxStyleProducts: Product[] = [
       {
         q: 'What is the cheapest possible specification?',
         a: [
-          'SBS board, one-colour printing, no lamination, straight tuck end, die-cut paperboard insert. That is the floor, and it still produces a perfectly respectable carton.',
+          'SBS board, one-color printing, no lamination, straight tuck end, die-cut paperboard insert. That is the floor, and it still produces a perfectly respectable carton.',
         ],
       },
       {
@@ -584,8 +587,8 @@ export const boxStyleProducts: Product[] = [
       capacity: '1–10 vials',
       boxStyle: 'Straight tuck, reverse tuck, auto-lock bottom',
       materials: ['SBS paperboard', 'Kraft paperboard', 'Recyclable paper-based', 'E-flute corrugated'],
-      inserts: ['Die-cut paperboard', 'Folded partitions', 'EVA foam', 'Moulded tray'],
-      printing: ['CMYK', 'PMS', 'One-colour', 'Two-colour', 'Inside printing'],
+      inserts: ['Die-cut paperboard', 'Folded partitions', 'EVA foam', 'Molded tray'],
+      printing: ['CMYK', 'PMS', 'One-color', 'Two-color', 'Inside printing'],
       finishes: ['Matte lamination', 'Gloss lamination', 'Aqueous', 'Spot UV', 'Foil', 'Emboss', 'Deboss'],
     },
   },
@@ -623,8 +626,8 @@ export const boxStyleProducts: Product[] = [
       {
         heading: 'Why the fit tolerance is the whole design',
         body: [
-          'Lid and base are separate components made to nest. The gap between them is typically a fraction of a millimetre — enough for the lid to travel without binding, tight enough that friction holds it in place.',
-          'That tolerance interacts with material. Rigid greyboard is dimensionally stable, so a tight fit stays tight. Folding board flexes and absorbs moisture, so the same nominal gap behaves differently in a humid warehouse. We specify the clearance against the material, not as a fixed number.',
+          'Lid and base are separate components made to nest. The gap between them is typically a fraction of a millimeter — enough for the lid to travel without binding, tight enough that friction holds it in place.',
+          'That tolerance interacts with material. Rigid grayboard is dimensionally stable, so a tight fit stays tight. Folding board flexes and absorbs moisture, so the same nominal gap behaves differently in a humid warehouse. We specify the clearance against the material, not as a fixed number.',
         ],
         list: [
           { term: 'Full-depth lid', text: 'The lid covers the base entirely — maximum friction, maximum print area on the lid.' },
@@ -639,7 +642,7 @@ export const boxStyleProducts: Product[] = [
           { term: 'Multi-vial packs', text: 'The base takes the load through its own walls, with no glued flap involved.' },
           { term: 'Packing-line loading', text: 'An open base is the easiest structure to load, by hand or by machine.' },
           { term: 'Presentation without a magnet', text: 'The squareness of a rigid box at a lower cost than a magnetic closure.' },
-          { term: 'Sets with a deep insert', text: 'Foam blocks and moulded trays drop straight into an open base.' },
+          { term: 'Sets with a deep insert', text: 'Foam blocks and molded trays drop straight into an open base.' },
         ],
         outro: [
           'If the box will be opened and closed repeatedly over a period of use, a [magnetic rigid box](/rigid-peptide-boxes/) will hold up better — a friction lid gradually loosens with each cycle.',
@@ -672,7 +675,7 @@ export const boxStyleProducts: Product[] = [
         heading: 'Inserts',
         list: [
           { term: 'EVA foam block', text: 'Drops into the base as one piece; the easiest insert to load.' },
-          { term: 'Moulded tray', text: 'Sits on a flange or on the base floor, holding vials at a consistent height.' },
+          { term: 'Molded tray', text: 'Sits on a flange or on the base floor, holding vials at a consistent height.' },
           { term: 'Partition grid', text: 'For higher counts where cost matters more than appearance.' },
           { term: 'Wrapped board platform', text: 'A raised deck finished in the same paper as the box.' },
         ],
@@ -686,13 +689,13 @@ export const boxStyleProducts: Product[] = [
           'Because the lid and base are separate pieces, they are printed separately — which creates one specific risk worth planning for.',
         ],
         list: [
-          { term: 'Colour matching across components', text: 'Lid and base printed on different sheets can shift slightly. Spot colours make this far more predictable than process builds.' },
-          { term: 'Full-colour lid, plain base', text: 'The most common and most economical approach.' },
+          { term: 'Color matching across components', text: 'Lid and base printed on different sheets can shift slightly. Spot colors make this far more predictable than process builds.' },
+          { term: 'Full-color lid, plain base', text: 'The most common and most economical approach.' },
           { term: 'Wrapped print on both', text: 'A fully coordinated look, at higher cost.' },
           { term: 'Inside printing', text: 'Available on the base interior and the underside of the lid.' },
         ],
         outro: [
-          'If the lid and base share a solid background colour, specify it as a PMS spot rather than a CMYK build. The reasons are set out on the [printing and finishes](/printing-finishes/) page.',
+          'If the lid and base share a solid background color, specify it as a PMS spot rather than a CMYK build. The reasons are set out on the [printing and finishes](/printing-finishes/) page.',
         ],
       },
       {
@@ -720,7 +723,7 @@ export const boxStyleProducts: Product[] = [
         list: [
           { text: 'Lid and base artwork are separate files on separate die lines.' },
           { text: 'On a shoulder lid, check which part of the base band remains visible and design for it.' },
-          { text: 'Solid colours spanning both components should be spot colours.' },
+          { text: 'Solid colors spanning both components should be spot colors.' },
           { text: 'Allow for the wrap turn-in on rigid two-piece boxes.' },
           { text: 'Print-ready PDF please, with fonts converted to outlines and links at 300 dpi.' },
         ],
@@ -730,7 +733,7 @@ export const boxStyleProducts: Product[] = [
         list: [
           { text: 'Lid fit is checked across the run, not just at the start — board can drift.' },
           { text: 'Loaded samples are lifted by the lid to confirm the base does not drop away.' },
-          { text: 'Colour is compared between lid and base as a matched pair, not individually.' },
+          { text: 'Color is compared between lid and base as a matched pair, not individually.' },
           { text: 'Corner squareness is verified on both components.' },
           { text: 'Insert fit is confirmed with a real vial.' },
         ],
@@ -750,8 +753,8 @@ export const boxStyleProducts: Product[] = [
       { label: 'Construction', value: 'Separate lid and base, friction fit, no hinge or closure mechanism' },
       { label: 'Lid styles', value: 'Full-depth, partial-depth shoulder, telescoping, with optional neck insert' },
       { label: 'Materials', value: 'Rigid chipboard, heavier SBS paperboard, kraft board, corrugated, recyclable paper-based' },
-      { label: 'Inserts', value: 'EVA foam block, moulded tray, partition grid, wrapped board platform' },
-      { label: 'Printing', value: 'CMYK, PMS spot, inside printing; spot colour advised for matched lid and base' },
+      { label: 'Inserts', value: 'EVA foam block, molded tray, partition grid, wrapped board platform' },
+      { label: 'Printing', value: 'CMYK, PMS spot, inside printing; spot color advised for matched lid and base' },
       { label: 'Finishes', value: 'Matte lamination, soft-touch, foil, emboss, deboss, spot UV' },
       { label: 'Typical counts', value: '2 to 20 cavities' },
       { label: 'Delivery format', value: 'Assembled and nested, or flat for folding versions' },
@@ -761,19 +764,19 @@ export const boxStyleProducts: Product[] = [
       {
         q: 'How tight should the lid be?',
         a: [
-          'Tight enough that the lid stays on when the box is lifted by the lid alone, loose enough that removing it does not scuff the print. That is a fraction of a millimetre of clearance, and it is set against the specific board rather than as a universal figure.',
+          'Tight enough that the lid stays on when the box is lifted by the lid alone, loose enough that removing it does not scuff the print. That is a fraction of a millimeter of clearance, and it is set against the specific board rather than as a universal figure.',
         ],
       },
       {
         q: 'Will the lid loosen over time?',
         a: [
-          'On rigid board, very little. On folding board, yes — the fibre relaxes and absorbs moisture. If the box will be opened many times, either specify rigid board or move to a magnetic closure.',
+          'On rigid board, very little. On folding board, yes — the fiber relaxes and absorbs moisture. If the box will be opened many times, either specify rigid board or move to a magnetic closure.',
         ],
       },
       {
-        q: 'Why do lid and base sometimes look like different colours?',
+        q: 'Why do lid and base sometimes look like different colors?',
         a: [
-          'Because they are printed as separate items, potentially on different sheets or runs. Small process variation that is invisible on one component becomes visible when the two sit together. Specifying the colour as a PMS spot largely eliminates it.',
+          'Because they are printed as separate items, potentially on different sheets or runs. Small process variation that is invisible on one component becomes visible when the two sit together. Specifying the color as a PMS spot largely eliminates it.',
         ],
       },
       {
@@ -797,7 +800,7 @@ export const boxStyleProducts: Product[] = [
       {
         q: 'Can I have a window in the lid?',
         a: [
-          'Yes, with a film patch. Bear in mind that on a rigid lid the window is cut through both the greyboard and the wrap, so the edge finish matters and we will show it to you on a sample.',
+          'Yes, with a film patch. Bear in mind that on a rigid lid the window is cut through both the grayboard and the wrap, so the edge finish matters and we will show it to you on a sample.',
         ],
       },
       {
@@ -838,7 +841,7 @@ export const boxStyleProducts: Product[] = [
       {
         path: '/printing-finishes/',
         title: 'Printing and Finishes',
-        why: 'Matching colour across two separately printed components is a print decision, not a design one.',
+        why: 'Matching color across two separately printed components is a print decision, not a design one.',
       },
     ],
     cta: {
@@ -855,7 +858,7 @@ export const boxStyleProducts: Product[] = [
       capacity: '2–20 vials',
       boxStyle: 'Two-piece lid and base',
       materials: ['Rigid chipboard', 'SBS paperboard', 'Kraft board', 'Corrugated board', 'Recyclable paper-based'],
-      inserts: ['EVA foam block', 'Moulded tray', 'Partition grid', 'Wrapped board platform'],
+      inserts: ['EVA foam block', 'Molded tray', 'Partition grid', 'Wrapped board platform'],
       printing: ['CMYK', 'PMS', 'Inside printing'],
       finishes: ['Matte lamination', 'Soft-touch', 'Foil', 'Emboss', 'Deboss', 'Spot UV'],
     },
@@ -876,12 +879,12 @@ export const boxStyleProducts: Product[] = [
     images: [
       {
         file: 'sleeve-tray-peptide-boxes-1.png',
-        alt: 'Black sleeve and tray box partly open showing two vials seated in a clear moulded tray',
+        alt: 'Black sleeve and tray box partly open showing two vials seated in a clear molded tray',
         caption: 'Tray part-drawn, with the vials held in formed pockets.',
       },
       {
         file: 'sleeve-tray-peptide-boxes-2.png',
-        alt: 'Navy printed sleeve slid back from a white tray holding six labelled vials in two rows',
+        alt: 'Navy printed sleeve slid back from a white tray holding six labeled vials in two rows',
         caption: 'Printed sleeve and plain tray — the most economical split.',
       },
       {
@@ -913,7 +916,7 @@ export const boxStyleProducts: Product[] = [
           { term: 'Repeated access', text: 'The drawer opens and closes cleanly many times; there is nothing to wear out except the sleeve friction.' },
         ],
         outro: [
-          'For a ten-vial pack in particular, the drawer keeps the remaining vials organised as the pack is used — the reasoning is on the [10-vial kit boxes](/10-vial-kit-boxes/) page.',
+          'For a ten-vial pack in particular, the drawer keeps the remaining vials organized as the pack is used — the reasoning is on the [10-vial kit boxes](/10-vial-kit-boxes/) page.',
         ],
       },
       {
@@ -928,9 +931,9 @@ export const boxStyleProducts: Product[] = [
       {
         heading: 'Tray options',
         list: [
-          { term: 'Rigid wrapped tray', text: 'Greyboard walls with a paper wrap. The most substantial feel.' },
+          { term: 'Rigid wrapped tray', text: 'Grayboard walls with a paper wrap. The most substantial feel.' },
           { term: 'Folded paperboard tray', text: 'A single die-cut sheet folded into a tray. Ships flat, costs least.' },
-          { term: 'Moulded tray', text: 'A formed plastic tray with pockets, used where vials must be visible or precisely held.' },
+          { term: 'Molded tray', text: 'A formed plastic tray with pockets, used where vials must be visible or precisely held.' },
           { term: 'Corrugated tray', text: 'For heavier loads where protection matters more than appearance.' },
         ],
       },
@@ -961,7 +964,7 @@ export const boxStyleProducts: Product[] = [
         heading: 'Insert options inside the tray',
         list: [
           { term: 'EVA foam', text: 'Cut to the tray footprint; the tray walls hold it in place with no adhesive needed.' },
-          { term: 'Moulded pockets', text: 'Where the tray itself is formed with cavities.' },
+          { term: 'Molded pockets', text: 'Where the tray itself is formed with cavities.' },
           { term: 'Folded partitions', text: 'For higher counts, dropped straight into the tray.' },
           { term: 'Die-cut platform', text: 'For lighter vials in a folded tray.' },
         ],
@@ -973,7 +976,7 @@ export const boxStyleProducts: Product[] = [
         heading: 'Printing',
         list: [
           { term: 'CMYK on the sleeve', text: 'A continuous printed surface with no flaps interrupting it.' },
-          { term: 'PMS spot colour', text: 'Recommended for solid sleeve backgrounds.' },
+          { term: 'PMS spot color', text: 'Recommended for solid sleeve backgrounds.' },
           { term: 'Printed tray', text: 'Optional; a plain or kraft tray is often the better-looking choice.' },
           { term: 'Inside sleeve printing', text: 'Visible only briefly, so rarely worth the cost on this structure.' },
         ],
@@ -987,12 +990,15 @@ export const boxStyleProducts: Product[] = [
           { term: 'Spot UV', text: 'Gloss detail on a matte sleeve.' },
           { term: 'Emboss and deboss', text: 'Shallow effects on a paperboard sleeve; deeper on a rigid tray.' },
         ],
+        outro: [
+          'A foiled sleeve over a wrapped tray is one of the cheaper routes to a premium opening, and the [layered approach to luxury peptide packaging](/luxury-peptide-packaging/) explains how far to take it before the cost stops paying back.',
+        ],
       },
       {
         heading: 'Ordering',
         list: [
           { term: '1. Contents and count', text: 'Sets the tray footprint and depth.' },
-          { term: '2. Tray material', text: 'Rigid, folded, moulded or corrugated — this is the main cost lever.' },
+          { term: '2. Tray material', text: 'Rigid, folded, molded or corrugated — this is the main cost lever.' },
           { term: '3. Sleeve style and finish', text: 'Full sleeve or belly band, plus finishing.' },
           { term: '4. Sample', text: 'Draw action is a physical property; a sample is the only way to judge it.' },
           { term: '5. Production', text: 'Sleeves printed and glued, trays made, inserts fitted, components packed together.' },
@@ -1014,14 +1020,14 @@ export const boxStyleProducts: Product[] = [
           { text: 'Draw force is checked on loaded samples — too tight and the tray tears the sleeve.' },
           { text: 'Trays are checked for square so they do not bind on one corner.' },
           { text: 'Sleeve glue laps are pull-tested.' },
-          { text: 'Colour is monitored against the approved proof.' },
+          { text: 'Color is monitored against the approved proof.' },
           { text: 'Loaded samples are inverted to confirm the tray does not drop out.' },
         ],
       },
       {
         heading: 'Delivery',
         list: [
-          { text: 'Sleeves ship flat; folded trays ship flat; rigid and moulded trays ship formed.' },
+          { text: 'Sleeves ship flat; folded trays ship flat; rigid and molded trays ship formed.' },
           { text: 'Components are supplied together, ready to assemble in one step.' },
           { text: 'Inserts are fitted into trays before dispatch on request.' },
           { text: 'Nationwide delivery across the United States.' },
@@ -1032,9 +1038,9 @@ export const boxStyleProducts: Product[] = [
       { label: 'Product', value: 'Sleeve and tray peptide boxes' },
       { label: 'Construction', value: 'Load-bearing tray inside a printed sleeve; drawer action' },
       { label: 'Sleeve styles', value: 'Full sleeve, belly band, open-ended, closed-end' },
-      { label: 'Tray types', value: 'Rigid wrapped, folded paperboard, moulded, corrugated' },
+      { label: 'Tray types', value: 'Rigid wrapped, folded paperboard, molded, corrugated' },
       { label: 'Materials', value: 'SBS paperboard, rigid chipboard, kraft paperboard, corrugated, recyclable paper-based' },
-      { label: 'Inserts', value: 'EVA foam, moulded pockets, folded partitions, die-cut platform' },
+      { label: 'Inserts', value: 'EVA foam, molded pockets, folded partitions, die-cut platform' },
       { label: 'Features', value: 'Thumb notch, tray stop tab, ribbon pull' },
       { label: 'Printing', value: 'CMYK and PMS on the sleeve; optional printed tray' },
       { label: 'Finishes', value: 'Soft-touch, matte lamination, foil, spot UV, emboss, deboss' },
@@ -1086,7 +1092,7 @@ export const boxStyleProducts: Product[] = [
       {
         q: 'How does it ship to us?',
         a: [
-          'Sleeves and folded trays ship flat; rigid and moulded trays ship formed. Everything arrives together so assembly is a single step.',
+          'Sleeves and folded trays ship flat; rigid and molded trays ship formed. Everything arrives together so assembly is a single step.',
         ],
       },
       {
@@ -1110,7 +1116,7 @@ export const boxStyleProducts: Product[] = [
       },
       {
         path: '/peptide-boxes-blister-tray/',
-        title: 'Peptide Boxes with Blister or Moulded Tray',
+        title: 'Peptide Boxes with Blister or Molded Tray',
         why: 'Covers the formed-tray option that drops straight into this structure.',
       },
       {
@@ -1138,7 +1144,7 @@ export const boxStyleProducts: Product[] = [
       capacity: '1–12 vials',
       boxStyle: 'Sleeve and tray (drawer)',
       materials: ['SBS paperboard', 'Rigid chipboard', 'Kraft paperboard', 'Corrugated board', 'Recyclable paper-based'],
-      inserts: ['EVA foam', 'Moulded pockets', 'Folded partitions', 'Die-cut platform'],
+      inserts: ['EVA foam', 'Molded pockets', 'Folded partitions', 'Die-cut platform'],
       printing: ['CMYK', 'PMS', 'Printed tray'],
       finishes: ['Soft-touch', 'Matte lamination', 'Foil', 'Spot UV', 'Emboss', 'Deboss'],
     },
@@ -1159,7 +1165,7 @@ export const boxStyleProducts: Product[] = [
     images: [
       {
         file: 'flip-top-peptide-boxes-1.png',
-        alt: 'Navy flip top mailer box open flat showing nine labelled vials and a syringe in a white insert',
+        alt: 'Navy flip top mailer box open flat showing nine labeled vials and a syringe in a white insert',
         caption: 'Hinged lid folded back, with the insert holding nine vials and a syringe.',
       },
       {
@@ -1177,7 +1183,7 @@ export const boxStyleProducts: Product[] = [
       {
         heading: 'How the hinge works',
         body: [
-          'On a rigid flip top, the lid and the base share a continuous wrap across the back wall. The wrap acts as the hinge, and the greyboard is scored where it needs to bend. On a folding-board flip top, the hinge is simply a crease in the same sheet.',
+          'On a rigid flip top, the lid and the base share a continuous wrap across the back wall. The wrap acts as the hinge, and the grayboard is scored where it needs to bend. On a folding-board flip top, the hinge is simply a crease in the same sheet.',
           'The rigid version is far more durable. A paper wrap over a scored board survives thousands of cycles; a crease in a single sheet of folding board starts to soften after a few dozen. Which one you need depends entirely on how often the box will be opened.',
         ],
         list: [
@@ -1239,20 +1245,20 @@ export const boxStyleProducts: Product[] = [
         list: [
           { term: 'EVA foam block', text: 'The most common. Cavities milled to the vial, with room for a syringe channel if needed.' },
           { term: 'Die-cut paperboard platform', text: 'Lighter and recyclable; suits mailer-style flip tops.' },
-          { term: 'Moulded tray', text: 'Where vials must be held at a precise height.' },
+          { term: 'Molded tray', text: 'Where vials must be held at a precise height.' },
           { term: 'Foam with a lid pad', text: 'A thin foam layer in the lid that presses lightly on the caps when closed.' },
         ],
         outro: [
-          'A lid pad is worth considering on any flip top that will be posted, because it removes the last few millimetres of vertical movement — the principle is covered on the [peptide boxes with EVA foam insert](/peptide-boxes-eva-foam-insert/) page.',
+          'A lid pad is worth considering on any flip top that will be posted, because it removes the last few millimeters of vertical movement — the principle is covered on the [peptide boxes with EVA foam insert](/peptide-boxes-eva-foam-insert/) page.',
         ],
       },
       {
         heading: 'Printing',
         list: [
-          { term: 'CMYK process', text: 'Full-colour outer wrap and inner lid.' },
-          { term: 'PMS spot colour', text: 'For solid backgrounds, which are common on flip top lids.' },
+          { term: 'CMYK process', text: 'Full-color outer wrap and inner lid.' },
+          { term: 'PMS spot color', text: 'For solid backgrounds, which are common on flip top lids.' },
           { term: 'Inside printing', text: 'The defining opportunity on this structure — a separate printed inner sheet.' },
-          { term: 'One-colour on kraft', text: 'For mailer-style flip tops where cost dominates.' },
+          { term: 'One-color on kraft', text: 'For mailer-style flip tops where cost dominates.' },
         ],
       },
       {
@@ -1295,7 +1301,7 @@ export const boxStyleProducts: Product[] = [
           { text: 'Magnet alignment is checked so the lid closes flush without catching.' },
           { text: 'Wrap alignment along the hinge is inspected — it is the most visible seam on the box.' },
           { text: 'Insert fit is confirmed with a real vial, including any lid pad clearance.' },
-          { text: 'Colour and finish are checked against the approved sample.' },
+          { text: 'Color and finish are checked against the approved sample.' },
         ],
       },
       {
@@ -1314,9 +1320,9 @@ export const boxStyleProducts: Product[] = [
       { label: 'Closure', value: 'Concealed magnet or tuck-in front flap' },
       { label: 'Inner lid', value: 'Printable via a separate inner sheet' },
       { label: 'Materials', value: 'Rigid chipboard with paper wrap, heavier SBS, E-flute corrugated, kraft, recyclable paper-based' },
-      { label: 'Inserts', value: 'EVA foam block, die-cut paperboard platform, moulded tray, optional lid pad' },
+      { label: 'Inserts', value: 'EVA foam block, die-cut paperboard platform, molded tray, optional lid pad' },
       { label: 'Typical counts', value: '1 to 12 vials, with optional syringe or card positions' },
-      { label: 'Printing', value: 'CMYK, PMS spot, inside printing, one-colour' },
+      { label: 'Printing', value: 'CMYK, PMS spot, inside printing, one-color' },
       { label: 'Finishes', value: 'Soft-touch, matte lamination, foil, emboss, deboss, spot UV' },
       { label: 'Contents supplied', value: 'Empty packaging only — no vials, no vial contents' },
     ],
@@ -1342,7 +1348,7 @@ export const boxStyleProducts: Product[] = [
       {
         q: 'Can the inner lid be printed differently from the outside?',
         a: [
-          'Yes — it is a separate printed sheet, so it can carry entirely different artwork, colour and content from the outer wrap.',
+          'Yes — it is a separate printed sheet, so it can carry entirely different artwork, color and content from the outer wrap.',
         ],
       },
       {
@@ -1376,7 +1382,7 @@ export const boxStyleProducts: Product[] = [
         ],
       },
       {
-        q: 'Do you supply the vials?',
+        q: 'Do these boxes come with vials?',
         a: [
           'No. We supply the box, the insert and any labels. The contents are yours.',
         ],
@@ -1391,7 +1397,7 @@ export const boxStyleProducts: Product[] = [
       {
         path: '/rigid-peptide-boxes/',
         title: 'Rigid Peptide Boxes with Magnetic Closure',
-        why: 'The same construction family, explained from the greyboard up.',
+        why: 'The same construction family, explained from the grayboard up.',
       },
       {
         path: '/peptide-boxes-eva-foam-insert/',
@@ -1418,8 +1424,8 @@ export const boxStyleProducts: Product[] = [
       capacity: '1–12 vials',
       boxStyle: 'Flip top hinged lid',
       materials: ['Rigid chipboard', 'SBS paperboard', 'E-flute corrugated', 'Kraft board', 'Recyclable paper-based'],
-      inserts: ['EVA foam block', 'Die-cut paperboard', 'Moulded tray', 'Foam lid pad'],
-      printing: ['CMYK', 'PMS', 'Inside printing', 'One-colour'],
+      inserts: ['EVA foam block', 'Die-cut paperboard', 'Molded tray', 'Foam lid pad'],
+      printing: ['CMYK', 'PMS', 'Inside printing', 'One-color'],
       finishes: ['Soft-touch', 'Matte lamination', 'Foil', 'Emboss', 'Deboss', 'Spot UV'],
     },
   },
@@ -1439,7 +1445,7 @@ export const boxStyleProducts: Product[] = [
     images: [
       {
         file: 'peptide-display-boxes-1.png',
-        alt: 'Counter display box with a printed header holding fifteen labelled peptide vials in tiered rows',
+        alt: 'Counter display box with a printed header holding fifteen labeled peptide vials in tiered rows',
         caption: 'Printed header above a tiered base, with the front row angled forward.',
       },
       {
@@ -1457,7 +1463,7 @@ export const boxStyleProducts: Product[] = [
       {
         heading: 'The header card does the selling',
         body: [
-          'On a counter, the vials themselves are small and low. The header is what a customer sees first, and it is usually the only part of the unit read from more than a metre away.',
+          'On a counter, the vials themselves are small and low. The header is what a customer sees first, and it is usually the only part of the unit read from more than a meter away.',
           'Headers are either die-cut as part of the same board — folding up and locking into the back wall — or supplied as a separate card slotted into a channel. The one-piece version is cheaper and ships flat; the separate card can be replaced for a promotion without remaking the whole unit.',
         ],
         list: [
@@ -1521,23 +1527,23 @@ export const boxStyleProducts: Product[] = [
         list: [
           { term: 'Folded paperboard tiers', text: 'Cut and folded from the same material as the unit; ships flat.' },
           { term: 'Corrugated partition grid', text: 'Individual cells that keep vials apart and upright.' },
-          { term: 'Moulded tray', text: 'For a very consistent presentation where every vial sits identically.' },
+          { term: 'Molded tray', text: 'For a very consistent presentation where every vial sits identically.' },
           { term: 'Die-cut deck', text: 'A single punched sheet supported on folded legs.' },
         ],
       },
       {
         heading: 'Printing',
         list: [
-          { term: 'CMYK process', text: 'Full-colour header and front panel.' },
-          { term: 'PMS spot colour', text: 'Recommended for solid brand colours, which read at distance.' },
-          { term: 'One-colour on kraft', text: 'For a deliberately plain, natural counter unit.' },
+          { term: 'CMYK process', text: 'Full-color header and front panel.' },
+          { term: 'PMS spot color', text: 'Recommended for solid brand colors, which read at distance.' },
+          { term: 'One-color on kraft', text: 'For a deliberately plain, natural counter unit.' },
           { term: 'Double-sided header printing', text: 'For island and free-standing placements.' },
         ],
       },
       {
         heading: 'Finishing',
         list: [
-          { term: 'Gloss lamination', text: 'Unusually, the right default here — a display unit needs colour impact at distance.' },
+          { term: 'Gloss lamination', text: 'Unusually, the right default here — a display unit needs color impact at distance.' },
           { term: 'Matte lamination', text: 'For units in a clinical setting where gloss reads as too commercial.' },
           { term: 'Spot UV', text: 'A highlight on the header logo.' },
           { term: 'Foil stamping', text: 'Effective on premium counter units, though it adds cost to a consumable item.' },
@@ -1560,7 +1566,7 @@ export const boxStyleProducts: Product[] = [
       {
         heading: 'Artwork guidance',
         list: [
-          { text: 'Design the header to be read at two metres, not at arm\'s length.' },
+          { text: 'Design the header to be read at two meters, not at arm\'s length.' },
           { text: 'Keep the header artwork clear of the fold and lock tabs at its base.' },
           { text: 'Remember the front row of vials will cover part of the front panel — keep copy above or below it.' },
           { text: 'On corrugated, avoid fine reversed type; the flute structure shows through on small text.' },
@@ -1593,8 +1599,8 @@ export const boxStyleProducts: Product[] = [
       { label: 'Tiering', value: 'Single, two or three stepped tiers with optional angled front wall' },
       { label: 'Typical capacity', value: '6 to 20 vials depending on tier count and vial size' },
       { label: 'Materials', value: 'E-flute and B-flute corrugated, heavier SBS paperboard, rigid chipboard, recyclable paper-based' },
-      { label: 'Inserts', value: 'Folded paperboard tiers, corrugated partition grid, moulded tray, die-cut deck' },
-      { label: 'Printing', value: 'CMYK, PMS spot, one-colour, double-sided header printing' },
+      { label: 'Inserts', value: 'Folded paperboard tiers, corrugated partition grid, molded tray, die-cut deck' },
+      { label: 'Printing', value: 'CMYK, PMS spot, one-color, double-sided header printing' },
       { label: 'Finishes', value: 'Gloss or matte lamination, spot UV, foil, aqueous coating' },
       { label: 'Delivery format', value: 'Flat-packed for site assembly, or pre-assembled' },
       { label: 'Contents supplied', value: 'Empty packaging only — no vials, no vial contents' },
@@ -1685,7 +1691,7 @@ export const boxStyleProducts: Product[] = [
     ],
     cta: {
       heading: 'Stand one on a counter first',
-      body: 'Display units are judged from two metres away and after half the stock is gone. Ask for a loaded sample and look at it in the room it will actually live in.',
+      body: 'Display units are judged from two meters away and after half the stock is gone. Ask for a loaded sample and look at it in the room it will actually live in.',
       button: 'Request a display unit sample',
     },
     seo: {
@@ -1697,8 +1703,8 @@ export const boxStyleProducts: Product[] = [
       capacity: '6–20 vials',
       boxStyle: 'Counter display unit',
       materials: ['E-flute corrugated', 'B-flute corrugated', 'SBS paperboard', 'Rigid chipboard', 'Recyclable paper-based'],
-      inserts: ['Folded paperboard tiers', 'Corrugated partition grid', 'Moulded tray', 'Die-cut deck'],
-      printing: ['CMYK', 'PMS', 'One-colour', 'Double-sided header'],
+      inserts: ['Folded paperboard tiers', 'Corrugated partition grid', 'Molded tray', 'Die-cut deck'],
+      printing: ['CMYK', 'PMS', 'One-color', 'Double-sided header'],
       finishes: ['Gloss lamination', 'Matte lamination', 'Spot UV', 'Foil', 'Aqueous'],
     },
   },
@@ -1718,13 +1724,13 @@ export const boxStyleProducts: Product[] = [
     images: [
       {
         file: 'luxury-peptide-packaging-1.png',
-        alt: 'Deep navy rigid box open to show a single vial in a white moulded cavity beside a small cream carton',
-        caption: 'Restraint as a strategy — one vial, deep colour, no ornament.',
+        alt: 'Deep navy rigid box open to show a single vial in a white molded cavity beside a small cream carton',
+        caption: 'Restraint as a strategy — one vial, deep color, no ornament.',
       },
       {
         file: 'luxury-peptide-packaging-2.png',
         alt: 'Blue magnetic presentation box holding six blue-capped vials in a row, shown with its printed sleeve',
-        caption: 'Coordinated sleeve and rigid box in a single brand colour.',
+        caption: 'Coordinated sleeve and rigid box in a single brand color.',
       },
       {
         file: 'luxury-peptide-packaging-3.png',
@@ -1764,10 +1770,10 @@ export const boxStyleProducts: Product[] = [
         heading: 'Surface choices and how they feel',
         list: [
           { term: 'Soft-touch coating', text: 'A velvet, slightly rubbery surface. The most immediately noticeable upgrade and the one customers comment on.' },
-          { term: 'Uncoated fine paper', text: 'A natural, absorbent surface with a warmer feel. Colours print softer, which suits restrained palettes.' },
+          { term: 'Uncoated fine paper', text: 'A natural, absorbent surface with a warmer feel. Colors print softer, which suits restrained palettes.' },
           { term: 'Textured wrap', text: 'Linen, felt-marked and laid finishes. Adds visual depth without any printing.' },
           { term: 'Matte lamination', text: 'The reliable default. Clean, fingerprint-resistant, and a good base for spot UV.' },
-          { term: 'Metallised board', text: 'A reflective substrate printed over. Striking, but easy to overuse.' },
+          { term: 'Metallized board', text: 'A reflective substrate printed over. Striking, but easy to overuse.' },
         ],
       },
       {
@@ -1792,7 +1798,7 @@ export const boxStyleProducts: Product[] = [
           'The exterior sells the product once. The interior is what the customer experiences, and it is usually the cheaper half of the build.',
         ],
         list: [
-          { term: 'Coloured foam', text: 'Black foam against a light wrap, or a foam colour matched to the brand.' },
+          { term: 'Colored foam', text: 'Black foam against a light wrap, or a foam color matched to the brand.' },
           { term: 'Wrapped board platform', text: 'The insert finished in the same paper as the box, so the interior is fully coordinated.' },
           { term: 'Printed inner lid', text: 'A separate printed sheet on the inside of the lid.' },
           { term: 'Ribbon pull', text: 'A fabric tab that lifts a tray, adding a deliberate action to the opening.' },
@@ -1809,6 +1815,31 @@ export const boxStyleProducts: Product[] = [
         ],
       },
       {
+        heading: 'Custom peptide packaging boxes for a premium line',
+        body: [
+          'Few brands put every product in a rigid box, and few should. The usual pattern is one hero kit in a full premium build, with the rest of the range in custom peptide packaging boxes that borrow its wrap color, foil and typography at a far lower cost per unit.',
+          'The table compares the three tiers we build most often, so you can decide where the premium spend goes before any artwork is drawn.',
+        ],
+        table: {
+          caption: 'Premium tiers compared',
+          head: ['Build', 'Typical use', 'Where the premium feel comes from', 'Relative cost'],
+          rows: [
+            ['Printed folding carton with foil', 'Everyday single-vial products', 'A matte coat and one foil element', 'Lowest'],
+            ['Sleeve and tray', 'Mid-range kits and launch editions', 'The slide-out opening and a wrapped tray', 'Middle'],
+            ['Rigid magnetic box', 'Hero kits and gift sets', 'Board weight, a fitted interior and the magnetic close', 'Highest'],
+          ],
+        },
+        steps: [
+          'Choose the one product that earns the full rigid build.',
+          'Fix a single wrap color and a single foil color for the whole line.',
+          'Carry the same foil, type and layout grid onto the folding cartons.',
+          'Approve a physical sample of each tier side by side before production.',
+        ],
+        outro: [
+          'For the everyday tier, the [printed tuck end peptide box](/tuck-end-peptide-boxes/) is the usual starting point. It takes foil and matte lamination well and keeps the unit cost low, so the range still looks like one family on the shelf.',
+        ],
+      },
+      {
         heading: 'What drives the cost',
         list: [
           { term: 'Structure and board thickness', text: 'The largest fixed cost, and the hardest to reduce later.' },
@@ -1822,7 +1853,7 @@ export const boxStyleProducts: Product[] = [
         heading: 'Materials',
         list: [
           { term: 'Rigid chipboard', text: 'The structural core for essentially all premium builds.' },
-          { term: 'Specialty wrap papers', text: 'Uncoated, textured, coloured-through and metallised stocks.' },
+          { term: 'Specialty wrap papers', text: 'Uncoated, textured, colored-through and metallized stocks.' },
           { term: 'Printed art paper', text: 'The versatile default wrap; takes any finishing.' },
           { term: 'Kraft and recycled boards', text: 'A restrained, materially honest premium look with lower environmental impact.' },
           { term: 'Recyclable paper-based construction', text: 'Possible with uncoated wraps and paperboard inserts, though foil and magnets have to be considered.' },
@@ -1847,7 +1878,7 @@ export const boxStyleProducts: Product[] = [
           { text: 'Foil, emboss and deboss elements must be supplied as separate 100% black vector layers, not as visual effects.' },
           { text: 'Keep foil detail above the minimum stroke width we specify — fine foil lines fill in or break up.' },
           { text: 'Design the interior artwork at the same time as the exterior, not afterwards.' },
-          { text: 'Solid background colours should be spot colours, not CMYK builds.' },
+          { text: 'Solid background colors should be spot colors, not CMYK builds.' },
           { text: 'Print-ready PDF including the wrap turn-in, fonts outlined, images at 300 dpi.' },
         ],
       },
@@ -1867,6 +1898,7 @@ export const boxStyleProducts: Product[] = [
           { text: 'Premium boxes ship assembled and individually protected — soft-touch and foil scuff easily.' },
           { text: 'Interleaving is used between boxes rather than direct contact.' },
           { text: 'Outer cases are specified with more clearance than for standard cartons.' },
+          { text: 'If you mail kits to end customers, send each one inside [peptide shipping boxes sized to the load](/peptide-shipping-boxes/), never as a bare premium box.' },
           { text: 'Nationwide delivery across the United States.' },
         ],
       },
@@ -1874,9 +1906,9 @@ export const boxStyleProducts: Product[] = [
     specs: [
       { label: 'Product', value: 'Luxury peptide packaging (premium build specification)' },
       { label: 'Structures', value: 'Rigid magnetic, rigid sleeve and tray, book-style hinged, two-piece with shoulder lid' },
-      { label: 'Wrap surfaces', value: 'Soft-touch, uncoated fine paper, textured stock, printed art paper, metallised board' },
+      { label: 'Wrap surfaces', value: 'Soft-touch, uncoated fine paper, textured stock, printed art paper, metallized board' },
       { label: 'Decoration', value: 'Hot foil, blind deboss, combination foil and deboss, spot UV, emboss' },
-      { label: 'Interior options', value: 'Coloured foam, wrapped board platform, printed inner lid, ribbon pull' },
+      { label: 'Interior options', value: 'Colored foam, wrapped board platform, printed inner lid, ribbon pull' },
       { label: 'Materials', value: 'Rigid chipboard core, specialty wrap papers, kraft and recycled boards' },
       { label: 'Cost drivers', value: 'Structure, number of decorative passes, tooling, insert complexity, quantity' },
       { label: 'Sample policy', value: 'Physical sample required before production on all premium builds' },
@@ -1917,7 +1949,7 @@ export const boxStyleProducts: Product[] = [
       {
         q: 'How many decorative effects should one box have?',
         a: [
-          'One, usually two at most. Three or more on a single panel compete with each other. If everything is emphasised, nothing is.',
+          'One, usually two at most. Three or more on a single panel compete with each other. If everything is emphasized, nothing is.',
         ],
       },
       {
@@ -1936,6 +1968,18 @@ export const boxStyleProducts: Product[] = [
         q: 'How should premium boxes be shipped to end customers?',
         a: [
           'Inside an outer carton, always. Soft-touch and foil surfaces mark easily, and a premium box arriving scuffed is worse than a plain box arriving clean.',
+        ],
+      },
+      {
+        q: 'Can a brand mix luxury boxes and standard cartons in one range?',
+        a: [
+          'Yes, and most do. A rigid box for the hero kit and printed cartons for single vials works well when both share the same wrap color, foil color and type. Customers read the range as one family, and the premium spend goes where it is seen most.',
+        ],
+      },
+      {
+        q: 'Which premium finish photographs best for online listings?',
+        a: [
+          'Matte and soft-touch surfaces photograph cleanly because they do not throw glare back at the camera. Foil and spot UV look strong in the hand but can flare under studio lights and need angled lighting. If most of your sales come through product photos, weigh that before adding a second shiny effect.',
         ],
       },
       {
@@ -1981,7 +2025,7 @@ export const boxStyleProducts: Product[] = [
       capacity: '1–12 vials',
       boxStyle: 'Premium rigid builds',
       materials: ['Rigid chipboard', 'Specialty wrap papers', 'Printed art paper', 'Kraft and recycled boards'],
-      inserts: ['Coloured EVA foam', 'Wrapped board platform', 'Moulded tray', 'Ribbon pull tray'],
+      inserts: ['Colored EVA foam', 'Wrapped board platform', 'Molded tray', 'Ribbon pull tray'],
       printing: ['CMYK', 'PMS', 'Inside printing'],
       finishes: ['Soft-touch', 'Hot foil', 'Blind deboss', 'Combination foil and deboss', 'Spot UV', 'Emboss'],
     },
@@ -2002,7 +2046,7 @@ export const boxStyleProducts: Product[] = [
     images: [
       {
         file: 'window-peptide-boxes-1.png',
-        alt: 'Navy window carton showing eight labelled peptide vials through a large clear film panel',
+        alt: 'Navy window carton showing eight labeled peptide vials through a large clear film panel',
         caption: 'Large front window with the vials held in a white tray behind it.',
       },
       {
@@ -2012,7 +2056,7 @@ export const boxStyleProducts: Product[] = [
       },
       {
         file: 'window-peptide-boxes-3.png',
-        alt: 'Cream window carton showing four labelled vials behind clear film with printed text below the opening',
+        alt: 'Cream window carton showing four labeled vials behind clear film with printed text below the opening',
         caption: 'Window above, information block below — the layout that reads best.',
       },
     ],
@@ -2027,7 +2071,7 @@ export const boxStyleProducts: Product[] = [
           { term: 'Film patch', text: 'Applied inside the panel; the glue line sits behind the printed border around the opening.' },
           { term: 'Open die-cut', text: 'No film at all. Cheaper and fully recyclable, but leaves the contents exposed to dust.' },
           { term: 'Film thickness', text: 'Heavier films stay flatter across large openings; thin films can ripple.' },
-          { term: 'Border allowance', text: 'A printed border of a few millimetres around the opening hides the glue line.' },
+          { term: 'Border allowance', text: 'A printed border of a few millimeters around the opening hides the glue line.' },
         ],
       },
       {
@@ -2037,7 +2081,7 @@ export const boxStyleProducts: Product[] = [
         ],
         list: [
           { term: 'Away from corners', text: 'Corners carry the load in a drop. A window that reaches a corner removes the board doing that work.' },
-          { term: 'Centred on the panel', text: 'Leaves a continuous frame of board around the opening, which acts as a structural ring.' },
+          { term: 'Centered on the panel', text: 'Leaves a continuous frame of board around the opening, which acts as a structural ring.' },
           { term: 'Not on the load-bearing face', text: 'On a box stacked upright, keep the window off the top and bottom panels.' },
           { term: 'Sized to the contents', text: 'A window slightly smaller than the vial row looks deliberate; one slightly larger looks like a mistake.' },
         ],
@@ -2048,13 +2092,13 @@ export const boxStyleProducts: Product[] = [
           'A window only works if what is behind it is worth seeing, which is why insert choice is part of the window decision.',
         ],
         list: [
-          { term: 'Moulded tray', text: 'Holds every vial at the same height and angle. The best partner for a window.' },
+          { term: 'Molded tray', text: 'Holds every vial at the same height and angle. The best partner for a window.' },
           { term: 'Foam with a flush surface', text: 'A clean, dark background that makes vial labels stand out.' },
           { term: 'Die-cut platform', text: 'Adequate, though vial heights can vary slightly, which shows through a window.' },
           { term: 'No insert', text: 'Never, on a window box. A vial leaning against the film is immediately visible.' },
         ],
         outro: [
-          'Where every vial has to sit at exactly the same height behind the film, a formed tray is the reliable answer — see [peptide boxes with blister or moulded tray](/peptide-boxes-blister-tray/).',
+          'Where every vial has to sit at exactly the same height behind the film, a formed tray is the reliable answer — see [peptide boxes with blister or molded tray](/peptide-boxes-blister-tray/).',
         ],
       },
       {
@@ -2071,7 +2115,7 @@ export const boxStyleProducts: Product[] = [
         heading: 'Materials and structures',
         list: [
           { term: 'SBS paperboard carton', text: 'The usual host for a window; clean white board frames the opening well.' },
-          { term: 'Rigid box lid', text: 'A window cut through greyboard and wrap. The edge finish matters and is checked on sample.' },
+          { term: 'Rigid box lid', text: 'A window cut through grayboard and wrap. The edge finish matters and is checked on sample.' },
           { term: 'Sleeve', text: 'A window in the sleeve of a sleeve-and-tray box, showing the tray behind it.' },
           { term: 'E-flute corrugated', text: 'Possible, though the cut edge shows the flute structure.' },
           { term: 'Kraft board', text: 'A strong contrast between brown board and a clear window.' },
@@ -2083,8 +2127,8 @@ export const boxStyleProducts: Product[] = [
       {
         heading: 'Printing around a window',
         list: [
-          { term: 'CMYK process', text: 'Full-colour artwork on the remaining panel area.' },
-          { term: 'PMS spot colour', text: 'A solid border colour around the opening keeps the window edge crisp.' },
+          { term: 'CMYK process', text: 'Full-color artwork on the remaining panel area.' },
+          { term: 'PMS spot color', text: 'A solid border color around the opening keeps the window edge crisp.' },
           { term: 'Print-to-die registration', text: 'The critical variable on window work — the printed border must align with the cut.' },
           { term: 'Inside printing', text: 'Visible through the window on the opposite inner panel; occasionally used as a backdrop.' },
         ],
@@ -2147,7 +2191,7 @@ export const boxStyleProducts: Product[] = [
       { label: 'Window types', value: 'Rectangular, rounded rectangle, shaped, full-panel, side window, open die-cut' },
       { label: 'Film options', value: 'Standard clear PET, anti-scratch film, or no film (open die-cut)' },
       { label: 'Host structures', value: 'Tuck end carton, rigid lid, sleeve, two-piece, E-flute corrugated' },
-      { label: 'Recommended inserts', value: 'Moulded tray or flush foam, so contents sit at a consistent height' },
+      { label: 'Recommended inserts', value: 'Molded tray or flush foam, so contents sit at a consistent height' },
       { label: 'Placement rules', value: 'Kept clear of corners and load-bearing faces' },
       { label: 'Printing', value: 'CMYK, PMS spot border, inside printing' },
       { label: 'Finishes', value: 'Matte or gloss lamination, spot UV frame, foil border, aqueous coating' },
@@ -2158,7 +2202,7 @@ export const boxStyleProducts: Product[] = [
       {
         q: 'Does a window weaken the box?',
         a: [
-          'Yes, unavoidably — you have removed board from a panel. How much it matters depends on placement. A centred window with a continuous board frame around it has little practical effect; a window reaching into a corner has a large one.',
+          'Yes, unavoidably — you have removed board from a panel. How much it matters depends on placement. A centered window with a continuous board frame around it has little practical effect; a window reaching into a corner has a large one.',
         ],
       },
       {
@@ -2170,7 +2214,7 @@ export const boxStyleProducts: Product[] = [
       {
         q: 'Can I have a window on a rigid box?',
         a: [
-          'Yes. The opening is cut through both the greyboard and the wrap, and the cut edge is visible, so we always show it on a sample first.',
+          'Yes. The opening is cut through both the grayboard and the wrap, and the cut edge is visible, so we always show it on a sample first.',
         ],
       },
       {
@@ -2182,7 +2226,7 @@ export const boxStyleProducts: Product[] = [
       {
         q: 'Why does the printed border around my window look uneven?',
         a: [
-          'Because print and die-cutting are separate operations with their own tolerances. A border of at least 3 mm absorbs normal variation; a 1 mm border makes every fraction of a millimetre visible.',
+          'Because print and die-cutting are separate operations with their own tolerances. A border of at least 3 mm absorbs normal variation; a 1 mm border makes every fraction of a millimeter visible.',
         ],
       },
       {
@@ -2200,7 +2244,7 @@ export const boxStyleProducts: Product[] = [
       {
         q: 'Do I need a special insert for a window box?',
         a: [
-          'You need one that holds every vial at the same height and angle, because inconsistency is immediately visible through the opening. A moulded tray or a flush foam surface both do this; a loose vial does not.',
+          'You need one that holds every vial at the same height and angle, because inconsistency is immediately visible through the opening. A molded tray or a flush foam surface both do this; a loose vial does not.',
         ],
       },
       {
@@ -2224,7 +2268,7 @@ export const boxStyleProducts: Product[] = [
       },
       {
         path: '/peptide-boxes-blister-tray/',
-        title: 'Peptide Boxes with Blister or Moulded Tray',
+        title: 'Peptide Boxes with Blister or Molded Tray',
         why: 'A formed tray is what makes a row of vials look right behind film.',
       },
       {
@@ -2252,7 +2296,7 @@ export const boxStyleProducts: Product[] = [
       capacity: '1–12 vials',
       boxStyle: 'Window carton, window sleeve, window rigid lid',
       materials: ['SBS paperboard', 'Rigid chipboard', 'E-flute corrugated', 'Kraft board'],
-      inserts: ['Moulded tray', 'Flush EVA foam', 'Die-cut platform'],
+      inserts: ['Molded tray', 'Flush EVA foam', 'Die-cut platform'],
       printing: ['CMYK', 'PMS', 'Inside printing'],
       finishes: ['Matte lamination', 'Gloss lamination', 'Spot UV', 'Foil border', 'Aqueous'],
     },

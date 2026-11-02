@@ -36,6 +36,10 @@ export interface Section {
   body?: string[];
   /** Bulleted detail. Each item may use the inline link syntax. */
   list?: Array<{ term?: string; text: string }>;
+  /** Optional numbered steps, rendered as an ordered list after the bullets. */
+  steps?: string[];
+  /** Optional comparison table (plain text cells), rendered before the outro. */
+  table?: { caption: string; head: string[]; rows: string[][] };
   /** Optional closing paragraph rendered under the list. */
   outro?: string[];
 }

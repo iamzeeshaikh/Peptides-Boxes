@@ -6,7 +6,7 @@ summary: 'Between 2ml and 10ml a vial roughly triples in filled mass. That singl
 published: '2026-01-21'
 updated: '2026-06-02'
 heroImage: '5ml-peptide-vial-boxes-1.png'
-heroAlt: 'Teal and white 5ml vial carton standing beside a labelled 5ml peptide vial'
+heroAlt: 'Teal and white 5ml vial carton standing beside a labeled 5ml peptide vial'
 topic: 'Specification'
 cta:
   heading: 'Fill volume still moving?'
@@ -33,7 +33,7 @@ Four vial sizes cover the large majority of peptide packaging work. They look li
 
 ## The one number that explains everything
 
-Between a 2ml vial and a 10ml vial, the filled mass roughly triples and the height increases by around fifteen millimetres. Almost every difference below follows from those two changes.
+Between a 2ml vial and a 10ml vial, the filled mass roughly triples and the height increases by around fifteen millimeters. Almost every difference below follows from those two changes.
 
 A light object needs to be located. A heavy object needs to be restrained and cushioned. Somewhere between the two, the packaging problem changes character.
 
@@ -41,7 +41,7 @@ A light object needs to be located. A heavy object needs to be restrained and cu
 
 A 2ml vial is short, light and top-heavy, because the closure carries a disproportionate share of its mass. It tips more readily than a taller vial, and it does not weigh enough to seat itself firmly in a cavity.
 
-The consequence is that precision matters more than strength. A cavity cut two millimetres too wide lets the vial rock, and rocking is what chips glass and scuffs labels. A cavity cut a millimetre too tight forces the packer to press the vial home, which risks the crimp seal.
+The consequence is that precision matters more than strength. A cavity cut two millimeters too wide lets the vial rock, and rocking is what chips glass and scuffs labels. A cavity cut a millimeter too tight forces the packer to press the vial home, which risks the crimp seal.
 
 Practically, this means:
 
@@ -94,7 +94,7 @@ Some decisions are cheap to change and some are not. In rough order of how expen
 
 ## Where sizes can share
 
-Artwork, colour, typography and finishing translate across sizes easily, and building a range that looks coherent is straightforward. What does not translate is the die line — proportions change, and a carton for a 10ml vial is not a scaled 5ml carton.
+Artwork, color, typography and finishing translate across sizes easily, and building a range that looks coherent is straightforward. What does not translate is the die line — proportions change, and a carton for a 10ml vial is not a scaled 5ml carton.
 
 If you are planning a family of sizes, tell us at the start. There are often ways to share a case footprint or a tray dimension across two products, and that saving is only available if it is designed in from the beginning.
 

@@ -1,72 +1,79 @@
 ---
 /**
- * Step-by-step packaging configurator.
+ * "Design Your Custom ..." step-by-step order form. Option cards that name a
+ * product carry a real product photo from the site's own library.
  *
  * Every selection is written into the `details` field of a standard short
  * quote submission, so it reuses `/api/quote/`, the shared client script in
  * `src/scripts/quote-form.ts`, and the same validation as every other form —
  * no new endpoint and no new server rules.
  */
+import { Image } from 'astro:assets';
 import { HONEYPOT_FIELD, TIMESTAMP_FIELD, ALLOWED_UPLOAD_EXTENSIONS } from '../lib/quote-schema';
+import { productImage } from '../lib/images';
 
 export interface Props {
-  /** Product or category the visitor is configuring. */
+  /** Product or category the visitor is ordering. */
   productName: string;
   id?: string;
+  /** Photo shown beside the heading, normally the page's own product photo. */
+  image?: { file: string; alt: string };
   heading?: string;
   intro?: string;
 }
 
+const displayName = Astro.props.productName.replace(/^Custom\s+/i, '');
 const {
   productName,
-  id = 'configurator',
-  heading = `Configure your ${productName.toLowerCase()}`,
-  intro = 'Choose your specification below to see an indicative price range, then send it to our team for a firm quote within one business day.',
+  id = 'design-your-order',
+  heading = `Design Your Custom ${displayName}`,
+  intro = 'Pick your options one step at a time to see a starting price per unit, then send the specification to our team for a custom quote within one business day.',
+  image,
 } = Astro.props;
 
 const accept = ALLOWED_UPLOAD_EXTENSIONS.join(',');
 
 /** price is the indicative per-unit adjustment in USD. */
 const vialSizes = [
-  { id: '2ml', label: '2 ml vial', hint: 'Compact carton' },
-  { id: '3ml', label: '3 ml vial', hint: 'Standard reconstitution' },
-  { id: '5ml', label: '5 ml vial', hint: 'Most requested' },
-  { id: '10ml', label: '10 ml vial', hint: 'Larger fill' },
-  { id: 'mixed', label: 'Mixed sizes', hint: 'One carton, several vials' },
-  { id: 'custom', label: 'Custom size', hint: 'Enter dimensions below' },
+  { img: '2ml-peptide-vial-boxes-2.png', id: '2ml', label: '2 ml vial', hint: 'Compact carton' },
+  { img: '3ml-peptide-vial-boxes-3.png', id: '3ml', label: '3 ml vial', hint: 'Standard reconstitution' },
+  { img: '5ml-peptide-vial-boxes-1.png', id: '5ml', label: '5 ml vial', hint: 'Most requested' },
+  { img: '10ml-peptide-vial-boxes-1.png', id: '10ml', label: '10 ml vial', hint: 'Larger fill' },
+  { img: '2-vial-kit-boxes-2.png', id: 'mixed', label: 'Mixed sizes', hint: 'One carton, several vials' },
+  { img: 'tuck-end-peptide-boxes-1.png', id: 'custom', label: 'Custom size', hint: 'Enter dimensions below' },
 ];
 
 const kitCounts = [
-  { id: '1', label: 'Single vial', hint: '1 vial per box', price: 0 },
-  { id: '2', label: '2-vial kit', hint: '2 vials per box', price: 0.16 },
-  { id: '4', label: '4-vial kit', hint: '4 vials per box', price: 0.34 },
-  { id: '6', label: '6-vial kit', hint: '6 vials per box', price: 0.5 },
-  { id: '10', label: '10-vial kit', hint: '10 vials per box', price: 0.86 },
-  { id: 'custom-count', label: 'Other count', hint: 'Tell us below', price: 0.3 },
+  { img: 'peptide-boxes-cardboard-insert-1.png', id: '1', label: 'Single vial', hint: '1 vial per box', price: 0 },
+  { img: '2-vial-kit-boxes-1.png', id: '2', label: '2-vial kit', hint: '2 vials per box', price: 0.16 },
+  { img: '4-vial-kit-boxes-2.png', id: '4', label: '4-vial kit', hint: '4 vials per box', price: 0.34 },
+  { img: '6-vial-kit-boxes-1.png', id: '6', label: '6-vial kit', hint: '6 vials per box', price: 0.5 },
+  { img: '10-vial-kit-boxes-1.png', id: '10', label: '10-vial kit', hint: '10 vials per box', price: 0.86 },
+  { img: 'two-piece-peptide-boxes-3.png', id: 'custom-count', label: 'Other count', hint: 'Tell us below', price: 0.3 },
 ];
 
 const materials = [
-  { id: 'sbs', label: 'SBS paperboard', hint: '18–24pt, bright white', price: 0.52 },
-  { id: 'kraft', label: 'Kraft paperboard', hint: 'Natural, uncoated', price: 0.46 },
-  { id: 'rigid', label: 'Rigid chipboard', hint: 'Premium, wrapped', price: 1.35 },
-  { id: 'corrugated', label: 'Corrugated board', hint: 'E-flute, protective', price: 0.68 },
-  { id: 'recyclable', label: 'Recyclable paper only', hint: 'Plastic-free build', price: 0.6 },
+  { img: 'tuck-end-peptide-boxes-3.png', id: 'sbs', label: 'SBS paperboard', hint: '18–24pt, bright white', price: 0.52 },
+  { img: 'peptide-boxes-cardboard-insert-3.png', id: 'kraft', label: 'Kraft paperboard', hint: 'Natural, uncoated', price: 0.46 },
+  { img: 'rigid-peptide-boxes-2.png', id: 'rigid', label: 'Rigid chipboard', hint: 'Premium, wrapped', price: 1.35 },
+  { img: 'peptide-shipping-boxes-1.png', id: 'corrugated', label: 'Corrugated board', hint: 'E-flute, protective', price: 0.68 },
+  { img: '10-vial-kit-boxes-1.png', id: 'recyclable', label: 'Recyclable paper only', hint: 'Plastic-free build', price: 0.6 },
 ];
 
 const inserts = [
-  { id: 'eva', label: 'EVA foam', hint: 'Die-cut vial wells', price: 0.42 },
-  { id: 'diecut', label: 'Die-cut paperboard', hint: 'Folded vial cradle', price: 0.18 },
-  { id: 'partitions', label: 'Folded partitions', hint: 'Separates vials', price: 0.14 },
-  { id: 'tray', label: 'Moulded or blister tray', hint: 'Fitted plastic tray', price: 0.38 },
-  { id: 'pulp', label: 'Moulded pulp', hint: 'Fibre-based cradle', price: 0.34 },
-  { id: 'none', label: 'No insert', hint: 'Carton only', price: 0 },
+  { img: 'peptide-boxes-eva-foam-insert-1.png', id: 'eva', label: 'EVA foam', hint: 'Die-cut vial wells', price: 0.42 },
+  { img: 'peptide-boxes-cardboard-insert-2.png', id: 'diecut', label: 'Die-cut paperboard', hint: 'Folded vial cradle', price: 0.18 },
+  { img: '2-vial-kit-boxes-3.png', id: 'partitions', label: 'Folded partitions', hint: 'Separates vials', price: 0.14 },
+  { img: 'peptide-boxes-blister-tray-1.png', id: 'tray', label: 'Molded or blister tray', hint: 'Fitted plastic tray', price: 0.38 },
+  { img: '', id: 'pulp', label: 'Molded pulp', hint: 'Fiber-based cradle', price: 0.34 },
+  { img: '', id: 'none', label: 'No insert', hint: 'Carton only', price: 0 },
 ];
 
 const printing = [
   { id: 'unprinted', label: 'Unprinted', hint: 'Plain stock', price: -0.08 },
-  { id: 'one-colour', label: '1 colour', hint: 'Single ink', price: 0.06 },
-  { id: 'cmyk', label: 'Full colour CMYK', hint: 'Four-colour process', price: 0.14 },
-  { id: 'pms', label: 'PMS match', hint: 'Pantone brand colours', price: 0.2 },
+  { id: 'one-color', label: '1 color', hint: 'Single ink', price: 0.06 },
+  { id: 'cmyk', label: 'Full color CMYK', hint: 'Four-color process', price: 0.14 },
+  { id: 'pms', label: 'PMS match', hint: 'Pantone brand colors', price: 0.2 },
   { id: 'inside', label: 'Inside printing', hint: 'Printed interior', price: 0.12 },
   { id: 'both', label: 'Both sides', hint: 'Inside and out', price: 0.22 },
 ];
@@ -90,14 +97,31 @@ const addOns = [
 ];
 
 const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
+
+/** Small photo for an option card; options without one get an empty frame. */
+const thumb = (file?: string) => (file ? productImage(file) : null);
+const headImage = image ? productImage(image.file) : null;
 ---
 
 <section class="cfg" id={id} aria-labelledby={`${id}-heading`}>
   <div class="wrap">
-    <div class="cfg__head">
-      <p class="eyebrow">Interactive configurator</p>
-      <h2 id={`${id}-heading`}>{heading}</h2>
-      <p class="lead">{intro}</p>
+    <div class={headImage ? 'cfg__head cfg__head--media' : 'cfg__head'}>
+      <div>
+        <p class="eyebrow">Build your order</p>
+        <h2 id={`${id}-heading`}>{heading}</h2>
+        <p class="lead">{intro}</p>
+      </div>
+      {headImage && (
+        <Image
+          src={headImage}
+          alt={image!.alt}
+          widths={[240, 360, 480]}
+          sizes="(min-width: 900px) 240px, 60vw"
+          format="webp"
+          loading="lazy"
+          class="cfg__head-img"
+        />
+      )}
     </div>
 
     <form
@@ -115,7 +139,12 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
           <legend><span class="cfg__num">1</span> Vial size</legend>
           <div class="cfg__options">
             {vialSizes.map((option) => (
-              <button type="button" class="cfg__option" data-value={option.id} data-label={option.label} aria-pressed="false">
+              <button type="button" class="cfg__option cfg__option--photo" data-value={option.id} data-label={option.label} aria-pressed="false">
+                {thumb(option.img) ? (
+                  <Image src={thumb(option.img)!} alt="" width={160} height={120} format="webp" loading="lazy" class="cfg__thumb" />
+                ) : (
+                  <span class="cfg__thumb cfg__thumb--empty" aria-hidden="true"></span>
+                )}
                 <span class="cfg__option-label">{option.label}</span>
                 <span class="cfg__option-hint">{option.hint}</span>
               </button>
@@ -131,7 +160,12 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
           <legend><span class="cfg__num">2</span> Vials per box</legend>
           <div class="cfg__options">
             {kitCounts.map((option) => (
-              <button type="button" class="cfg__option" data-value={option.id} data-label={option.label} data-price={option.price} aria-pressed="false">
+              <button type="button" class="cfg__option cfg__option--photo" data-value={option.id} data-label={option.label} data-price={option.price} aria-pressed="false">
+                {thumb(option.img) ? (
+                  <Image src={thumb(option.img)!} alt="" width={160} height={120} format="webp" loading="lazy" class="cfg__thumb" />
+                ) : (
+                  <span class="cfg__thumb cfg__thumb--empty" aria-hidden="true"></span>
+                )}
                 <span class="cfg__option-label">{option.label}</span>
                 <span class="cfg__option-hint">{option.hint}</span>
               </button>
@@ -143,7 +177,12 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
           <legend><span class="cfg__num">3</span> Material</legend>
           <div class="cfg__options">
             {materials.map((option) => (
-              <button type="button" class="cfg__option" data-value={option.id} data-label={option.label} data-price={option.price} aria-pressed="false">
+              <button type="button" class="cfg__option cfg__option--photo" data-value={option.id} data-label={option.label} data-price={option.price} aria-pressed="false">
+                {thumb(option.img) ? (
+                  <Image src={thumb(option.img)!} alt="" width={160} height={120} format="webp" loading="lazy" class="cfg__thumb" />
+                ) : (
+                  <span class="cfg__thumb cfg__thumb--empty" aria-hidden="true"></span>
+                )}
                 <span class="cfg__option-label">{option.label}</span>
                 <span class="cfg__option-hint">{option.hint}</span>
               </button>
@@ -155,7 +194,12 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
           <legend><span class="cfg__num">4</span> Insert</legend>
           <div class="cfg__options">
             {inserts.map((option) => (
-              <button type="button" class="cfg__option" data-value={option.id} data-label={option.label} data-price={option.price} aria-pressed="false">
+              <button type="button" class="cfg__option cfg__option--photo" data-value={option.id} data-label={option.label} data-price={option.price} aria-pressed="false">
+                {thumb(option.img) ? (
+                  <Image src={thumb(option.img)!} alt="" width={160} height={120} format="webp" loading="lazy" class="cfg__thumb" />
+                ) : (
+                  <span class="cfg__thumb cfg__thumb--empty" aria-hidden="true"></span>
+                )}
                 <span class="cfg__option-label">{option.label}</span>
                 <span class="cfg__option-hint">{option.hint}</span>
               </button>
@@ -252,7 +296,7 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
           <div class="cfg__consent">
             <input type="checkbox" id={`${id}-consent`} name="consent" value="yes" required />
             <label for={`${id}-consent`}>
-              I agree to be contacted about this enquiry. <a href="/privacy-policy/">Our privacy policy</a>.
+              I agree to be contacted about this inquiry. <a href="/privacy-policy/">Our privacy policy</a>.
               <span aria-hidden="true">*</span>
             </label>
             <p class="cfg__error" id={`${id}-consent-error`} data-error-for="consent" hidden></p>
@@ -260,9 +304,9 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
         </fieldset>
       </div>
 
-      <aside class="cfg__summary" aria-label="Your configuration">
+      <aside class="cfg__summary" aria-label="Your order so far">
         <div class="cfg__summary-inner">
-          <h3>Your configuration</h3>
+          <h3>Your order so far</h3>
           <button type="button" class="cfg__summary-toggle" data-summary-toggle aria-expanded="false">
             <span data-summary-count>No options selected yet</span>
             <span data-summary-hint>Show</span>
@@ -279,11 +323,11 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
           </dl>
 
           <div class="cfg__estimate">
-            <p class="cfg__estimate-label">Indicative price range</p>
+            <p class="cfg__estimate-label">Starting from</p>
             <p class="cfg__estimate-value" data-estimate>Choose a material and quantity</p>
             <p class="cfg__estimate-note">
-              Indicative only. Your firm price depends on artwork, tolerances and freight, and is
-              confirmed in writing before anything is produced.
+              An estimate only. Your final price depends on artwork, tolerances and freight, and
+              your custom quote confirms it before anything is produced.
             </p>
           </div>
 
@@ -294,14 +338,14 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
         </div>
       </aside>
 
-      {/* The configuration is delivered as the message body of a short enquiry. */}
+      {/* The chosen options are delivered as the message body of a short inquiry. */}
       <textarea name="details" data-details hidden aria-hidden="true" required></textarea>
       <div class="cfg__hp" aria-hidden="true" data-honeypot>
         <label for={`${id}-${HONEYPOT_FIELD}`}>Leave this field empty</label>
         <input type="text" id={`${id}-${HONEYPOT_FIELD}`} name={HONEYPOT_FIELD} tabindex="-1" autocomplete="off" />
       </div>
       <input type="hidden" name="formType" value="short" />
-      <input type="hidden" name="sourcePage" value={`${productName} (configurator)`} />
+      <input type="hidden" name="sourcePage" value={`${productName} (Design Your Custom order form)`} />
       <input type="hidden" name={TIMESTAMP_FIELD} value="" data-form-timestamp />
     </form>
   </div>
@@ -323,6 +367,47 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
   }
   .cfg__head .lead {
     margin: 0;
+  }
+  .cfg__head--media {
+    max-width: none;
+    display: grid;
+    gap: 1.25rem;
+    align-items: center;
+  }
+  @media (min-width: 56rem) {
+    .cfg__head--media {
+      grid-template-columns: minmax(0, 44rem) 15rem;
+      justify-content: space-between;
+    }
+  }
+  .cfg__head-img {
+    width: 100%;
+    max-width: 15rem;
+    height: auto;
+    border-radius: var(--radius);
+    border: 1px solid var(--line-soft);
+    background: var(--surface);
+  }
+  .cfg__option--photo {
+    align-content: start;
+    padding: 0.5rem 0.5rem 0.7rem;
+  }
+  .cfg__thumb {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: calc(var(--radius) - 2px);
+    margin-bottom: 0.35rem;
+    background: var(--surface-alt);
+  }
+  .cfg__thumb--empty {
+    border: 1px dashed var(--line);
+  }
+  .cfg__option--photo .cfg__option-label,
+  .cfg__option--photo .cfg__option-hint {
+    padding-inline: 0.25rem;
   }
 
   .cfg__form {
@@ -567,7 +652,7 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
 
   /* Phones: a grid item cannot travel far enough to stay stuck in a single
      column, so the selections become a fixed bar that slides in while the
-     configurator is on screen and expands to the full list. */
+     order form is on screen and expands to the full list. */
   @media (max-width: 61.99rem) {
     .cfg__summary {
       position: fixed;
@@ -771,8 +856,8 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
     addOn: 'Add-ons',
   };
 
-  function money(value: number): string {
-    return value.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+  function perUnit(value: number): string {
+    return value.toLocaleString('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 });
   }
 
   document.querySelectorAll<HTMLFormElement>('[data-configurator]').forEach((form) => {
@@ -836,8 +921,7 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
         const unit =
           (BASE_UNIT + material + priceOf('vialCount') + priceOf('insert') + priceOf('printing') + priceOf('finish') + priceOf('addOn')) *
           scale;
-        const total = unit * count;
-        range = `${money(total * 0.88)} – ${money(total * 1.12)}`;
+        range = `${perUnit(unit * 0.88)} per unit`;
         if (estimate) estimate.textContent = range;
       } else if (estimate) {
         estimate.textContent = 'Choose a material and quantity';
@@ -852,9 +936,9 @@ const quantities = [250, 500, 1000, 2500, 5000, 10000, 25000];
       }
 
       if (details) {
-        const parts = ['Configurator specification', ''];
+        const parts = ['Design Your Custom order specification', ''];
         parts.push(...(summaryLines.length ? summaryLines : ['No options selected yet.']));
-        if (range) parts.push('', `Indicative range: ${range}`);
+        if (range) parts.push('', `Starting from: ${range}`);
         const extra = notes?.value.trim();
         if (extra) parts.push('', `Notes: ${extra}`);
         details.value = parts.join('\n');

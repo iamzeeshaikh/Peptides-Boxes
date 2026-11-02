@@ -18,7 +18,7 @@ export const locations: LocationPage[] = [
     h1: 'Custom Peptide Packaging for California',
     summary: 'Presentation-led packaging for private-label and wellness brands, shipped to addresses across California.',
     intro: [
-      'A large share of the enquiries we take from California come from brands rather than distributors — private-label wellness companies, aesthetic practices and direct-to-consumer sellers where the box is part of what the customer is buying.',
+      'A large share of the inquiries we take from California come from brands rather than distributors — private-label wellness companies, aesthetic practices and direct-to-consumer sellers where the box is part of what the customer is buying.',
       'That shifts the specification conversation. Structure and interior finish matter more than raw transit protection, because these packs are usually opened by the end customer rather than by a warehouse.',
     ],
     sections: [
@@ -28,10 +28,10 @@ export const locations: LocationPage[] = [
           'When the customer opens the box themselves, the interior stops being incidental. We spend more of the budget below the lid on these projects than on almost any other type of work.',
         ],
         list: [
-          { term: 'Interior finish', text: 'Coloured foam, wrapped board platforms and printed inner lids, chosen against a physical swatch.' },
+          { term: 'Interior finish', text: 'Colored foam, wrapped board platforms and printed inner lids, chosen against a physical swatch.' },
           { term: 'Surface texture', text: 'Soft-touch and uncoated wraps, which register in the hand before any graphic does.' },
           { term: 'Restrained decoration', text: 'One decorative effect, executed properly, rather than three competing on one panel.' },
-          { term: 'Repeat-run consistency', text: 'Spot colours rather than process builds, so the fifth run matches the first.' },
+          { term: 'Repeat-run consistency', text: 'Spot colors rather than process builds, so the fifth run matches the first.' },
         ],
         outro: [
           'Where the box is genuinely the product experience, the layered approach set out on our [luxury peptide packaging](/luxury-peptide-packaging/) page is the honest way to decide where the money goes.',
@@ -45,7 +45,7 @@ export const locations: LocationPage[] = [
         list: [
           { term: 'Lid fit loosens', text: 'On two-piece boxes in folding board, a friction lid that was correct in production can slacken in storage.' },
           { term: 'Folds soften', text: 'Erected cartons feel less crisp, and glued seams are marginally more prone to opening.' },
-          { term: 'Rigid board is stable', text: 'Greyboard changes far less, which is one practical argument for rigid construction on the coast.' },
+          { term: 'Rigid board is stable', text: 'Grayboard changes far less, which is one practical argument for rigid construction on the coast.' },
           { term: 'Lamination helps', text: 'A laminated surface slows moisture uptake noticeably compared with uncoated board.' },
         ],
       },
@@ -54,7 +54,7 @@ export const locations: LocationPage[] = [
         list: [
           { term: 'Rigid magnetic boxes', text: 'For starter and premium units that customers keep.' },
           { term: 'Sleeve and tray', text: 'A cheaper route to a considered opening experience.' },
-          { term: 'Coordinated vial labels', text: 'Produced with the carton so colour matches across substrates.' },
+          { term: 'Coordinated vial labels', text: 'Produced with the carton so color matches across substrates.' },
           { term: 'Recyclable paper-based builds', text: 'Frequently requested; we specify what a given build actually achieves rather than describing it loosely.' },
         ],
       },
@@ -67,9 +67,9 @@ export const locations: LocationPage[] = [
         ],
       },
       {
-        q: 'Can you match a brand colour across cartons and labels?',
+        q: 'Can you match a brand color across cartons and labels?',
         a: [
-          'Yes, and specifying it as a spot colour is the reliable way. Cartons and labels are different substrates and reproduce process builds differently, so a named spot plus a physical sample is worth having.',
+          'Yes, and specifying it as a spot color is the reliable way. Cartons and labels are different substrates and reproduce process builds differently, so a named spot plus a physical sample is worth having.',
         ],
       },
       {
@@ -115,7 +115,7 @@ export const locations: LocationPage[] = [
     h1: 'Custom Peptide Packaging for Texas',
     summary: 'High-count trade cases and transit-focused specifications for distributors shipping across long in-state distances.',
     intro: [
-      'Texas enquiries skew toward distribution — multi-count trade cases, plain or lightly printed cartons, and packaging whose job is to move product safely rather than to sell it.',
+      'Texas inquiries skew toward distribution — multi-count trade cases, plain or lightly printed cartons, and packaging whose job is to move product safely rather than to sell it.',
       'The state also presents a practical transit problem that shapes specification: long in-state distances and sustained summer heat inside trailers and delivery vehicles.',
     ],
     sections: [
@@ -127,7 +127,7 @@ export const locations: LocationPage[] = [
         list: [
           { term: 'Adhesive softening', text: 'Some label adhesives soften at elevated temperature, which can cause edge lift on a curved vial.' },
           { term: 'Carton glue seams', text: 'Hot-melt seams can creep under sustained heat and load; a locking structure removes the dependency.' },
-          { term: 'Laminate behaviour', text: 'Gloss films are more prone to marking in hot conditions than matte.' },
+          { term: 'Laminate behavior', text: 'Gloss films are more prone to marking in hot conditions than matte.' },
           { term: 'Board strength and humidity', text: 'Corrugated loses compression strength as it takes up moisture, which matters more in a loaded, stacked case.' },
         ],
         outro: [
@@ -138,7 +138,7 @@ export const locations: LocationPage[] = [
         heading: 'Specifications that suit trade distribution',
         list: [
           { term: 'Partitioned corrugated cases', text: 'Twin-wall cells that separate vials and stiffen the case at the same time.' },
-          { term: 'One-colour printing', text: 'Product identification and handling marks, without paying for process colour on a trade unit.' },
+          { term: 'One-color printing', text: 'Product identification and handling marks, without paying for process color on a trade unit.' },
           { term: 'Reserved over-label zones', text: 'A matte flat area sized to the label your distributor applies.' },
           { term: 'Plain unprinted cartons', text: 'A genuine option, and the lowest-cost route when all content is applied downstream.' },
         ],
@@ -212,7 +212,7 @@ export const locations: LocationPage[] = [
     h1: 'Custom Peptide Packaging for Florida',
     summary: 'Moisture-first specification — label facestocks, adhesives and coatings chosen for sustained humidity.',
     intro: [
-      'Humidity is the single most useful thing to design around for customers in Florida, and it affects labels long before it affects boxes. A paper label that performs adequately in a dry climate will wrinkle, discolour and lift in sustained damp.',
+      'Humidity is the single most useful thing to design around for customers in Florida, and it affects labels long before it affects boxes. A paper label that performs adequately in a dry climate will wrinkle, discolor and lift in sustained damp.',
       'The good news is that this is a solved problem: it is a materials decision, made once, at specification stage.',
     ],
     sections: [
@@ -246,7 +246,7 @@ export const locations: LocationPage[] = [
         list: [
           { term: 'Film labels with overlaminate', text: 'The default recommendation for any refrigerated vial.' },
           { term: 'Laminated or coated cartons', text: 'Where cartons are stored for extended periods before use.' },
-          { term: 'Rigid construction', text: 'Greyboard is more dimensionally stable than folding board in damp conditions.' },
+          { term: 'Rigid construction', text: 'Grayboard is more dimensionally stable than folding board in damp conditions.' },
           { term: 'Moisture barrier in shippers', text: 'Where gel packs are used, condensation inside the box is a design input.' },
         ],
       },
@@ -307,7 +307,7 @@ export const locations: LocationPage[] = [
     h1: 'Custom Peptide Packaging for New York',
     summary: 'Counter presentation and compact storage — packaging for practices and retailers working in constrained space.',
     intro: [
-      'A recurring theme in New York enquiries is space. Clinics, pharmacies and retailers frequently have very little of it, and packaging that assumes a generous stockroom does not survive contact with reality.',
+      'A recurring theme in New York inquiries is space. Clinics, pharmacies and retailers frequently have very little of it, and packaging that assumes a generous stockroom does not survive contact with reality.',
       'That pushes two specifications: display units that earn their counter footprint, and flat-packed components that store in a fraction of the volume of assembled boxes.',
     ],
     sections: [
@@ -405,7 +405,7 @@ export const locations: LocationPage[] = [
     summary: 'Assembly-efficient packaging for contract packers — structures that erect quickly and load without fuss.',
     intro: [
       'Contract packing and co-packing work brings a different set of priorities. The people erecting and filling these boxes do it thousands of times, and a structure that takes three extra seconds per unit is a genuine cost.',
-      'Pennsylvania enquiries frequently come from that direction, and the specification conversation is about assembly time and loading ergonomics as much as protection.',
+      'Pennsylvania inquiries frequently come from that direction, and the specification conversation is about assembly time and loading ergonomics as much as protection.',
     ],
     sections: [
       {
@@ -433,7 +433,7 @@ export const locations: LocationPage[] = [
           { term: 'Open-base structures', text: 'A two-piece base is easier to load than a carton with flaps in the way.' },
         ],
         outro: [
-          'If loading is by machine rather than by hand, say so early — draft angle and flange design change, as set out on the [peptide boxes with blister or moulded tray](/peptide-boxes-blister-tray/) page.',
+          'If loading is by machine rather than by hand, say so early — draft angle and flange design change, as set out on the [peptide boxes with blister or molded tray](/peptide-boxes-blister-tray/) page.',
         ],
       },
       {
@@ -462,7 +462,7 @@ export const locations: LocationPage[] = [
       {
         q: 'Can you supply inserts already fitted?',
         a: [
-          'Yes, where the structure allows. For rigid boxes it is the default. For folding cartons we usually supply inserts flat so the cartons can still ship collapsed, but we can fit them if the labour saving is worth the freight.',
+          'Yes, where the structure allows. For rigid boxes it is the default. For folding cartons we usually supply inserts flat so the cartons can still ship collapsed, but we can fit them if the labor saving is worth the freight.',
         ],
       },
       {
@@ -514,7 +514,7 @@ export const locations: LocationPage[] = [
         list: [
           { term: 'Start with the pallet footprint', text: 'Case dimensions that tile cleanly waste far less space than ones that nearly fit.' },
           { term: 'Then the master case', text: 'Sized so product boxes fill it without void.' },
-          { term: 'Then the product box', text: 'A few millimetres either way can change how many fit per layer.' },
+          { term: 'Then the product box', text: 'A few millimeters either way can change how many fit per layer.' },
           { term: 'Layer stability', text: 'A pattern that interlocks between layers is more stable than a column stack.' },
         ],
       },
@@ -542,7 +542,7 @@ export const locations: LocationPage[] = [
     ],
     faqs: [
       {
-        q: 'Do you have a distribution centre in Illinois?',
+        q: 'Do you have a distribution center in Illinois?',
         a: [
           'No. We manufacture packaging and ship to Illinois addresses. We do not operate a facility, office or team in the state.',
         ],
@@ -580,7 +580,7 @@ export const locations: LocationPage[] = [
     cta: {
       heading: 'Give us the pallet constraint first',
       body: 'If you have a target case count or a pallet pattern, tell us and we will design the product box to fit it rather than the other way round.',
-      button: 'Optimise a case specification',
+      button: 'Optimize a case specification',
     },
     seo: {
       title: 'Custom Peptide Packaging Illinois | Case & Pallet Fit',
@@ -594,41 +594,41 @@ export const locations: LocationPage[] = [
     path: '/locations/ohio/',
     state: 'Ohio',
     h1: 'Custom Peptide Packaging for Ohio',
-    summary: 'Colour consistency across repeat runs — the specification detail that matters most to established brands reordering regularly.',
+    summary: 'Color consistency across repeat runs — the specification detail that matters most to established brands reordering regularly.',
     intro: [
-      'A recurring question from customers with established products is not how to make packaging, but how to make the next run match the last one. Colour drift between reprints is the most visible failure in packaging, and the most avoidable.',
+      'A recurring question from customers with established products is not how to make packaging, but how to make the next run match the last one. Color drift between reprints is the most visible failure in packaging, and the most avoidable.',
       'It is worth addressing directly, because the fix is a specification decision made once rather than a quality problem chased repeatedly.',
     ],
     sections: [
       {
         heading: 'Why reprints drift',
         body: [
-          'Process colour is built from four inks, and small variations in each compound into a visible shift. Solid backgrounds show it most, because there is nothing to distract the eye.',
+          'Process color is built from four inks, and small variations in each compound into a visible shift. Solid backgrounds show it most, because there is nothing to distract the eye.',
         ],
         list: [
           { term: 'CMYK builds vary', text: 'Four variables interacting, each within tolerance individually.' },
           { term: 'Substrate changes the result', text: 'The same build prints differently on coated and uncoated board.' },
           { term: 'Separate components drift apart', text: 'Lid and base, or carton and label, printed on different runs.' },
-          { term: 'Spot colours do not', text: 'A pre-mixed ink is the same ink every time, which removes the variable entirely.' },
+          { term: 'Spot colors do not', text: 'A pre-mixed ink is the same ink every time, which removes the variable entirely.' },
         ],
         outro: [
-          'For any brand colour that appears as a solid across a panel, a named PMS spot is the reliable answer. The trade-offs are set out on the [printing and finishes](/printing-finishes/) page.',
+          'For any brand color that appears as a solid across a panel, a named PMS spot is the reliable answer. The trade-offs are set out on the [printing and finishes](/printing-finishes/) page.',
         ],
       },
       {
         heading: 'Building a repeatable specification',
         list: [
-          { term: 'Name spot colours explicitly', text: 'In the artwork file, not converted to process.' },
+          { term: 'Name spot colors explicitly', text: 'In the artwork file, not converted to process.' },
           { term: 'Keep an approved physical sample', text: 'A retained reference is worth more than a proof, because it ages the same way the product does.' },
-          { term: 'Fix the substrate', text: 'Changing board changes colour. Lock the material along with the ink.' },
+          { term: 'Fix the substrate', text: 'Changing board changes color. Lock the material along with the ink.' },
           { term: 'Print matched components together', text: 'Lid and base, or carton and label, produced in the same window.' },
-          { term: 'Record the finishing', text: 'Matte and gloss laminates shift perceived colour differently.' },
+          { term: 'Record the finishing', text: 'Matte and gloss laminates shift perceived color differently.' },
         ],
       },
       {
         heading: 'Typical Ohio specifications',
         list: [
-          { term: 'Two-colour cartons', text: 'A spot brand colour plus black — economical and highly repeatable.' },
+          { term: 'Two-color cartons', text: 'A spot brand color plus black — economical and highly repeatable.' },
           { term: 'Matte lamination', text: 'Consistent appearance and good scuff resistance for repeat handling.' },
           { term: 'Retained reference samples', text: 'Kept against the job for future reorders.' },
           { term: 'Coordinated carton and label runs', text: 'Produced together so the pair matches.' },
@@ -645,13 +645,13 @@ export const locations: LocationPage[] = [
       {
         q: 'Why did our reprint not match the first run?',
         a: [
-          'Most commonly because the colour was specified as a CMYK build rather than a spot. Four inks each varying slightly within tolerance compound into a visible shift, particularly on solid backgrounds.',
+          'Most commonly because the color was specified as a CMYK build rather than a spot. Four inks each varying slightly within tolerance compound into a visible shift, particularly on solid backgrounds.',
         ],
       },
       {
-        q: 'Is a spot colour worth the extra cost?',
+        q: 'Is a spot color worth the extra cost?',
         a: [
-          'If your brand colour appears as a solid area and you reorder regularly, yes. If the artwork is photographic with no critical solid, process colour is usually fine.',
+          'If your brand color appears as a solid area and you reorder regularly, yes. If the artwork is photographic with no critical solid, process color is usually fine.',
         ],
       },
       {
@@ -661,26 +661,26 @@ export const locations: LocationPage[] = [
         ],
       },
       {
-        q: 'Can carton and label colour be matched exactly?',
+        q: 'Can carton and label color be matched exactly?',
         a: [
-          'They can be matched closely. Different substrates reproduce colour differently, so a spot reference plus a physical comparison at proofing gets you as close as the materials allow.',
+          'They can be matched closely. Different substrates reproduce color differently, so a spot reference plus a physical comparison at proofing gets you as close as the materials allow.',
         ],
       },
     ],
     related: [
       { path: '/printing-finishes/', title: 'Printing and Finishes', why: 'The spot-versus-process decision explained with its cost implications.' },
-      { path: '/artwork-guidelines/', title: 'Artwork Guidelines', why: 'Spot colours have to be named correctly in the file to survive.' },
+      { path: '/artwork-guidelines/', title: 'Artwork Guidelines', why: 'Spot colors have to be named correctly in the file to survive.' },
       { path: '/tuck-end-peptide-boxes/', title: 'Tuck End Peptide Boxes', why: 'The structure most repeat-run cartons are built on.' },
     ],
     cta: {
       heading: 'Planning a reorder?',
-      body: 'Send us your existing carton. We will tell you what the colour was specified as, and whether moving to a spot would fix the drift you have been seeing.',
+      body: 'Send us your existing carton. We will tell you what the color was specified as, and whether moving to a spot would fix the drift you have been seeing.',
       button: 'Review an existing pack',
     },
     seo: {
       title: 'Custom Peptide Packaging Ohio | Consistent Reprints',
       description:
-        'Custom peptide packaging shipped across Ohio, specified for colour consistency across repeat runs using named spot colours and retained reference samples.',
+        'Custom peptide packaging shipped across Ohio, specified for color consistency across repeat runs using named spot colors and retained reference samples.',
     },
   },
 
@@ -691,7 +691,7 @@ export const locations: LocationPage[] = [
     h1: 'Custom Peptide Packaging for Georgia',
     summary: 'Direct-to-customer mailers — packaging that is both the product box and the shipping box.',
     intro: [
-      'A large proportion of Georgia enquiries involve fulfilment: packs going straight from a warehouse to a consumer, with nothing between the box and the parcel network.',
+      'A large proportion of Georgia inquiries involve fulfillment: packs going straight from a warehouse to a consumer, with nothing between the box and the parcel network.',
       'That is a specific and demanding case. The box has to protect like a shipper, present like a product carton, and carry a shipping label without ruining the design.',
     ],
     sections: [
@@ -715,13 +715,13 @@ export const locations: LocationPage[] = [
         heading: 'Presentation inside a shipping box',
         list: [
           { term: 'Printed inner surfaces', text: 'The first thing the customer sees when the mailer opens.' },
-          { term: 'Foam colour', text: 'Black foam against a printed interior reads far better than bare board.' },
+          { term: 'Foam color', text: 'Black foam against a printed interior reads far better than bare board.' },
           { term: 'Tear strip opening', text: 'A controlled opening action, which also serves as a tamper indicator.' },
           { term: 'No void fill', text: 'Loose packing material undermines a premium impression more than anything else.' },
         ],
       },
       {
-        heading: 'Practical fulfilment specifications',
+        heading: 'Practical fulfillment specifications',
         list: [
           { term: 'E-flute printed mailer', text: 'Strong, light, ships flat, and prints well enough for consumer-facing work.' },
           { term: 'One-piece foam insert', text: 'A single placement per unit on a packing line.' },
@@ -740,7 +740,7 @@ export const locations: LocationPage[] = [
       {
         q: 'Can one box be both the product box and the shipper?',
         a: [
-          'Yes, and for direct-to-customer fulfilment it is common. It requires a corrugated structure and a foam insert, because there is no outer carton absorbing impact on the way.',
+          'Yes, and for direct-to-customer fulfillment it is common. It requires a corrugated structure and a foam insert, because there is no outer carton absorbing impact on the way.',
         ],
       },
       {
@@ -770,7 +770,7 @@ export const locations: LocationPage[] = [
     cta: {
       heading: 'One box, two jobs',
       body: 'Tell us what ships and how. We will specify a mailer that protects like a shipper and opens like a product box.',
-      button: 'Quote a fulfilment mailer',
+      button: 'Quote a fulfillment mailer',
     },
     seo: {
       title: 'Custom Peptide Packaging Georgia | Fulfilment Mailers',
@@ -784,10 +784,10 @@ export const locations: LocationPage[] = [
     path: '/locations/north-carolina/',
     state: 'North Carolina',
     h1: 'Custom Peptide Packaging for North Carolina',
-    summary: 'Batch-coded packaging and variable data labelling for research and laboratory supply.',
+    summary: 'Batch-coded packaging and variable data labeling for research and laboratory supply.',
     intro: [
       'Research supply has a distinctive packaging profile: modest print budgets, high information density, and a real need for per-unit traceability. The carton matters less than what is printed on the label.',
-      'North Carolina enquiries frequently sit in this space, and the useful conversation is about variable data and batch fields rather than about finishes.',
+      'North Carolina inquiries frequently sit in this space, and the useful conversation is about variable data and batch fields rather than about finishes.',
     ],
     sections: [
       {
@@ -808,7 +808,7 @@ export const locations: LocationPage[] = [
       {
         heading: 'Cartons for research supply',
         list: [
-          { term: 'One- or two-colour printing', text: 'Information-led rather than brand-led, and considerably cheaper.' },
+          { term: 'One- or two-color printing', text: 'Information-led rather than brand-led, and considerably cheaper.' },
           { term: 'Generous information panels', text: 'Space for reference codes, storage notes and batch fields.' },
           { term: 'Kraft or plain board', text: 'A functional appearance that suits the context.' },
           { term: 'Die-cut paperboard inserts', text: 'Sufficient for light vials inside a case, and recyclable with the carton.' },
@@ -822,7 +822,7 @@ export const locations: LocationPage[] = [
         list: [
           { text: 'We print the content you supply and approve, including any research-use statements.' },
           { text: 'We do not draft, review or verify that content for regulatory or legal purposes.' },
-          { text: 'We check files for production issues only — resolution, bleed, colour, code sizing risk.' },
+          { text: 'We check files for production issues only — resolution, bleed, color, code sizing risk.' },
           { text: 'We flag a barcode that looks likely to fail to scan; verifying it is correct is your responsibility.' },
         ],
       },
@@ -837,7 +837,7 @@ export const locations: LocationPage[] = [
       {
         q: 'Can every label carry a different lot number?',
         a: [
-          'Yes, through variable data printing. Each label in the run can carry its own number, date or serialised code from a data file you provide, while sharing one design.',
+          'Yes, through variable data printing. Each label in the run can carry its own number, date or serialized code from a data file you provide, while sharing one design.',
         ],
       },
       {
@@ -881,10 +881,10 @@ export const locations: LocationPage[] = [
     path: '/locations/michigan/',
     state: 'Michigan',
     h1: 'Custom Peptide Packaging for Michigan',
-    summary: 'Cold-weather specification — label adhesives and board behaviour when packaging is applied or stored cold.',
+    summary: 'Cold-weather specification — label adhesives and board behavior when packaging is applied or stored cold.',
     intro: [
       'Cold changes how packaging behaves in ways that are easy to miss until a batch fails. The most common problem is not the storage temperature but the application temperature: a label applied to a cold vial, or a carton erected in an unheated area.',
-      'Michigan enquiries often surface this, and it is worth designing around rather than troubleshooting later.',
+      'Michigan inquiries often surface this, and it is worth designing around rather than troubleshooting later.',
     ],
     sections: [
       {
@@ -915,18 +915,18 @@ export const locations: LocationPage[] = [
         ],
       },
       {
-        heading: 'Cold and board behaviour',
+        heading: 'Cold and board behavior',
         list: [
           { term: 'Board becomes more brittle', text: 'Folds and creases crack more readily when erected cold.' },
           { term: 'Condensation on warming', text: 'Cartons brought from cold storage into a warm room collect moisture on the surface.' },
           { term: 'Laminates stiffen', text: 'A gloss film is less flexible when cold, which matters on a hinge or a fold.' },
-          { term: 'Let stock acclimatise', text: 'The simplest fix: bring cartons to room temperature before erecting them.' },
+          { term: 'Let stock acclimatize', text: 'The simplest fix: bring cartons to room temperature before erecting them.' },
         ],
       },
       {
         heading: 'Practical cold-climate specifications',
         list: [
-          { term: 'Cold-temperature adhesive as standard', text: 'Where labelling happens in an unheated or refrigerated area.' },
+          { term: 'Cold-temperature adhesive as standard', text: 'Where labeling happens in an unheated or refrigerated area.' },
           { term: 'Film facestocks', text: 'Which handle the condensation that follows a temperature change.' },
           { term: 'Matte lamination over gloss', text: 'More flexible when cold, particularly on hinged structures.' },
           { term: 'Rigid construction for hinges', text: 'A wrapped rigid hinge tolerates cold flexing far better than a creased board one.' },
@@ -987,14 +987,14 @@ export const locations: LocationPage[] = [
     path: '/locations/new-jersey/',
     state: 'New Jersey',
     h1: 'Custom Peptide Packaging for New Jersey',
-    summary: 'Plain and lightly printed cartons designed to be over-labelled downstream by distributors and repackers.',
+    summary: 'Plain and lightly printed cartons designed to be over-labeled downstream by distributors and repackers.',
     intro: [
-      'A significant share of New Jersey enquiries are for packaging that will be finished by someone else. The carton leaves us plain or lightly printed, and the identity is applied later by a distributor, a repacker or a dispensing pharmacy.',
+      'A significant share of New Jersey inquiries are for packaging that will be finished by someone else. The carton leaves us plain or lightly printed, and the identity is applied later by a distributor, a repacker or a dispensing pharmacy.',
       'That is a specific design problem, and getting it wrong is expensive — a label that will not stick, or that covers a barcode, is discovered a long way downstream.',
     ],
     sections: [
       {
-        heading: 'Designing a carton to be labelled later',
+        heading: 'Designing a carton to be labeled later',
         body: [
           'The clear zone is not empty space left over. It is a specified feature with dimensions, a position and a surface finish.',
         ],
@@ -1010,7 +1010,7 @@ export const locations: LocationPage[] = [
         heading: 'How plain is worth going',
         list: [
           { term: 'Fully unprinted', text: 'The cheapest option. Kraft or white board, all content applied by label.' },
-          { term: 'One-colour identification', text: 'A product code or brand mark, with everything else applied later.' },
+          { term: 'One-color identification', text: 'A product code or brand mark, with everything else applied later.' },
           { term: 'Printed structure, blank panel', text: 'Full artwork with a defined blank area for the label.' },
           { term: 'Two versions of one die line', text: 'A printed retail version and a plain trade version from the same tooling.' },
         ],
@@ -1044,7 +1044,7 @@ export const locations: LocationPage[] = [
       {
         q: 'How big should the clear zone be?',
         a: [
-          'The label dimensions plus a few millimetres on each side, so an operator applying it by hand does not have to be precise. Send us the actual label if you can.',
+          'The label dimensions plus a few millimeters on each side, so an operator applying it by hand does not have to be precise. Send us the actual label if you can.',
         ],
       },
       {
@@ -1061,7 +1061,7 @@ export const locations: LocationPage[] = [
       },
     ],
     related: [
-      { path: '/bacteriostatic-water-packaging-boxes/', title: 'Bacteriostatic Water Packaging Boxes', why: 'The category where over-labelling is most routine.' },
+      { path: '/bacteriostatic-water-packaging-boxes/', title: 'Bacteriostatic Water Packaging Boxes', why: 'The category where over-labeling is most routine.' },
       { path: '/tuck-end-peptide-boxes/', title: 'Tuck End Peptide Boxes', why: 'Where the glue seam sits, and why labels should avoid it.' },
       { path: '/printing-finishes/', title: 'Printing and Finishes', why: 'Coating choice is what decides whether a label adheres.' },
     ],
@@ -1085,7 +1085,7 @@ export const locations: LocationPage[] = [
     summary: 'Multi-component kit cartons where several unlike items have to share one insert.',
     intro: [
       'Kit packaging is where most insert designs fail, and it fails for a predictable reason: the insert is designed around the main component and everything else is fitted in afterwards.',
-      'A good proportion of Virginia enquiries involve kits of this kind — a vial with a diluent, a syringe, sometimes swabs or a card — and the design has to start from all of them at once.',
+      'A good proportion of Virginia inquiries involve kits of this kind — a vial with a diluent, a syringe, sometimes swabs or a card — and the design has to start from all of them at once.',
     ],
     sections: [
       {
@@ -1112,7 +1112,7 @@ export const locations: LocationPage[] = [
         list: [
           { term: 'Printed position labels', text: 'Component names printed beside each cavity, on the insert itself.' },
           { term: 'Inner lid diagram', text: 'A map matching the physical layout below, in the orientation the box opens.' },
-          { term: 'Distinct vial labels', text: 'Same design language, clearly different accent colour.' },
+          { term: 'Distinct vial labels', text: 'Same design language, clearly different accent color.' },
           { term: 'Sequence numbering', text: 'Where order of use matters.' },
         ],
       },
@@ -1182,7 +1182,7 @@ export const locations: LocationPage[] = [
     h1: 'Custom Peptide Packaging for Washington',
     summary: 'Paper-based and single-stream packaging, specified so recyclability claims are accurate rather than aspirational.',
     intro: [
-      'Sustainability comes up in most packaging conversations now, and in Washington enquiries it is frequently the leading requirement rather than a secondary one.',
+      'Sustainability comes up in most packaging conversations now, and in Washington inquiries it is frequently the leading requirement rather than a secondary one.',
       'Our position is straightforward: we will build a genuinely paper-based pack where that is what you want, and we will tell you exactly what a given specification does and does not achieve — rather than describing a box with a plastic window and a foam insert as recyclable.',
     ],
     sections: [
@@ -1195,7 +1195,7 @@ export const locations: LocationPage[] = [
           { term: 'Aqueous coating, not laminate', text: 'A plastic laminate film has to be separated. An aqueous coating does not.' },
           { term: 'Paperboard insert, not foam', text: 'Foam is not paper and needs removing before recycling.' },
           { term: 'Open die-cut, not a film window', text: 'A film patch is a different material. An unfilmed opening keeps the carton single-material.' },
-          { term: 'Moulded pulp instead of a plastic tray', text: 'A formed tray made from paper fibre, which recycles with the box.' },
+          { term: 'Molded pulp instead of a plastic tray', text: 'A formed tray made from paper fiber, which recycles with the box.' },
           { term: 'No magnets', text: 'Magnetic closures have to be removed. A friction lid or a tuck flap does not.' },
         ],
       },
@@ -1206,7 +1206,7 @@ export const locations: LocationPage[] = [
         ],
         list: [
           { term: 'Less impact protection', text: 'A paperboard insert locates a vial; it does not absorb impact the way foam does.' },
-          { term: 'No transparency', text: 'Moulded pulp is opaque and matte. If the product must be seen, film is the only option.' },
+          { term: 'No transparency', text: 'Molded pulp is opaque and matte. If the product must be seen, film is the only option.' },
           { term: 'Less moisture resistance', text: 'An aqueous coating protects less than a laminate film.' },
           { term: 'Different premium cues', text: 'Uncoated papers read as considered rather than glossy — which many brands prefer, but it is a different look.' },
         ],
@@ -1217,9 +1217,9 @@ export const locations: LocationPage[] = [
       {
         heading: 'Specifications that work well',
         list: [
-          { term: 'Kraft or recycled board cartons', text: 'With one- or two-colour printing that suits the substrate.' },
+          { term: 'Kraft or recycled board cartons', text: 'With one- or two-color printing that suits the substrate.' },
           { term: 'Folded paperboard trays', text: 'Surprisingly rigid, and recyclable with the carton.' },
-          { term: 'Moulded pulp trays', text: 'Formed protection without plastic.' },
+          { term: 'Molded pulp trays', text: 'Formed protection without plastic.' },
           { term: 'Aqueous coating', text: 'Light scuff protection while staying single-stream.' },
           { term: 'Uncoated rigid wraps', text: 'Premium construction that remains paper-based apart from the magnets.' },
         ],
@@ -1235,11 +1235,11 @@ export const locations: LocationPage[] = [
       {
         q: 'Can a peptide vial box be fully recyclable?',
         a: [
-          'A paperboard carton with a paperboard or moulded pulp insert and an aqueous coating goes into a standard paper stream. Adding foam, a film window or magnets breaks that, and we will tell you which of those a given specification includes.',
+          'A paperboard carton with a paperboard or molded pulp insert and an aqueous coating goes into a standard paper stream. Adding foam, a film window or magnets breaks that, and we will tell you which of those a given specification includes.',
         ],
       },
       {
-        q: 'Is moulded pulp as protective as a plastic tray?',
+        q: 'Is molded pulp as protective as a plastic tray?',
         a: [
           'It forms similarly and protects comparably for many applications. What it cannot do is be transparent, so it is not an option where the product must be visible through the tray.',
         ],
@@ -1253,14 +1253,14 @@ export const locations: LocationPage[] = [
       {
         q: 'Does going paper-based cost more?',
         a: [
-          'Not necessarily. A kraft carton with a folded paperboard insert is often cheaper than a laminated carton with foam. Moulded pulp tooling is the one element that does add cost on short runs.',
+          'Not necessarily. A kraft carton with a folded paperboard insert is often cheaper than a laminated carton with foam. Molded pulp tooling is the one element that does add cost on short runs.',
         ],
       },
     ],
     related: [
       { path: '/packaging-materials/', title: 'Packaging Materials', why: 'Which substrates and coatings keep a pack in one recycling stream.' },
       { path: '/peptide-boxes-cardboard-insert/', title: 'Peptide Boxes with Cardboard Insert', why: 'The insert that recycles with the carton.' },
-      { path: '/peptide-boxes-blister-tray/', title: 'Peptide Boxes with Blister or Molded Tray', why: 'Where moulded pulp fits against plastic trays.' },
+      { path: '/peptide-boxes-blister-tray/', title: 'Peptide Boxes with Blister or Molded Tray', why: 'Where molded pulp fits against plastic trays.' },
     ],
     cta: {
       heading: 'Tell us what recyclable has to mean',
@@ -1270,7 +1270,7 @@ export const locations: LocationPage[] = [
     seo: {
       title: 'Custom Peptide Packaging Washington | Paper-Based Builds',
       description:
-        'Custom paper-based peptide packaging shipped across Washington — kraft cartons, folded trays and moulded pulp, with accurate recyclability guidance.',
+        'Custom paper-based peptide packaging shipped across Washington — kraft cartons, folded trays and molded pulp, with accurate recyclability guidance.',
     },
   },
 
@@ -1282,7 +1282,7 @@ export const locations: LocationPage[] = [
     summary: 'High-temperature specification — how sustained heat affects adhesives, laminates and glued seams.',
     intro: [
       'Sustained high temperature is a materials problem more than a structural one. Board copes with heat well; adhesives, coatings and glue seams are where things go wrong, and they go wrong quietly.',
-      'Arizona enquiries frequently benefit from having this addressed at specification stage rather than after a summer of returns.',
+      'Arizona inquiries frequently benefit from having this addressed at specification stage rather than after a summer of returns.',
     ],
     sections: [
       {
@@ -1324,7 +1324,7 @@ export const locations: LocationPage[] = [
       {
         heading: 'Practical hot-climate specifications',
         list: [
-          { term: 'Higher-temperature label adhesive', text: 'Where labelled vials sit in vehicles or unconditioned storage.' },
+          { term: 'Higher-temperature label adhesive', text: 'Where labeled vials sit in vehicles or unconditioned storage.' },
           { term: 'Auto-lock or two-piece structures', text: 'Which do not rely on a glued seam carrying load.' },
           { term: 'Matte lamination over gloss', text: 'Less prone to blocking and marking in heat.' },
           { term: 'Foam density on the firmer side', text: 'To resist taking a set under load in warm conditions.' },
@@ -1388,18 +1388,18 @@ export const locations: LocationPage[] = [
     summary: 'Tight-tolerance work for laboratory and research customers, where fit is measured rather than judged.',
     intro: [
       'Laboratory and research customers tend to arrive with measurements rather than impressions, and they expect the same back. That suits us — packaging is a dimensional discipline, and treating it that way produces better results.',
-      'Massachusetts enquiries frequently sit here, and the useful conversation is about tolerances, repeatability and documentation of what was actually made.',
+      'Massachusetts inquiries frequently sit here, and the useful conversation is about tolerances, repeatability and documentation of what was actually made.',
     ],
     sections: [
       {
         heading: 'Talking about fit in numbers',
         body: [
-          'Insert fit is often described in adjectives. It is more useful to describe it in millimetres and in behaviour.',
+          'Insert fit is often described in adjectives. It is more useful to describe it in millimeters and in behavior.',
         ],
         list: [
           { term: 'Interference, not clearance', text: 'On foam, the cavity is cut fractionally smaller than the vial and grips by compression.' },
           { term: 'Clearance, not interference', text: 'On paperboard, the hole is fractionally larger and grips through relief tabs.' },
-          { term: 'The test is behavioural', text: 'Inverted and shaken, the vial stays put. That is a repeatable pass or fail.' },
+          { term: 'The test is behavioral', text: 'Inverted and shaken, the vial stays put. That is a repeatable pass or fail.' },
           { term: 'Vial variation matters', text: 'Vials vary within a batch. A cavity tuned to one sample can be tight for the next.' },
         ],
         outro: [
@@ -1411,8 +1411,8 @@ export const locations: LocationPage[] = [
         list: [
           { term: 'Retained approved samples', text: 'A physical reference kept against the job, used for future runs.' },
           { term: 'Documented specifications', text: 'Board grade, caliper, foam density, cavity dimensions recorded rather than implied.' },
-          { term: 'Named spot colours', text: 'Removing the variability of process builds between runs.' },
-          { term: 'Consistent substrate', text: 'Board changes shift both colour and fold behaviour.' },
+          { term: 'Named spot colors', text: 'Removing the variability of process builds between runs.' },
+          { term: 'Consistent substrate', text: 'Board changes shift both color and fold behavior.' },
         ],
       },
       {
@@ -1420,8 +1420,8 @@ export const locations: LocationPage[] = [
         list: [
           { term: 'Small-format cartons', text: 'Where tolerance control matters most, typically 2ml and 3ml formats.' },
           { term: 'Formed trays', text: 'For dimensional repeatability across every position.' },
-          { term: 'Plain or one-colour printing', text: 'Information-led rather than brand-led.' },
-          { term: 'Variable data labelling', text: 'Per-unit identification for traceability.' },
+          { term: 'Plain or one-color printing', text: 'Information-led rather than brand-led.' },
+          { term: 'Variable data labeling', text: 'Per-unit identification for traceability.' },
         ],
       },
     ],
@@ -1447,7 +1447,7 @@ export const locations: LocationPage[] = [
       {
         q: 'Do you document what was actually produced?',
         a: [
-          'Yes. Board grade, caliper, foam density, cavity dimensions and colour references are recorded against the job so a reorder reproduces it rather than approximating it.',
+          'Yes. Board grade, caliper, foam density, cavity dimensions and color references are recorded against the job so a reorder reproduces it rather than approximating it.',
         ],
       },
       {
@@ -1482,7 +1482,7 @@ export const locations: LocationPage[] = [
     summary: 'Parcel-network survivability — packaging specified for automated sorting rather than for careful handling.',
     intro: [
       'Packages moving through an express parcel network are handled by machines. They are dropped onto chutes, pushed by belts, and stacked against whatever is next to them. Nothing about that process resembles careful handling.',
-      'Customers shipping heavily through parcel networks — and Tennessee enquiries often are — get more value from designing for that reality than from anything else.',
+      'Customers shipping heavily through parcel networks — and Tennessee inquiries often are — get more value from designing for that reality than from anything else.',
     ],
     sections: [
       {
@@ -1578,7 +1578,7 @@ export const locations: LocationPage[] = [
     summary: 'High-count case efficiency, where partition assembly time and material use decide the real cost per unit.',
     intro: [
       'On high-count packaging, the price on the quote is only part of the cost. The rest is the time it takes to assemble partitions and load cells, multiplied by every unit that goes out.',
-      'Indiana enquiries often involve exactly this kind of volume work, and it is worth modelling properly rather than assuming the cheapest component is the cheapest outcome.',
+      'Indiana inquiries often involve exactly this kind of volume work, and it is worth modeling properly rather than assuming the cheapest component is the cheapest outcome.',
     ],
     sections: [
       {
@@ -1589,8 +1589,8 @@ export const locations: LocationPage[] = [
         list: [
           { term: 'Assembly time scales badly', text: 'A twenty-five cell grid takes disproportionately longer than a ten cell one.' },
           { term: 'Formed trays load faster', text: 'One placement instead of assembling a grid, then filling it.' },
-          { term: 'Tooling versus labour', text: 'A tray carries tooling cost; partitions carry labour cost on every single unit.' },
-          { term: 'Crossover point', text: 'Depends on your volume and labour cost, and it is worth calculating rather than guessing.' },
+          { term: 'Tooling versus labor', text: 'A tray carries tooling cost; partitions carry labor cost on every single unit.' },
+          { term: 'Crossover point', text: 'Depends on your volume and labor cost, and it is worth calculating rather than guessing.' },
         ],
         outro: [
           'We will quote both so the comparison is concrete — the trade-offs are set out on the [custom box inserts](/custom-box-inserts/) page.',
@@ -1608,9 +1608,9 @@ export const locations: LocationPage[] = [
       {
         heading: 'Specifications for volume work',
         list: [
-          { term: 'Partitioned corrugated cases', text: 'Where labour is available and volume is moderate.' },
+          { term: 'Partitioned corrugated cases', text: 'Where labor is available and volume is moderate.' },
           { term: 'Formed or folded trays', text: 'Where loading speed dominates.' },
-          { term: 'One-colour printing', text: 'Identification and handling marks only.' },
+          { term: 'One-color printing', text: 'Identification and handling marks only.' },
           { term: 'Consistent bundle counts', text: 'To make line stock and reconciliation straightforward.' },
         ],
       },
@@ -1625,7 +1625,7 @@ export const locations: LocationPage[] = [
       {
         q: 'Are partitions or trays cheaper?',
         a: [
-          'Partitions are cheaper to buy; trays are cheaper to use. Which wins depends on your volume and labour cost. We quote both against your actual quantity so the comparison is real rather than theoretical.',
+          'Partitions are cheaper to buy; trays are cheaper to use. Which wins depends on your volume and labor cost. We quote both against your actual quantity so the comparison is real rather than theoretical.',
         ],
       },
       {
@@ -1648,19 +1648,19 @@ export const locations: LocationPage[] = [
       },
     ],
     related: [
-      { path: '/custom-box-inserts/', title: 'Custom Box Inserts', why: 'Partition labour against tray tooling, compared directly.' },
+      { path: '/custom-box-inserts/', title: 'Custom Box Inserts', why: 'Partition labor against tray tooling, compared directly.' },
       { path: '/10-vial-kit-boxes/', title: '10-Vial Kit Boxes', why: 'The count where the partition-versus-tray decision starts to bite.' },
       { path: '/bacteriostatic-water-packaging-boxes/', title: 'Bacteriostatic Water Packaging Boxes', why: 'The highest-count case format we produce regularly.' },
     ],
     cta: {
       heading: 'Model the total cost, not the unit price',
-      body: 'Tell us your volume and roughly what assembly labour costs you. We will quote partitions and trays and show you where the crossover falls.',
+      body: 'Tell us your volume and roughly what assembly labor costs you. We will quote partitions and trays and show you where the crossover falls.',
       button: 'Compare insert costs',
     },
     seo: {
       title: 'Custom Peptide Packaging Indiana | High-Count Cases',
       description:
-        'Custom high-count peptide packaging shipped across Indiana, comparing partition labour against tray tooling so total cost per unit is clear.',
+        'Custom high-count peptide packaging shipped across Indiana, comparing partition labor against tray tooling so total cost per unit is clear.',
     },
   },
 
@@ -1773,7 +1773,7 @@ export const locations: LocationPage[] = [
       {
         heading: 'Pressure change and sealed packaging',
         body: [
-          'Anything sealed at one pressure and transported to another will try to equalise. In packaging that shows up in sealed blisters and in flexible components.',
+          'Anything sealed at one pressure and transported to another will try to equalize. In packaging that shows up in sealed blisters and in flexible components.',
         ],
         list: [
           { term: 'Sealed blisters flex', text: 'A pocket sealed at low altitude bulges at high altitude, and can stress the seal.' },
@@ -1782,7 +1782,7 @@ export const locations: LocationPage[] = [
           { term: 'Test the actual route', text: 'This is exactly the kind of effect that only appears in real transit.' },
         ],
         outro: [
-          'For most vial packaging an open formed tray removes the issue entirely — the difference between a tray and a sealed blister is set out on the [peptide boxes with blister or moulded tray](/peptide-boxes-blister-tray/) page.',
+          'For most vial packaging an open formed tray removes the issue entirely — the difference between a tray and a sealed blister is set out on the [peptide boxes with blister or molded tray](/peptide-boxes-blister-tray/) page.',
         ],
       },
       {
@@ -1861,7 +1861,7 @@ export const locations: LocationPage[] = [
     h1: 'Custom Peptide Packaging for Minnesota',
     summary: 'Sub-zero conditions — freezer-grade adhesives, hinge durability and packaging handled with gloves.',
     intro: [
-      'Minnesota takes the cold-weather packaging questions further than most. Where other cold-climate customers are dealing with refrigeration, enquiries here regularly involve sustained sub-zero storage and packaging handled by people wearing gloves.',
+      'Minnesota takes the cold-weather packaging questions further than most. Where other cold-climate customers are dealing with refrigeration, inquiries here regularly involve sustained sub-zero storage and packaging handled by people wearing gloves.',
       'Both of those change specific specification decisions, and both are straightforward once they are on the table.',
     ],
     sections: [

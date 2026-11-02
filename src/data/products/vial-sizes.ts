@@ -25,12 +25,12 @@ export const vialSizeProducts: Product[] = [
     images: [
       {
         file: '2ml-peptide-vial-boxes-1.png',
-        alt: 'Black rigid 2ml vial box with a clear moulded tray holding two small crimp-sealed vials',
-        caption: 'Rigid base with a clear moulded tray sized for two 2ml vials.',
+        alt: 'Black rigid 2ml vial box with a clear molded tray holding two small crimp-sealed vials',
+        caption: 'Rigid base with a clear molded tray sized for two 2ml vials.',
       },
       {
         file: '2ml-peptide-vial-boxes-2.png',
-        alt: 'Printed carton for five 2ml peptide vials shown with two labelled vials in a window opening',
+        alt: 'Printed carton for five 2ml peptide vials shown with two labeled vials in a window opening',
         caption: 'Five-count 2ml carton with a printed molecular pattern and cold-storage note.',
       },
       {
@@ -43,13 +43,13 @@ export const vialSizeProducts: Product[] = [
       {
         heading: 'What a 2ml vial actually needs from its box',
         body: [
-          'Typical 2ml serum vials sit close to 16 mm across the body and 35 mm to the top of the cap, though moulded and tubing vials from different suppliers vary by a millimetre or so. At that size, a cavity cut 2 mm too wide lets the vial rock; a cavity cut 1 mm too tight forces the packer to press the vial in, which risks the crimp seal.',
+          'Typical 2ml serum vials sit close to 16 mm across the body and 35 mm to the top of the cap, though molded and tubing vials from different suppliers vary by a millimeter or so. At that size, a cavity cut 2 mm too wide lets the vial rock; a cavity cut 1 mm too tight forces the packer to press the vial in, which risks the crimp seal.',
           'The practical target is a cavity that accepts the vial with light finger pressure and holds it when the box is inverted. We prototype that fit before tooling, because it is far cheaper to adjust a die line than to reprint a run of cartons that do not hold their contents.',
         ],
         list: [
           {
             term: 'Cavity clearance',
-            text: 'Usually a few tenths of a millimetre around the body diameter, adjusted for the insert material — foam compresses, paperboard does not.',
+            text: 'Usually a few tenths of a millimeter around the body diameter, adjusted for the insert material — foam compresses, paperboard does not.',
           },
           {
             term: 'Cap clearance',
@@ -89,13 +89,13 @@ export const vialSizeProducts: Product[] = [
         ],
       },
       {
-        heading: 'Dimensions and customisation',
+        heading: 'Dimensions and customization',
         body: [
-          'Everything is made to order, so there is no fixed size list. The dimensions below are the ones customers most often land on for 2ml formats, and they are a useful starting point rather than a catalogue.',
+          'Everything is made to order, so there is no fixed size list. The dimensions below are the ones customers most often land on for 2ml formats, and they are a useful starting point rather than a catalog.',
         ],
         list: [
           { term: 'Single 2ml vial carton', text: 'Commonly around 25 × 25 × 55 mm internal, depending on insert thickness.' },
-          { term: 'Two-vial carton', text: 'Commonly around 45 × 25 × 55 mm internal with a centre divider or twin-cavity insert.' },
+          { term: 'Two-vial carton', text: 'Commonly around 45 × 25 × 55 mm internal with a center divider or twin-cavity insert.' },
           { term: 'Five-vial carton', text: 'Commonly around 95 × 25 × 55 mm internal, or 55 × 50 × 55 mm for a two-row layout.' },
           { term: 'Rigid presentation box', text: 'Sized from the tray outward; the tray flange usually adds 6–10 mm on each axis.' },
         ],
@@ -119,11 +119,11 @@ export const vialSizeProducts: Product[] = [
           },
           {
             term: 'Rigid chipboard',
-            text: 'Wrapped greyboard for presentation boxes. Adds noticeable weight and cost, and suits gift-style or premium units.',
+            text: 'Wrapped grayboard for presentation boxes. Adds noticeable weight and cost, and suits gift-style or premium units.',
           },
           {
             term: 'Recyclable paper-based stock',
-            text: 'Paper substrates that go into standard kerbside paper streams once any non-paper insert is removed.',
+            text: 'Paper substrates that go into standard curbside paper streams once any non-paper insert is removed.',
           },
         ],
         outro: [
@@ -145,7 +145,7 @@ export const vialSizeProducts: Product[] = [
             text: 'A milled cavity that grips the whole vial body. Best when the pack will be posted on its own or when presentation matters.',
           },
           {
-            term: 'Moulded or blister tray',
+            term: 'Molded or blister tray',
             text: 'A vacuum-formed pocket per vial. Chosen when vials need to be visible, individually seated, or held in a fixed orientation.',
           },
         ],
@@ -159,9 +159,9 @@ export const vialSizeProducts: Product[] = [
           'A 2ml carton gives you very little surface area, and a lot of it is taken up by folds. Printing decisions matter more here than on any other size we produce.',
         ],
         list: [
-          { term: 'CMYK process', text: 'Full-colour photographic and gradient artwork across all panels.' },
-          { term: 'PMS spot colour', text: 'Recommended when a brand colour must stay consistent across repeat runs; small panels make shifts obvious.' },
-          { term: 'One-colour printing', text: 'Cost-effective for clinical, text-led designs where the board colour is the background.' },
+          { term: 'CMYK process', text: 'Full-color photographic and gradient artwork across all panels.' },
+          { term: 'PMS spot color', text: 'Recommended when a brand color must stay consistent across repeat runs; small panels make shifts obvious.' },
+          { term: 'One-color printing', text: 'Cost-effective for clinical, text-led designs where the board color is the background.' },
           { term: 'Inside printing', text: 'Possible, though on a carton this size the inside is barely seen; consider a printed insert instead.' },
         ],
         outro: [
@@ -175,7 +175,7 @@ export const vialSizeProducts: Product[] = [
         ],
         list: [
           { term: 'Matte lamination', text: 'Reduces glare and makes small text easier to read under retail lighting.' },
-          { term: 'Gloss lamination', text: 'Lifts colour saturation; useful when the artwork is image-led.' },
+          { term: 'Gloss lamination', text: 'Lifts color saturation; useful when the artwork is image-led.' },
           { term: 'Soft-touch coating', text: 'A velvety surface that reads as premium in the hand — noticeable even on a small pack.' },
           { term: 'Spot UV', text: 'Best confined to a logo or a single graphic element; fine detail can fill in at this scale.' },
           { term: 'Foil stamping', text: 'Effective on a logo or rule. Very small foil type can lose definition, so we advise on minimum stroke width.' },
@@ -200,7 +200,7 @@ export const vialSizeProducts: Product[] = [
       {
         heading: 'How ordering works',
         body: [
-          'The path from enquiry to delivery is the same for every size, but for 2ml we usually insist on a physical fit check before production.',
+          'The path from inquiry to delivery is the same for every size, but for 2ml we usually insist on a physical fit check before production.',
         ],
         list: [
           { term: '1. Share your vial', text: 'Send measurements, a supplier drawing, or post us a sample vial. A sample is always the most reliable input.' },
@@ -217,10 +217,10 @@ export const vialSizeProducts: Product[] = [
         heading: 'Artwork guidance for 2ml boxes',
         list: [
           { text: 'Work on the die line we supply — panel sizes on a small carton are unforgiving.' },
-          { text: 'Extend background colour at least 3 mm beyond the trim on every edge.' },
+          { text: 'Extend background color at least 3 mm beyond the trim on every edge.' },
           { text: 'Keep essential text and barcodes 3–4 mm clear of folds and creases.' },
           { text: 'Supply artwork as print-ready PDF with fonts outlined and images at 300 dpi at final size.' },
-          { text: 'Use CMYK for process colour and name any spot colours explicitly rather than converting them.' },
+          { text: 'Use CMYK for process color and name any spot colors explicitly rather than converting them.' },
         ],
         outro: [
           'Barcodes on a 2ml panel need care: reducing a symbol below its recommended magnification causes scan failures that only appear at retail. We flag this at proofing.',
@@ -232,7 +232,7 @@ export const vialSizeProducts: Product[] = [
           'Every 2ml order is checked against the approved proof and the approved physical sample, not just the artwork file.',
         ],
         list: [
-          { text: 'Colour is checked against the signed proof or supplied PMS reference at intervals through the run.' },
+          { text: 'Color is checked against the signed proof or supplied PMS reference at intervals through the run.' },
           { text: 'Cut and crease positions are verified against the die line to keep panels square.' },
           { text: 'Insert cavities are fit-tested with a sample vial from the same batch of tooling.' },
           { text: 'Glue seams are pull-checked so cartons do not open in transit.' },
@@ -262,8 +262,8 @@ export const vialSizeProducts: Product[] = [
       { label: 'Structures', value: 'Straight tuck end, reverse tuck end, sleeve and tray, two-piece, rigid magnetic' },
       { label: 'Materials', value: 'SBS paperboard, kraft paperboard, rigid chipboard, recyclable paper-based stock' },
       { label: 'Board caliper', value: 'Specified per structure and count after sample approval' },
-      { label: 'Inserts', value: 'Die-cut paperboard, EVA foam, moulded/blister tray, paperboard partitions' },
-      { label: 'Printing', value: 'CMYK process, PMS spot colour, one-colour, inside printing' },
+      { label: 'Inserts', value: 'Die-cut paperboard, EVA foam, molded/blister tray, paperboard partitions' },
+      { label: 'Printing', value: 'CMYK process, PMS spot color, one-color, inside printing' },
       { label: 'Finishes', value: 'Matte or gloss lamination, soft-touch, spot UV, foil, emboss, deboss, aqueous coating' },
       { label: 'Artwork format', value: 'Print-ready PDF on our supplied die line' },
       { label: 'Sample', value: 'Physical fit sample recommended before production' },
@@ -291,7 +291,7 @@ export const vialSizeProducts: Product[] = [
       {
         q: 'How small can text be printed on a 2ml carton?',
         a: [
-          'Legibility depends on the typeface, the colour contrast and the coating, so we advise on your specific artwork rather than quoting a single number. Solid dark text on a light background survives reduction far better than light text reversed out of a dark panel.',
+          'Legibility depends on the typeface, the color contrast and the coating, so we advise on your specific artwork rather than quoting a single number. Solid dark text on a light background survives reduction far better than light text reversed out of a dark panel.',
         ],
       },
       {
@@ -345,7 +345,7 @@ export const vialSizeProducts: Product[] = [
       {
         path: '/peptide-boxes-cardboard-insert/',
         title: 'Peptide Boxes with Cardboard Insert',
-        why: 'The lowest-cost way to immobilise a short vial, and fully recyclable with the carton.',
+        why: 'The lowest-cost way to immobilize a short vial, and fully recyclable with the carton.',
       },
       {
         path: '/3ml-peptide-vial-boxes/',
@@ -368,8 +368,8 @@ export const vialSizeProducts: Product[] = [
       capacity: '1–10 vials',
       boxStyle: 'Tuck end, sleeve and tray, rigid',
       materials: ['SBS paperboard', 'Kraft paperboard', 'Rigid chipboard', 'Recyclable paper-based'],
-      inserts: ['Die-cut paperboard', 'EVA foam', 'Moulded/blister tray'],
-      printing: ['CMYK', 'PMS', 'One-colour', 'Inside printing'],
+      inserts: ['Die-cut paperboard', 'EVA foam', 'Molded/blister tray'],
+      printing: ['CMYK', 'PMS', 'One-color', 'Inside printing'],
       finishes: ['Matte lamination', 'Gloss lamination', 'Soft-touch', 'Spot UV', 'Foil', 'Emboss', 'Deboss'],
     },
   },
@@ -389,7 +389,7 @@ export const vialSizeProducts: Product[] = [
     images: [
       {
         file: '3ml-peptide-vial-boxes-1.png',
-        alt: 'Black two-piece 3ml vial box shown open with a clear moulded tray holding two vials',
+        alt: 'Black two-piece 3ml vial box shown open with a clear molded tray holding two vials',
         caption: 'Two-piece box with a clear tray, shown lid-off with the tray seated in the base.',
       },
       {
@@ -407,7 +407,7 @@ export const vialSizeProducts: Product[] = [
       {
         heading: 'Why 3ml sits awkwardly between two sizes',
         body: [
-          'A common 3ml vial runs close to 16 mm across the body with a height near 45 mm, against roughly 35 mm for a 2ml in the same family. Ten millimetres does not sound like much, but in a carton it is the difference between a vial sitting inside the insert and a vial sitting on top of it.',
+          'A common 3ml vial runs close to 16 mm across the body with a height near 45 mm, against roughly 35 mm for a 2ml in the same family. Ten millimeters does not sound like much, but in a carton it is the difference between a vial sitting inside the insert and a vial sitting on top of it.',
           'The other complication is supplier drift. Two vials both sold as 3ml can differ in shoulder profile, neck length and cap diameter. Cavities cut to one supplier\'s shoulder can grip the next supplier\'s vial too high, which puts load on the crimp instead of the glass body.',
         ],
         list: [
@@ -449,7 +449,7 @@ export const vialSizeProducts: Product[] = [
         list: [
           { term: 'SBS paperboard', text: 'Strong enough for counts up to about six vials, with a print surface that handles fine type and gradients.' },
           { term: 'Rigid chipboard', text: 'The right answer when the box is the presentation and you want the walls to stay perfectly square.' },
-          { term: 'Kraft paperboard', text: 'Suits a stripped-back look; combine with one-colour printing rather than fighting the board tone.' },
+          { term: 'Kraft paperboard', text: 'Suits a stripped-back look; combine with one-color printing rather than fighting the board tone.' },
           { term: 'Recyclable paper-based stock', text: 'Where the whole pack needs to go into a paper recycling stream, paired with a paperboard insert rather than foam.' },
         ],
         outro: [
@@ -463,9 +463,9 @@ export const vialSizeProducts: Product[] = [
         ],
         list: [
           { term: 'Full-depth foam block', text: 'A milled cavity that surrounds most of the vial body. The most secure option and the best-looking when the box is opened.' },
-          { term: 'Die-cut platform', text: 'A raised paperboard deck with a punched hole. Light, recyclable and fine for boxes travelling inside an outer case.' },
+          { term: 'Die-cut platform', text: 'A raised paperboard deck with a punched hole. Light, recyclable and fine for boxes traveling inside an outer case.' },
           { term: 'Twin-wall partitions', text: 'Folded paperboard cells for multi-count boxes; each vial sits in its own compartment with no shared walls.' },
-          { term: 'Moulded tray', text: 'Ideal where vials must be visible through a window or presented at a consistent angle.' },
+          { term: 'Molded tray', text: 'Ideal where vials must be visible through a window or presented at a consistent angle.' },
         ],
         outro: [
           'For six vials and up, partitions usually beat a single large foam block on cost without giving up much protection — the reasoning is set out in our note on [how custom inserts reduce vial movement](/blog/how-custom-inserts-reduce-vial-movement/).',
@@ -475,8 +475,8 @@ export const vialSizeProducts: Product[] = [
         heading: 'Print options',
         list: [
           { term: 'CMYK process', text: 'For photographic backgrounds, gradients and molecular graphics.' },
-          { term: 'PMS spot colour', text: 'Holds a brand colour steady across reprints — worth it if the carton sits beside others in a range.' },
-          { term: 'Two-colour', text: 'A spot brand colour plus black covers most clinical layouts at lower cost than full process.' },
+          { term: 'PMS spot color', text: 'Holds a brand color steady across reprints — worth it if the carton sits beside others in a range.' },
+          { term: 'Two-color', text: 'A spot brand color plus black covers most clinical layouts at lower cost than full process.' },
           { term: 'Inside printing', text: 'Works well on a 3ml box because the inner lid is visible when the vials are lifted out.' },
         ],
       },
@@ -486,7 +486,7 @@ export const vialSizeProducts: Product[] = [
           { term: 'Matte lamination', text: 'A calm, clinical surface that resists fingerprints.' },
           { term: 'Soft-touch coating', text: 'Adds perceived value on presentation boxes; pairs well with foil.' },
           { term: 'Spot UV', text: 'Use on a logo or a single graphic device over a matte base for contrast.' },
-          { term: 'Foil stamping', text: 'Effective on the lid of a two-piece or rigid box in gold, silver or a coloured foil.' },
+          { term: 'Foil stamping', text: 'Effective on the lid of a two-piece or rigid box in gold, silver or a colored foil.' },
           { term: 'Embossing and debossing', text: 'Best on rigid board, where there is enough thickness to hold the impression cleanly.' },
           { term: 'Aqueous coating', text: 'A light protective seal where lamination is not wanted for recyclability reasons.' },
         ],
@@ -514,12 +514,12 @@ export const vialSizeProducts: Product[] = [
         heading: 'Artwork notes specific to this size',
         list: [
           { text: 'Long single-row cartons have a very shallow front panel — check that your logo lock-up still works at that proportion.' },
-          { text: 'If the box has a tray, remember the tray flange hides a few millimetres of the base panel.' },
+          { text: 'If the box has a tray, remember the tray flange hides a few millimeters of the base panel.' },
           { text: 'Place batch and lot fields where they will not be obscured by a tuck flap.' },
           { text: 'Supply print-ready PDF, fonts outlined, 300 dpi images, 3 mm bleed.' },
         ],
         outro: [
-          'Full file requirements, including how we handle spot colours and overprint, are on the [artwork guidelines for print files](/artwork-guidelines/) page.',
+          'Full file requirements, including how we handle spot colors and overprint, are on the [artwork guidelines for print files](/artwork-guidelines/) page.',
         ],
       },
       {
@@ -528,7 +528,7 @@ export const vialSizeProducts: Product[] = [
           { text: 'Approved proof and approved physical sample are both used as references during the run.' },
           { text: 'Cavity depth is checked on multi-depth inserts so both vial heights seat correctly.' },
           { text: 'Partition cells are spot-checked for square assembly.' },
-          { text: 'Colour is monitored against the signed proof or PMS reference.' },
+          { text: 'Color is monitored against the signed proof or PMS reference.' },
           { text: 'Finished cartons are counted and inspected before packing.' },
         ],
       },
@@ -549,8 +549,8 @@ export const vialSizeProducts: Product[] = [
       { label: 'Layout options', value: 'Single row, two-row, dual-depth insert for mixed 2ml/3ml' },
       { label: 'Structures', value: 'Tuck end, two-piece lid and base, sleeve and tray, rigid magnetic' },
       { label: 'Materials', value: 'SBS paperboard, kraft paperboard, rigid chipboard, recyclable paper-based stock' },
-      { label: 'Inserts', value: 'EVA foam, die-cut paperboard, partitions, moulded tray' },
-      { label: 'Printing', value: 'CMYK, PMS spot, two-colour, inside printing' },
+      { label: 'Inserts', value: 'EVA foam, die-cut paperboard, partitions, molded tray' },
+      { label: 'Printing', value: 'CMYK, PMS spot, two-color, inside printing' },
       { label: 'Finishes', value: 'Matte or gloss lamination, soft-touch, spot UV, foil, emboss, deboss, aqueous' },
       { label: 'Sample', value: 'Fit sample recommended, and required for dual-depth inserts' },
       { label: 'Contents supplied', value: 'Empty packaging only — no vials, no vial contents' },
@@ -595,7 +595,7 @@ export const vialSizeProducts: Product[] = [
       {
         q: 'How accurate does my vial measurement need to be?',
         a: [
-          'To a tenth of a millimetre on the body diameter and cap diameter if you are measuring with callipers. If you only have a ruler, send us a vial instead — the cost of postage is far lower than the cost of a mis-cut insert.',
+          'To a tenth of a millimeter on the body diameter and cap diameter if you are measuring with callipers. If you only have a ruler, send us a vial instead — the cost of postage is far lower than the cost of a mis-cut insert.',
         ],
       },
       {
@@ -613,7 +613,7 @@ export const vialSizeProducts: Product[] = [
       {
         q: 'Do you produce matching labels for the vials themselves?',
         a: [
-          'Yes. Vial labels are produced alongside the cartons so the two match in colour and finish. See [custom peptide vial labels](/custom-peptide-vial-labels/) for materials and adhesive options.',
+          'Yes. Vial labels are produced alongside the cartons so the two match in color and finish. See [custom peptide vial labels](/custom-peptide-vial-labels/) for materials and adhesive options.',
         ],
       },
     ],
@@ -654,8 +654,8 @@ export const vialSizeProducts: Product[] = [
       capacity: '1–10 vials',
       boxStyle: 'Tuck end, two-piece, sleeve and tray, rigid',
       materials: ['SBS paperboard', 'Kraft paperboard', 'Rigid chipboard', 'Recyclable paper-based'],
-      inserts: ['EVA foam', 'Die-cut paperboard', 'Partitions', 'Moulded tray'],
-      printing: ['CMYK', 'PMS', 'Two-colour', 'Inside printing'],
+      inserts: ['EVA foam', 'Die-cut paperboard', 'Partitions', 'Molded tray'],
+      printing: ['CMYK', 'PMS', 'Two-color', 'Inside printing'],
       finishes: ['Matte lamination', 'Soft-touch', 'Spot UV', 'Foil', 'Emboss', 'Deboss', 'Aqueous'],
     },
   },
@@ -669,18 +669,18 @@ export const vialSizeProducts: Product[] = [
     summary:
       'Cartons for the most widely used vial format, balancing printed panel area, protection and per-unit cost across single and multi-count packs.',
     intro: [
-      '5ml is the format most peptide suppliers standardise on, and it is the easiest size to package well. The vial is wide enough to sit stably, tall enough for an insert to grip properly, and the resulting carton has genuine panel area to print on.',
+      '5ml is the format most peptide suppliers standardize on, and it is the easiest size to package well. The vial is wide enough to sit stably, tall enough for an insert to grip properly, and the resulting carton has genuine panel area to print on.',
       'That makes the design conversation less about physics and more about economics: how much protection the pack really needs, how much of the budget belongs on the outside of the box, and how many vials should share one carton.',
     ],
     images: [
       {
         file: '5ml-peptide-vial-boxes-1.png',
-        alt: 'Teal and white 5ml vial carton standing beside a labelled 5ml peptide vial',
+        alt: 'Teal and white 5ml vial carton standing beside a labeled 5ml peptide vial',
         caption: 'Single-vial carton with the matching vial label produced in the same run.',
       },
       {
         file: '5ml-peptide-vial-boxes-2.png',
-        alt: 'White 5ml peptide carton with barcode and batch panel shown next to a lyophilised 5ml vial',
+        alt: 'White 5ml peptide carton with barcode and batch panel shown next to a lyophilized 5ml vial',
         caption: 'Clinical layout with dedicated space for lot, expiry and barcode.',
       },
     ],
@@ -703,7 +703,7 @@ export const vialSizeProducts: Product[] = [
           { term: 'Research suppliers', text: 'High-volume single-vial cartons where print cost per unit is the deciding factor.' },
           { term: 'Compounding and clinic supply', text: 'Cartons with clear space for pharmacy-applied labels.' },
           { term: 'Private-label brands', text: 'Ten-count retail boxes with a strong front panel and a window.' },
-          { term: 'Distributors', text: 'Plain or lightly printed cartons that are labelled downstream.' },
+          { term: 'Distributors', text: 'Plain or lightly printed cartons that are labeled downstream.' },
         ],
         outro: [
           'If your product will be resold rather than shipped direct, the presentation options on the [peptide box styles](/peptide-box-styles/) hub are worth reviewing before you settle on a plain tuck carton.',
@@ -719,7 +719,7 @@ export const vialSizeProducts: Product[] = [
           { term: 'Two vials', text: 'Commonly around 55 × 30 × 55 mm internal.' },
           { term: 'Five vials, single row', text: 'Commonly around 125 × 30 × 55 mm internal.' },
           { term: 'Ten vials, two rows of five', text: 'Commonly around 125 × 60 × 55 mm internal.' },
-          { term: 'Ten vials, 5 × 2 tray', text: 'A moulded or paperboard tray inside a two-piece box for retail display.' },
+          { term: 'Ten vials, 5 × 2 tray', text: 'A molded or paperboard tray inside a two-piece box for retail display.' },
         ],
         outro: [
           'Ten-count 5ml boxes are the point at which the pack gets heavy enough to justify a stronger structure. Our [10-vial kit boxes](/10-vial-kit-boxes/) page covers that layout in detail.',
@@ -732,7 +732,7 @@ export const vialSizeProducts: Product[] = [
         ],
         list: [
           { term: 'SBS paperboard', text: 'The default. Clean white surface, sharp print, adequate stiffness up to ten vials.' },
-          { term: 'Kraft paperboard', text: 'For brands that want an unbleached look. Best with one- or two-colour artwork.' },
+          { term: 'Kraft paperboard', text: 'For brands that want an unbleached look. Best with one- or two-color artwork.' },
           { term: 'Rigid chipboard', text: 'Where the box is a keepsake or a display item rather than a transit carton.' },
           { term: 'Corrugated board', text: 'Only for outer cases and multi-unit shippers, not for the primary carton.' },
           { term: 'Recyclable paper-based stock', text: 'Available across all of the above where the whole pack must stay in a paper stream.' },
@@ -747,7 +747,7 @@ export const vialSizeProducts: Product[] = [
           { term: 'Die-cut paperboard platform', text: 'Sufficient for the large majority of 5ml packs that travel inside an outer case. Cheapest and fully recyclable.' },
           { term: 'Folded partitions', text: 'For multi-count boxes, giving each vial its own cell so glass never touches glass.' },
           { term: 'EVA foam', text: 'For packs posted individually, or where a premium unboxing is part of the proposition.' },
-          { term: 'Moulded tray', text: 'For window boxes and display packs where the vials need to sit at a consistent height and angle.' },
+          { term: 'Molded tray', text: 'For window boxes and display packs where the vials need to sit at a consistent height and angle.' },
         ],
         outro: [
           'For counts above four, partitions usually give better value than a single foam block — the [custom box inserts](/custom-box-inserts/) page sets out how the two compare on cost and on protection.',
@@ -759,9 +759,9 @@ export const vialSizeProducts: Product[] = [
           'A 5ml panel is large enough to carry a real design, which is why this is the size where print specification pays off most visibly.',
         ],
         list: [
-          { term: 'CMYK process', text: 'Full-colour artwork with photographic or gradient backgrounds.' },
-          { term: 'PMS spot colour', text: 'Essential if the carton sits next to other products in the same brand family.' },
-          { term: 'One- and two-colour', text: 'Keeps cost down on high-volume research and distributor cartons.' },
+          { term: 'CMYK process', text: 'Full-color artwork with photographic or gradient backgrounds.' },
+          { term: 'PMS spot color', text: 'Essential if the carton sits next to other products in the same brand family.' },
+          { term: 'One- and two-color', text: 'Keeps cost down on high-volume research and distributor cartons.' },
           { term: 'Inside printing', text: 'A printed inner panel adds perceived value at modest cost on retail packs.' },
         ],
       },
@@ -769,10 +769,10 @@ export const vialSizeProducts: Product[] = [
         heading: 'Finishing options',
         list: [
           { term: 'Matte lamination', text: 'The most common choice; understated and fingerprint-resistant.' },
-          { term: 'Gloss lamination', text: 'Higher colour saturation, better for image-led artwork.' },
+          { term: 'Gloss lamination', text: 'Higher color saturation, better for image-led artwork.' },
           { term: 'Soft-touch coating', text: 'A tactile upgrade that customers notice immediately.' },
           { term: 'Spot UV', text: 'Gloss detail over a matte base; effective on logos and molecular graphics.' },
-          { term: 'Foil stamping', text: 'Metallic or coloured foil on the logo or a rule.' },
+          { term: 'Foil stamping', text: 'Metallic or colored foil on the logo or a rule.' },
           { term: 'Embossing and debossing', text: 'Adds a physical dimension to the front panel.' },
           { term: 'Aqueous coating', text: 'Light protection without a plastic laminate film.' },
         ],
@@ -796,7 +796,7 @@ export const vialSizeProducts: Product[] = [
           { term: '1. Vial and count', text: 'Confirm the vial dimensions and how many go in each box.' },
           { term: '2. Specification and quote', text: 'We propose structure, insert, material and finishing, and quote against your quantity.' },
           { term: '3. Die line', text: 'A flat die line is issued for your designer to work onto.' },
-          { term: '4. Digital proof and sample', text: 'Proof for colour and layout, physical sample for fit and feel.' },
+          { term: '4. Digital proof and sample', text: 'Proof for color and layout, physical sample for fit and feel.' },
           { term: '5. Production and delivery', text: 'Printed, cut, glued, counted and shipped flat.' },
         ],
       },
@@ -812,7 +812,7 @@ export const vialSizeProducts: Product[] = [
       {
         heading: 'Quality control',
         list: [
-          { text: 'Colour is checked against the approved proof or PMS reference throughout the run.' },
+          { text: 'Color is checked against the approved proof or PMS reference throughout the run.' },
           { text: 'Fit is verified using a sample vial before full production is released.' },
           { text: 'Registration between print and die-cut is monitored, which matters most on window cartons.' },
           { text: 'Glue seams are pull-tested.' },
@@ -838,8 +838,8 @@ export const vialSizeProducts: Product[] = [
       { label: 'Common capacities', value: '1, 2, 5 or 10 vials per box' },
       { label: 'Structures', value: 'Straight and reverse tuck end, auto-lock bottom, window carton, two-piece, rigid' },
       { label: 'Materials', value: 'SBS paperboard, kraft paperboard, rigid chipboard, recyclable paper-based stock' },
-      { label: 'Inserts', value: 'Die-cut paperboard, partitions, EVA foam, moulded tray' },
-      { label: 'Printing', value: 'CMYK, PMS spot, one- and two-colour, inside printing' },
+      { label: 'Inserts', value: 'Die-cut paperboard, partitions, EVA foam, molded tray' },
+      { label: 'Printing', value: 'CMYK, PMS spot, one- and two-color, inside printing' },
       { label: 'Finishes', value: 'Matte or gloss lamination, soft-touch, spot UV, foil, emboss, deboss, aqueous' },
       { label: 'Window option', value: 'Die-cut opening with clear film patch' },
       { label: 'Matching labels', value: 'Vial labels can be produced to match the carton' },
@@ -879,7 +879,7 @@ export const vialSizeProducts: Product[] = [
       {
         q: 'What is the most cost-effective 5ml specification?',
         a: [
-          'An SBS straight tuck end carton, one- or two-colour printing, matte lamination and a die-cut paperboard insert. That combination covers the majority of high-volume research and distributor work.',
+          'An SBS straight tuck end carton, one- or two-color printing, matte lamination and a die-cut paperboard insert. That combination covers the majority of high-volume research and distributor work.',
         ],
       },
       {
@@ -897,7 +897,7 @@ export const vialSizeProducts: Product[] = [
       {
         q: 'Will you tell me if my design has a production problem?',
         a: [
-          'Yes. Preflight checks cover bleed, resolution, colour space, fold clearance and registration risk. What we do not do is assess whether your content meets any regulatory requirement.',
+          'Yes. Preflight checks cover bleed, resolution, color space, fold clearance and registration risk. What we do not do is assess whether your content meets any regulatory requirement.',
         ],
       },
       {
@@ -944,8 +944,8 @@ export const vialSizeProducts: Product[] = [
       capacity: '1–10 vials',
       boxStyle: 'Tuck end, auto-lock, window, two-piece, rigid',
       materials: ['SBS paperboard', 'Kraft paperboard', 'Rigid chipboard', 'Recyclable paper-based'],
-      inserts: ['Die-cut paperboard', 'Partitions', 'EVA foam', 'Moulded tray'],
-      printing: ['CMYK', 'PMS', 'One-colour', 'Two-colour', 'Inside printing'],
+      inserts: ['Die-cut paperboard', 'Partitions', 'EVA foam', 'Molded tray'],
+      printing: ['CMYK', 'PMS', 'One-color', 'Two-color', 'Inside printing'],
       finishes: ['Matte lamination', 'Gloss lamination', 'Soft-touch', 'Spot UV', 'Foil', 'Emboss', 'Deboss', 'Aqueous'],
     },
   },
@@ -965,12 +965,12 @@ export const vialSizeProducts: Product[] = [
     images: [
       {
         file: '10ml-peptide-vial-boxes-1.png',
-        alt: 'White and teal 10ml peptide carton standing beside a 10ml lyophilised vial with a silver seal',
+        alt: 'White and teal 10ml peptide carton standing beside a 10ml lyophilized vial with a silver seal',
         caption: 'Single 10ml carton with printed storage and batch fields on the side panel.',
       },
       {
         file: '10ml-peptide-vial-boxes-2.png',
-        alt: 'Navy and gold 10ml vial carton photographed next to a matching labelled 10ml glass vial',
+        alt: 'Navy and gold 10ml vial carton photographed next to a matching labeled 10ml glass vial',
         caption: 'Taller carton proportions needed to clear a 10ml vial and its cap.',
       },
       {
@@ -999,7 +999,7 @@ export const vialSizeProducts: Product[] = [
           { term: 'Multi-dose research vials', text: 'Single-vial cartons with substantial printed information panels.' },
           { term: 'Bulk and bacteriostatic diluent supply', text: 'Ten- and twelve-count cases; see [bacteriostatic water packaging boxes](/bacteriostatic-water-packaging-boxes/) for that specific format.' },
           { term: 'Clinic and compounding supply', text: 'Cartons designed to be opened repeatedly and stored on a shelf.' },
-          { term: 'Distributor cases', text: 'Plain or lightly printed cartons intended to be over-labelled downstream.' },
+          { term: 'Distributor cases', text: 'Plain or lightly printed cartons intended to be over-labeled downstream.' },
         ],
       },
       {
@@ -1039,7 +1039,7 @@ export const vialSizeProducts: Product[] = [
         list: [
           { term: 'Full-depth EVA foam', text: 'A milled cavity supporting most of the vial body. The most protective option, and the one we recommend for individually posted packs.' },
           { term: 'Twin-wall partitions', text: 'For multi-count boxes. Each vial sits in its own cell, and the cell walls also stiffen the carton.' },
-          { term: 'Deep-draw moulded tray', text: 'A formed pocket per vial, useful when the pack is displayed or when vials must stay upright during handling.' },
+          { term: 'Deep-draw molded tray', text: 'A formed pocket per vial, useful when the pack is displayed or when vials must stay upright during handling.' },
           { term: 'Die-cut paperboard', text: 'Workable for a single vial inside an outer case, but we generally advise a doubled or laminated platform rather than a single layer.' },
         ],
         outro: [
@@ -1052,9 +1052,9 @@ export const vialSizeProducts: Product[] = [
           'A 10ml carton gives you the most printable area of any single-vial format, which changes what is worth doing.',
         ],
         list: [
-          { term: 'CMYK process', text: 'Full-colour artwork with room for photographic or scientific imagery.' },
-          { term: 'PMS spot colour', text: 'Keeps a brand colour consistent across a range of sizes.' },
-          { term: 'One-colour printing', text: 'Common on research and distributor cartons where information matters more than styling.' },
+          { term: 'CMYK process', text: 'Full-color artwork with room for photographic or scientific imagery.' },
+          { term: 'PMS spot color', text: 'Keeps a brand color consistent across a range of sizes.' },
+          { term: 'One-color printing', text: 'Common on research and distributor cartons where information matters more than styling.' },
           { term: 'Inside printing', text: 'Space for handling notes or reconstitution guidance that you author and approve.' },
         ],
       },
@@ -1062,7 +1062,7 @@ export const vialSizeProducts: Product[] = [
         heading: 'Finishing on heavier packs',
         list: [
           { term: 'Matte lamination', text: 'Also adds a small amount of scuff resistance, which matters on a box that is handled repeatedly.' },
-          { term: 'Gloss lamination', text: 'Maximum colour impact; shows handling marks more readily.' },
+          { term: 'Gloss lamination', text: 'Maximum color impact; shows handling marks more readily.' },
           { term: 'Soft-touch coating', text: 'A premium feel on rigid presentation boxes.' },
           { term: 'Spot UV', text: 'Detail highlight over a matte base.' },
           { term: 'Foil stamping', text: 'Works well on the larger panel area available at this size.' },
@@ -1105,7 +1105,7 @@ export const vialSizeProducts: Product[] = [
           { text: 'Cavity depth is measured against the approved sample, not just cavity diameter.' },
           { text: 'Loaded cartons are checked for lid clearance so the cap is never compressed.' },
           { text: 'Auto-lock bottoms are function-tested by erecting and loading sample cartons.' },
-          { text: 'Colour is checked against the signed proof or PMS reference through the run.' },
+          { text: 'Color is checked against the signed proof or PMS reference through the run.' },
           { text: 'Partition assemblies are checked for square, since a racked cell lets the vial lean.' },
         ],
       },
@@ -1131,9 +1131,9 @@ export const vialSizeProducts: Product[] = [
       { label: 'Common capacities', value: '1, 2, 5, 10 or 12 vials per box' },
       { label: 'Structures', value: 'Auto-lock bottom, tuck end, two-piece, sleeve and tray, rigid, corrugated case' },
       { label: 'Materials', value: 'Heavier SBS paperboard, rigid chipboard, corrugated board, kraft, recyclable paper-based' },
-      { label: 'Inserts', value: 'Full-depth EVA foam, twin-wall partitions, deep-draw moulded tray, laminated die-cut platform' },
+      { label: 'Inserts', value: 'Full-depth EVA foam, twin-wall partitions, deep-draw molded tray, laminated die-cut platform' },
       { label: 'Cavity support', value: 'Specified to at least half the vial height for foam and tray inserts' },
-      { label: 'Printing', value: 'CMYK, PMS spot, one-colour, inside printing' },
+      { label: 'Printing', value: 'CMYK, PMS spot, one-color, inside printing' },
       { label: 'Finishes', value: 'Matte or gloss lamination, soft-touch, spot UV, foil, emboss, deboss, aqueous' },
       { label: 'Sample', value: 'Physical vial sample strongly recommended before tooling' },
       { label: 'Contents supplied', value: 'Empty packaging only — no vials, no vial contents' },
@@ -1154,11 +1154,11 @@ export const vialSizeProducts: Product[] = [
       {
         q: 'Can you match a 10ml carton to our existing 5ml design?',
         a: [
-          'Yes. The die line will be new because the proportions change, but we can carry the same colours, typography and finishing across so the two sit together as a range.',
+          'Yes. The die line will be new because the proportions change, but we can carry the same colors, typography and finishing across so the two sit together as a range.',
         ],
       },
       {
-        q: 'What foam density do you use?',
+        q: 'What foam density works for a 10ml vial?',
         a: [
           'It depends on the vial weight and how the pack travels; a foam that is too soft lets a heavy vial settle over time, and one that is too firm makes the vial difficult to remove. We select it against your vial and confirm it on the physical sample.',
         ],
@@ -1196,7 +1196,7 @@ export const vialSizeProducts: Product[] = [
       {
         q: 'Do you supply 10ml vials?',
         a: [
-          'No. We manufacture packaging only. Vials, closures, contents and any labelling decisions about them are yours.',
+          'No. We manufacture packaging only. Vials, closures, contents and any labeling decisions about them are yours.',
         ],
       },
     ],
@@ -1238,7 +1238,7 @@ export const vialSizeProducts: Product[] = [
       boxStyle: 'Auto-lock, two-piece, sleeve and tray, rigid, corrugated case',
       materials: ['Heavier SBS paperboard', 'Rigid chipboard', 'Corrugated board', 'Kraft paperboard', 'Recyclable paper-based'],
       inserts: ['Full-depth EVA foam', 'Twin-wall partitions', 'Deep-draw tray', 'Laminated die-cut'],
-      printing: ['CMYK', 'PMS', 'One-colour', 'Inside printing'],
+      printing: ['CMYK', 'PMS', 'One-color', 'Inside printing'],
       finishes: ['Matte lamination', 'Gloss lamination', 'Soft-touch', 'Spot UV', 'Foil', 'Emboss', 'Deboss', 'Aqueous'],
     },
   },

@@ -29,7 +29,7 @@ furtherReading:
     title: 'Packaging Considerations for Temperature-Sensitive Shipments'
 ---
 
-When a parcel arrives with broken glass in it, the natural assumption is that it was dropped. Sometimes it was. More often, nothing dramatic happened at all — the package simply spent several hours vibrating on a belt or in a vehicle, and a vial that was free to move by two millimetres moved by two millimetres several hundred thousand times.
+When a parcel arrives with broken glass in it, the natural assumption is that it was dropped. Sometimes it was. More often, nothing dramatic happened at all — the package simply spent several hours vibrating on a belt or in a vehicle, and a vial that was free to move by two millimeters moved by two millimeters several hundred thousand times.
 
 ## Two different failure modes
 

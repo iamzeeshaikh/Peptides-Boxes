@@ -210,7 +210,7 @@ const jsonLd = product
           </div>
         </div>
 
-        <PackagingConfigurator productName={product.name} id="product-configurator" />
+        <PackagingConfigurator productName={product.name} id="product-design" image={{ file: product.images[0].file, alt: product.images[0].alt }} />
 
         <CtaBand
           heading={product.cta.heading}
@@ -261,7 +261,7 @@ const jsonLd = product
           </div>
         </section>
 
-        <PackagingConfigurator productName={category.name} id="category-configurator" />
+        <PackagingConfigurator productName={category.name} id="category-design" image={categoryProducts[0] ? { file: categoryProducts[0].images[0].file, alt: categoryProducts[0].images[0].alt } : undefined} />
 
         <section class="section section--alt">
           <div class="wrap enquiry-band">
@@ -357,7 +357,7 @@ const jsonLd = product
     padding: 0 0.25rem;
   }
 
-  /* --- Category enquiry band --------------------------------------------- */
+  /* --- Category inquiry band --------------------------------------------- */
   .enquiry-band {
     display: grid;
     gap: clamp(1.5rem, 1rem + 2vw, 3rem);

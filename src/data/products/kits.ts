@@ -1,14 +1,14 @@
 import type { Product } from '../types';
 
 /**
- * Vial kit packaging — boxes defined by how many vials they organise and how
+ * Vial kit packaging — boxes defined by how many vials they organize and how
  * those vials relate to each other. Each page takes a different angle:
  *
  *  1 vial  → presentation, immobilisation, leaflet placement
  *  2 vials → paired components, orientation, glass-on-glass separation
  *  4 vials → sequenced sets and layout geometry
  *  6 vials → tray economics and the weight threshold
- * 10 vials → organisation at scale, box strength, load distribution
+ * 10 vials → organization at scale, box strength, load distribution
  */
 export const kitProducts: Product[] = [
   {
@@ -26,8 +26,8 @@ export const kitProducts: Product[] = [
     images: [
       {
         file: 'peptide-boxes-cardboard-insert-1.png',
-        alt: 'Navy single vial box opened to show one labelled peptide vial seated in a white fitted insert',
-        caption: 'One vial, centred and held by a fitted platform so it cannot shift.',
+        alt: 'Navy single vial box opened to show one labeled peptide vial seated in a white fitted insert',
+        caption: 'One vial, centered and held by a fitted platform so it cannot shift.',
       },
       {
         file: 'tuck-end-peptide-boxes-2.png',
@@ -44,12 +44,12 @@ export const kitProducts: Product[] = [
       {
         heading: 'Immobilising a single vial',
         body: [
-          'When a box contains one vial and nothing else, the vial will find every millimetre of free space you leave it. The fix is not more void fill; it is a cavity that holds the vial before the box is even closed.',
+          'When a box contains one vial and nothing else, the vial will find every millimeter of free space you leave it. The fix is not more void fill; it is a cavity that holds the vial before the box is even closed.',
           'We size the cavity so the vial is retained by the insert alone, then use the lid as a light secondary stop. If you shake the closed box and hear anything, the specification is wrong and we change it.',
         ],
         list: [
           { term: 'Retained without the lid', text: 'The insert should hold the vial when the box is open and inverted.' },
-          { term: 'Centred, not cornered', text: 'Placing the vial centrally keeps board between the glass and every edge of the box.' },
+          { term: 'Centered, not cornered', text: 'Placing the vial centrally keeps board between the glass and every edge of the box.' },
           { term: 'No shared void', text: 'Any leaflet or card sits in its own slot so it cannot slide under the vial and lift it out of the cavity.' },
         ],
       },
@@ -59,7 +59,7 @@ export const kitProducts: Product[] = [
           { term: 'Direct-to-customer suppliers', text: 'Where each order is one vial and the box is posted on its own.' },
           { term: 'Sample and evaluation units', text: 'A single vial presented properly does more for a first impression than a padded envelope.' },
           { term: 'High-value or low-volume products', text: 'Where the per-unit packaging cost is small relative to the product.' },
-          { term: 'Clinic and pharmacy dispensing', text: 'One boxed unit per patient record, often over-labelled at the point of dispensing.' },
+          { term: 'Clinic and pharmacy dispensing', text: 'One boxed unit per patient record, often over-labeled at the point of dispensing.' },
         ],
         outro: [
           'If you are weighing this against sending several vials in one box, the cost and handling comparison in our article on [single-vial boxes versus multi-vial kit boxes](/blog/single-vial-boxes-vs-multi-vial-kit-boxes/) is the fastest way to decide.',
@@ -73,7 +73,7 @@ export const kitProducts: Product[] = [
         list: [
           { term: 'Die-cut paperboard platform', text: 'A folded deck with a punched hole. Recyclable with the carton, lowest cost, and the most common choice.' },
           { term: 'EVA foam block', text: 'A milled cavity that grips the vial body over its full height. The right answer when the box is posted alone.' },
-          { term: 'Moulded pocket', text: 'A formed tray that holds the vial at a fixed angle — useful behind a window.' },
+          { term: 'Molded pocket', text: 'A formed tray that holds the vial at a fixed angle — useful behind a window.' },
           { term: 'Folded paperboard cradle', text: 'A shaped fold that supports the vial on its side, for flatter packs that fit a letterbox.' },
         ],
         outro: [
@@ -110,7 +110,7 @@ export const kitProducts: Product[] = [
         list: [
           { term: 'SBS paperboard', text: 'The default for folding cartons — bright, prints well, folds cleanly at small sizes.' },
           { term: 'Rigid chipboard', text: 'For flip-top and magnetic builds where the box is part of the product.' },
-          { term: 'Kraft paperboard', text: 'A natural, unbleached look suited to simple one-colour designs.' },
+          { term: 'Kraft paperboard', text: 'A natural, unbleached look suited to simple one-color designs.' },
           { term: 'Recyclable paper-based stock', text: 'Pair with a paperboard insert so the whole pack stays in one recycling stream.' },
         ],
       },
@@ -120,7 +120,7 @@ export const kitProducts: Product[] = [
           'With one vial inside, the box itself carries the entire brand impression, so finishing has more effect here per dollar than on a larger pack.',
         ],
         list: [
-          { term: 'CMYK or PMS printing', text: 'Full-colour artwork, or spot colour where the brand shade has to stay exact.' },
+          { term: 'CMYK or PMS printing', text: 'Full-color artwork, or spot color where the brand shade has to stay exact.' },
           { term: 'Inside printing', text: 'Particularly effective on flip-top builds where the inner lid faces the customer.' },
           { term: 'Soft-touch coating', text: 'The single most noticeable upgrade on a small box.' },
           { term: 'Foil and spot UV', text: 'Best used on one element rather than several — a small panel crowds quickly.' },
@@ -163,7 +163,7 @@ export const kitProducts: Product[] = [
         list: [
           { text: 'Every insert design is fit-tested with a real vial before production is released.' },
           { text: 'Assembled samples are inverted and shaken as a movement check.' },
-          { text: 'Colour is checked against the approved proof throughout the run.' },
+          { text: 'Color is checked against the approved proof throughout the run.' },
           { text: 'Magnetic and hinged builds are opened and closed repeatedly on sample units.' },
           { text: 'Counts and visual condition are checked at packing.' },
         ],
@@ -190,8 +190,8 @@ export const kitProducts: Product[] = [
       { label: 'Vial sizes', value: '2ml, 3ml, 5ml, 10ml and non-standard formats' },
       { label: 'Structures', value: 'Straight tuck end, flip top magnetic, two-piece lid and base, sleeve and tray' },
       { label: 'Materials', value: 'SBS paperboard, rigid chipboard, kraft paperboard, recyclable paper-based stock' },
-      { label: 'Inserts', value: 'Die-cut paperboard platform, EVA foam block, moulded pocket, folded cradle' },
-      { label: 'Printing', value: 'CMYK, PMS spot, one-colour, inside printing' },
+      { label: 'Inserts', value: 'Die-cut paperboard platform, EVA foam block, molded pocket, folded cradle' },
+      { label: 'Printing', value: 'CMYK, PMS spot, one-color, inside printing' },
       { label: 'Finishes', value: 'Matte or gloss lamination, soft-touch, spot UV, foil, emboss, deboss, aqueous' },
       { label: 'Movement check', value: 'Assembled samples are inverted and shaken before release' },
       { label: 'Contents supplied', value: 'Empty packaging only — no vials, no vial contents' },
@@ -254,7 +254,7 @@ export const kitProducts: Product[] = [
       {
         q: 'Do you fill or assemble the boxes with product?',
         a: [
-          'No. We supply empty packaging. Filling, sealing, labelling and any handling of vial contents happens at your facility or your contract packer.',
+          'No. We supply empty packaging. Filling, sealing, labeling and any handling of vial contents happens at your facility or your contract packer.',
         ],
       },
     ],
@@ -295,8 +295,8 @@ export const kitProducts: Product[] = [
       capacity: '1 vial',
       boxStyle: 'Tuck end, flip top, two-piece, sleeve and tray',
       materials: ['SBS paperboard', 'Rigid chipboard', 'Kraft paperboard', 'Recyclable paper-based'],
-      inserts: ['Die-cut paperboard', 'EVA foam', 'Moulded pocket', 'Folded cradle'],
-      printing: ['CMYK', 'PMS', 'One-colour', 'Inside printing'],
+      inserts: ['Die-cut paperboard', 'EVA foam', 'Molded pocket', 'Folded cradle'],
+      printing: ['CMYK', 'PMS', 'One-color', 'Inside printing'],
       finishes: ['Matte lamination', 'Soft-touch', 'Spot UV', 'Foil', 'Deboss', 'Aqueous'],
     },
   },
@@ -310,7 +310,7 @@ export const kitProducts: Product[] = [
     summary:
       'Two-cavity boxes for paired components — an active vial and its diluent, or two related products — with the glass kept apart.',
     intro: [
-      'Two vials in one box is rarely two of the same thing. Most 2-vial kits pair a lyophilised vial with a diluent, or a product with its companion, which means the two cavities often need different diameters, different depths and a clear visual order.',
+      'Two vials in one box is rarely two of the same thing. Most 2-vial kits pair a lyophilized vial with a diluent, or a product with its companion, which means the two cavities often need different diameters, different depths and a clear visual order.',
       'The structural issue is simpler but just as important: two pieces of glass in one pack must never be able to touch. Everything about the insert design follows from those two facts.',
     ],
     images: [
@@ -326,15 +326,15 @@ export const kitProducts: Product[] = [
       },
       {
         file: '2-vial-kit-boxes-3.png',
-        alt: 'White two-vial kit box with a clear moulded tray holding two crimp-sealed vials',
-        caption: 'Moulded tray sliding out of a printed outer, with the vials held upright.',
+        alt: 'White two-vial kit box with a clear molded tray holding two crimp-sealed vials',
+        caption: 'Molded tray sliding out of a printed outer, with the vials held upright.',
       },
     ],
     sections: [
       {
         heading: 'Two cavities, two different problems',
         body: [
-          'When the pack contains an active vial and a diluent vial, the two are usually not the same size. A 2ml lyophilised vial next to a 10ml bacteriostatic water vial is a common pairing, and a single symmetrical insert will fit neither properly.',
+          'When the pack contains an active vial and a diluent vial, the two are usually not the same size. A 2ml lyophilized vial next to a 10ml bacteriostatic water vial is a common pairing, and a single symmetrical insert will fit neither properly.',
           'We cut each cavity to its own component and set a wall between them thick enough that the two cannot make contact even if the box is dropped on a corner. Where the pack is symmetrical — two identical vials — the design problem shifts to preventing them from being confused with each other.',
         ],
         list: [
@@ -347,13 +347,13 @@ export const kitProducts: Product[] = [
       {
         heading: 'Common 2-vial pairings',
         list: [
-          { term: 'Lyophilised vial plus diluent', text: 'The most frequent kit. Cavities differ in both diameter and depth.' },
+          { term: 'Lyophilized vial plus diluent', text: 'The most frequent kit. Cavities differ in both diameter and depth.' },
           { term: 'Two identical vials', text: 'A two-unit retail pack. Symmetrical cavities, with the differentiation coming from the vial labels.' },
           { term: 'Vial plus syringe or needle', text: 'A straight cavity for the vial and a long channel for the syringe barrel.' },
           { term: 'Vial plus ampoule', text: 'The ampoule needs a cradle rather than a hole, because it has no flat base.' },
         ],
         outro: [
-          'If one component is bacteriostatic water, the diluent side of the pack has its own labelling and presentation conventions — those are covered on the [bacteriostatic water packaging boxes](/bacteriostatic-water-packaging-boxes/) page.',
+          'If one component is bacteriostatic water, the diluent side of the pack has its own labeling and presentation conventions — those are covered on the [bacteriostatic water packaging boxes](/bacteriostatic-water-packaging-boxes/) page.',
         ],
       },
       {
@@ -387,19 +387,19 @@ export const kitProducts: Product[] = [
         heading: 'Insert types for two components',
         list: [
           { term: 'EVA foam with two cavities', text: 'The most secure, and the easiest way to handle two different component profiles in one piece.' },
-          { term: 'Moulded or blister tray', text: 'Each component in its own formed pocket. Useful where the two must be visible or sealed separately.' },
+          { term: 'Molded or blister tray', text: 'Each component in its own formed pocket. Useful where the two must be visible or sealed separately.' },
           { term: 'Paperboard platform with two holes', text: 'Lowest cost, works well when both components are similar and the box travels inside a case.' },
           { term: 'Folded partition', text: 'A board wall creating two cells; simple, recyclable and effective at preventing contact.' },
         ],
         outro: [
-          'Where each component needs to stay in its own sealed pocket, a formed tray is the right structure — see [peptide boxes with blister or moulded tray](/peptide-boxes-blister-tray/) for how those are tooled.',
+          'Where each component needs to stay in its own sealed pocket, a formed tray is the right structure — see [peptide boxes with blister or molded tray](/peptide-boxes-blister-tray/) for how those are tooled.',
         ],
       },
       {
         heading: 'Printing a kit box',
         list: [
-          { term: 'CMYK process', text: 'For full-colour kit artwork, including printed instructions on the inner lid.' },
-          { term: 'PMS spot colour', text: 'Keeps the kit consistent with the single-vial products in the same range.' },
+          { term: 'CMYK process', text: 'For full-color kit artwork, including printed instructions on the inner lid.' },
+          { term: 'PMS spot color', text: 'Keeps the kit consistent with the single-vial products in the same range.' },
           { term: 'Inside printing', text: 'Kits benefit more than most formats — the inner lid is where sequence and handling notes naturally go.' },
           { term: 'Insert printing', text: 'Numbering or icons printed directly onto the insert so the user knows which vial is which.' },
         ],
@@ -449,7 +449,7 @@ export const kitProducts: Product[] = [
           { text: 'Assembled samples are inverted to confirm neither component escapes its cavity.' },
           { text: 'Wall thickness between cavities is checked against the approved sample.' },
           { text: 'Magnetic closures are cycled on sample units.' },
-          { text: 'Colour, count and finish are checked before packing.' },
+          { text: 'Color, count and finish are checked before packing.' },
         ],
       },
       {
@@ -469,7 +469,7 @@ export const kitProducts: Product[] = [
       { label: 'Layouts', value: 'Side by side, front to back, staggered, with optional syringe channel' },
       { label: 'Structures', value: 'Rigid magnetic, two-piece lid and base, sleeve and tray, tuck end' },
       { label: 'Materials', value: 'Rigid chipboard, SBS paperboard, kraft paperboard, recyclable paper-based stock' },
-      { label: 'Inserts', value: 'Two-cavity EVA foam, moulded/blister tray, die-cut platform, folded partition' },
+      { label: 'Inserts', value: 'Two-cavity EVA foam, molded/blister tray, die-cut platform, folded partition' },
       { label: 'Printing', value: 'CMYK, PMS spot, inside printing, printed inserts' },
       { label: 'Finishes', value: 'Soft-touch, matte or gloss lamination, spot UV, foil, emboss, deboss' },
       { label: 'Contents supplied', value: 'Empty packaging only — no vials, no diluent, no vial contents' },
@@ -484,7 +484,7 @@ export const kitProducts: Product[] = [
       {
         q: 'How do you stop two vials knocking together?',
         a: [
-          'With a physical wall between the cavities — foam, board or the moulded tray itself — rather than relying on the cavities being far apart. Distance alone does not help once the box is dropped.',
+          'With a physical wall between the cavities — foam, board or the molded tray itself — rather than relying on the cavities being far apart. Distance alone does not help once the box is dropped.',
         ],
       },
       {
@@ -539,13 +539,13 @@ export const kitProducts: Product[] = [
     related: [
       {
         path: '/peptide-boxes-blister-tray/',
-        title: 'Peptide Boxes with Blister or Moulded Tray',
+        title: 'Peptide Boxes with Blister or Molded Tray',
         why: 'The right structure when each kit component needs its own sealed pocket.',
       },
       {
         path: '/bacteriostatic-water-packaging-boxes/',
         title: 'Bacteriostatic Water Packaging Boxes',
-        why: 'Covers the diluent half of a paired kit, including its distinct labelling area.',
+        why: 'Covers the diluent half of a paired kit, including its distinct labeling area.',
       },
       {
         path: '/4-vial-kit-boxes/',
@@ -573,7 +573,7 @@ export const kitProducts: Product[] = [
       capacity: '2 vials (or vial plus component)',
       boxStyle: 'Rigid magnetic, two-piece, sleeve and tray, tuck end',
       materials: ['Rigid chipboard', 'SBS paperboard', 'Kraft paperboard', 'Recyclable paper-based'],
-      inserts: ['Two-cavity EVA foam', 'Moulded/blister tray', 'Die-cut platform', 'Folded partition'],
+      inserts: ['Two-cavity EVA foam', 'Molded/blister tray', 'Die-cut platform', 'Folded partition'],
       printing: ['CMYK', 'PMS', 'Inside printing', 'Printed inserts'],
       finishes: ['Soft-touch', 'Matte lamination', 'Gloss lamination', 'Spot UV', 'Foil', 'Emboss', 'Deboss'],
     },
@@ -604,7 +604,7 @@ export const kitProducts: Product[] = [
       },
       {
         file: '4-vial-kit-boxes-3.png',
-        alt: 'Dark green four-vial immunity kit box opened to reveal four labelled vials in a white insert',
+        alt: 'Dark green four-vial immunity kit box opened to reveal four labeled vials in a white insert',
         caption: 'Square footprint that ships more efficiently than a long single row.',
       },
     ],
@@ -628,7 +628,7 @@ export const kitProducts: Product[] = [
           { term: 'Protocol and course sets', text: 'Where four vials are used in a defined order over a period.' },
           { term: 'Multi-product wellness kits', text: 'Four different formulations presented together as a range.' },
           { term: 'Sampler and starter packs', text: 'A trial-size set introducing a customer to a product line.' },
-          { term: 'Clinic dispensing sets', text: 'Four units issued together, often over-labelled at dispensing.' },
+          { term: 'Clinic dispensing sets', text: 'Four units issued together, often over-labeled at dispensing.' },
         ],
         outro: [
           'Where the four vials are different products rather than four of the same, matching vial labels do more for clarity than anything printed on the box — see [custom peptide vial labels](/custom-peptide-vial-labels/) for variable-data options that let each vial differ.',
@@ -642,7 +642,7 @@ export const kitProducts: Product[] = [
         list: [
           { term: 'Printed insert', text: 'Numbers or names printed directly beside each cavity — the clearest method, and the cheapest.' },
           { term: 'Printed inner lid', text: 'A diagram or list on the lid that maps to the cavity positions below.' },
-          { term: 'Colour-coded cavities', text: 'Different insert colours or printed rings, keyed to the vial labels.' },
+          { term: 'Color-coded cavities', text: 'Different insert colors or printed rings, keyed to the vial labels.' },
           { term: 'Debossed numbering', text: 'On foam inserts, numbers can be cut into the foam surface itself.' },
         ],
       },
@@ -677,7 +677,7 @@ export const kitProducts: Product[] = [
         list: [
           { term: 'Single foam block, four cavities', text: 'One piece, no assembly, and the cleanest look when the box opens.' },
           { term: 'Folded partitions', text: 'A four-cell grid. Cheaper than foam at this count and fully recyclable.' },
-          { term: 'Moulded tray', text: 'Four formed pockets; the best option if the kit sits behind a window.' },
+          { term: 'Molded tray', text: 'Four formed pockets; the best option if the kit sits behind a window.' },
           { term: 'Die-cut platform', text: 'A four-hole deck. Adequate for light vials inside an outer case.' },
         ],
         outro: [
@@ -687,8 +687,8 @@ export const kitProducts: Product[] = [
       {
         heading: 'Printing',
         list: [
-          { term: 'CMYK process', text: 'Full-colour kit artwork including any diagram on the inner lid.' },
-          { term: 'PMS spot colour', text: 'Ties the kit to the rest of your range.' },
+          { term: 'CMYK process', text: 'Full-color kit artwork including any diagram on the inner lid.' },
+          { term: 'PMS spot color', text: 'Ties the kit to the rest of your range.' },
           { term: 'Inside printing', text: 'The inner lid is prime space on a four-vial kit — it faces the user throughout.' },
           { term: 'Printed inserts', text: 'Cavity numbering and short position labels.' },
         ],
@@ -728,7 +728,7 @@ export const kitProducts: Product[] = [
         list: [
           { text: 'If the inner lid carries a diagram, make sure it matches the physical cavity order — including which way the box opens.' },
           { text: 'Cavity numbering on the insert must be laid out on the insert die line, not the box die line.' },
-          { text: 'Allow for the insert flange, which hides a few millimetres around the inside edge.' },
+          { text: 'Allow for the insert flange, which hides a few millimeters around the inside edge.' },
           { text: 'Supply the file as print-ready PDF — 3 mm bleed, type outlined, images at 300 dpi.' },
         ],
       },
@@ -739,7 +739,7 @@ export const kitProducts: Product[] = [
           { text: 'Printed insert numbering is checked against the approved cavity map.' },
           { text: 'Partition grids are checked for square assembly.' },
           { text: 'Loaded samples are inverted as a movement check.' },
-          { text: 'Colour and count are verified before packing.' },
+          { text: 'Color and count are verified before packing.' },
         ],
       },
       {
@@ -756,10 +756,10 @@ export const kitProducts: Product[] = [
       { label: 'Product', value: 'Custom 4-vial kit boxes' },
       { label: 'Capacity', value: 'Four vials, or three vials plus a syringe or ampoule' },
       { label: 'Layouts', value: '2 × 2 square, 1 × 4 row, offset diamond, mixed component' },
-      { label: 'Sequence marking', value: 'Printed insert, printed inner lid, colour coding, debossed numbering' },
+      { label: 'Sequence marking', value: 'Printed insert, printed inner lid, color coding, debossed numbering' },
       { label: 'Structures', value: 'Two-piece, rigid magnetic, book-style hinged, sleeve and tray, auto-lock carton' },
       { label: 'Materials', value: 'Rigid chipboard, heavier SBS paperboard, kraft, corrugated, recyclable paper-based' },
-      { label: 'Inserts', value: 'Four-cavity EVA foam, folded partitions, moulded tray, die-cut platform' },
+      { label: 'Inserts', value: 'Four-cavity EVA foam, folded partitions, molded tray, die-cut platform' },
       { label: 'Printing', value: 'CMYK, PMS spot, inside printing, printed inserts' },
       { label: 'Finishes', value: 'Soft-touch, matte or gloss lamination, spot UV, foil, emboss, deboss' },
       { label: 'Contents supplied', value: 'Empty packaging only — no vials, no vial contents' },
@@ -810,7 +810,7 @@ export const kitProducts: Product[] = [
       {
         q: 'Can a window show the four vials?',
         a: [
-          'Yes, and a moulded tray is the best insert to pair it with, because it holds all four vials at the same height and angle behind the film.',
+          'Yes, and a molded tray is the best insert to pair it with, because it holds all four vials at the same height and angle behind the film.',
         ],
       },
       {
@@ -863,7 +863,7 @@ export const kitProducts: Product[] = [
       capacity: '4 vials',
       boxStyle: 'Two-piece, rigid magnetic, book-style, sleeve and tray, auto-lock',
       materials: ['Rigid chipboard', 'SBS paperboard', 'Kraft paperboard', 'Corrugated board', 'Recyclable paper-based'],
-      inserts: ['Four-cavity EVA foam', 'Folded partitions', 'Moulded tray', 'Die-cut platform'],
+      inserts: ['Four-cavity EVA foam', 'Folded partitions', 'Molded tray', 'Die-cut platform'],
       printing: ['CMYK', 'PMS', 'Inside printing', 'Printed inserts'],
       finishes: ['Soft-touch', 'Matte lamination', 'Gloss lamination', 'Spot UV', 'Foil', 'Emboss', 'Deboss'],
     },
@@ -902,7 +902,7 @@ export const kitProducts: Product[] = [
       {
         heading: 'Why a tray usually wins at six',
         body: [
-          'Cutting six separate cavities into a foam block means removing a lot of material, and what is left between the cavities is thin. A tray — moulded, folded or die-cut as one piece — supports across the whole footprint instead, so it holds shape better and uses less material.',
+          'Cutting six separate cavities into a foam block means removing a lot of material, and what is left between the cavities is thin. A tray — molded, folded or die-cut as one piece — supports across the whole footprint instead, so it holds shape better and uses less material.',
           'The other advantage is loading. Six individual cavities have to be filled one at a time; a tray can be presented to a packing line as a single component. For anyone assembling packs at volume, that difference is worth more than the material saving.',
         ],
         list: [
@@ -917,7 +917,7 @@ export const kitProducts: Product[] = [
         list: [
           { term: '2 × 3 grid', text: 'The default. Compact, stacks well, and the strongest footprint per unit of board.' },
           { term: '1 × 6 row', text: 'A long, slim box that opens like a case. Striking, but the most expensive to ship.' },
-          { term: '3 × 2 with a centre channel', text: 'Leaves a strip down the middle for a syringe, leaflet or diluent.' },
+          { term: '3 × 2 with a center channel', text: 'Leaves a strip down the middle for a syringe, leaflet or diluent.' },
           { term: 'Stepped tray', text: 'Vials set at slightly different heights so all six labels are visible at once when the lid opens.' },
         ],
       },
@@ -926,7 +926,7 @@ export const kitProducts: Product[] = [
         list: [
           { term: 'Course and protocol packs', text: 'Six units representing a defined period of use.' },
           { term: 'Retail multi-packs', text: 'Six of the same product sold as one unit.' },
-          { term: 'Practitioner supply', text: 'Six vials issued to a clinic, often over-labelled on receipt.' },
+          { term: 'Practitioner supply', text: 'Six vials issued to a clinic, often over-labeled on receipt.' },
           { term: 'Sample sets', text: 'Six different formulations presented as a range.' },
         ],
         outro: [
@@ -962,7 +962,7 @@ export const kitProducts: Product[] = [
       {
         heading: 'Tray and insert options',
         list: [
-          { term: 'Moulded tray', text: 'Six formed pockets in one piece, holding every vial at a consistent height.' },
+          { term: 'Molded tray', text: 'Six formed pockets in one piece, holding every vial at a consistent height.' },
           { term: 'Folded paperboard tray', text: 'A single die-cut sheet folded into six cells. Recyclable and surprisingly rigid.' },
           { term: 'Foam block with six cavities', text: 'Still the most protective, and the right choice if the pack is posted on its own.' },
           { term: 'Partition grid', text: 'Interlocking board strips forming six cells; the cheapest option at this count.' },
@@ -974,8 +974,8 @@ export const kitProducts: Product[] = [
       {
         heading: 'Printing',
         list: [
-          { term: 'CMYK process', text: 'Full-colour artwork across the sleeve, lid and inner panels.' },
-          { term: 'PMS spot colour', text: 'Consistency across a range where a six-pack sits beside smaller counts.' },
+          { term: 'CMYK process', text: 'Full-color artwork across the sleeve, lid and inner panels.' },
+          { term: 'PMS spot color', text: 'Consistency across a range where a six-pack sits beside smaller counts.' },
           { term: 'Inside printing', text: 'A printed inner lid facing six vials is a strong presentation moment.' },
           { term: 'Printed tray', text: 'Position labels or numbering printed onto a paperboard tray.' },
         ],
@@ -1016,7 +1016,7 @@ export const kitProducts: Product[] = [
           { text: 'Loaded samples are inverted and shaken.' },
           { text: 'Base strength is checked on loaded samples for auto-lock structures.' },
           { text: 'Magnetic closures are cycled repeatedly on sample units.' },
-          { text: 'Colour, registration and count are verified before packing.' },
+          { text: 'Color, registration and count are verified before packing.' },
         ],
       },
       {
@@ -1032,10 +1032,10 @@ export const kitProducts: Product[] = [
     specs: [
       { label: 'Product', value: 'Custom 6-vial kit boxes' },
       { label: 'Capacity', value: 'Six vials, or five vials plus a syringe or leaflet channel' },
-      { label: 'Layouts', value: '2 × 3 grid, 1 × 6 row, 3 × 2 with centre channel, stepped tray' },
+      { label: 'Layouts', value: '2 × 3 grid, 1 × 6 row, 3 × 2 with center channel, stepped tray' },
       { label: 'Structures', value: 'Two-piece, rigid magnetic, auto-lock carton, sleeve and tray, book-style hinged' },
       { label: 'Materials', value: 'Rigid chipboard, heavier SBS, corrugated board, kraft, recyclable paper-based' },
-      { label: 'Inserts', value: 'Moulded tray, folded paperboard tray, six-cavity EVA foam, partition grid' },
+      { label: 'Inserts', value: 'Molded tray, folded paperboard tray, six-cavity EVA foam, partition grid' },
       { label: 'Printing', value: 'CMYK, PMS spot, inside printing, printed trays' },
       { label: 'Finishes', value: 'Matte or gloss lamination, soft-touch, spot UV, foil, emboss, deboss' },
       { label: 'Contents supplied', value: 'Empty packaging only — no vials, no vial contents' },
@@ -1074,13 +1074,13 @@ export const kitProducts: Product[] = [
       {
         q: 'Is a folded paperboard tray strong enough?',
         a: [
-          'For most six-vial packs, yes — a correctly designed folded tray is considerably more rigid than it looks, because the folds act as beams. For heavier 10ml vials we would usually specify a moulded tray or foam instead.',
+          'For most six-vial packs, yes — a correctly designed folded tray is considerably more rigid than it looks, because the folds act as beams. For heavier 10ml vials we would usually specify a molded tray or foam instead.',
         ],
       },
       {
         q: 'Can we add a syringe or leaflet to a six-vial box?',
         a: [
-          'Yes, usually by moving to a 3 × 2 layout with a channel down the centre. That is more efficient than making the box longer.',
+          'Yes, usually by moving to a 3 × 2 layout with a channel down the center. That is more efficient than making the box longer.',
         ],
       },
       {
@@ -1096,7 +1096,7 @@ export const kitProducts: Product[] = [
         ],
       },
       {
-        q: 'Do you supply the vials?',
+        q: 'Will the 6-vial kit box arrive with vials?',
         a: [
           'No. We produce empty boxes, trays, inserts and labels only.',
         ],
@@ -1105,7 +1105,7 @@ export const kitProducts: Product[] = [
     related: [
       {
         path: '/peptide-boxes-blister-tray/',
-        title: 'Peptide Boxes with Blister or Moulded Tray',
+        title: 'Peptide Boxes with Blister or Molded Tray',
         why: 'Six is the count where a formed tray becomes the sensible default.',
       },
       {
@@ -1139,7 +1139,7 @@ export const kitProducts: Product[] = [
       capacity: '6 vials',
       boxStyle: 'Two-piece, rigid magnetic, auto-lock, sleeve and tray, book-style',
       materials: ['Rigid chipboard', 'SBS paperboard', 'Corrugated board', 'Kraft paperboard', 'Recyclable paper-based'],
-      inserts: ['Moulded tray', 'Folded paperboard tray', 'Six-cavity EVA foam', 'Partition grid'],
+      inserts: ['Molded tray', 'Folded paperboard tray', 'Six-cavity EVA foam', 'Partition grid'],
       printing: ['CMYK', 'PMS', 'Inside printing', 'Printed trays'],
       finishes: ['Matte lamination', 'Gloss lamination', 'Soft-touch', 'Spot UV', 'Foil', 'Emboss', 'Deboss'],
     },
@@ -1152,10 +1152,10 @@ export const kitProducts: Product[] = [
     h1: 'Custom 10-Vial Kit Boxes',
     category: 'vial-kit-boxes',
     summary:
-      'Ten-cavity packs where load distribution, base strength and organised layout matter more than presentation flourishes.',
+      'Ten-cavity packs where load distribution, base strength and organized layout matter more than presentation flourishes.',
     intro: [
       'Ten vials is where a kit box stops being a presentation object and starts being a structure. The loaded weight is concentrated over a small base area, the box will be picked up by its edges, and every one of those ten vials is a piece of glass that needs to stay where it was placed.',
-      'Good ten-vial packaging solves three things at once: it distributes the load into the walls rather than the base, it keeps every vial isolated, and it stays organised after it has been opened and partly used.',
+      'Good ten-vial packaging solves three things at once: it distributes the load into the walls rather than the base, it keeps every vial isolated, and it stays organized after it has been opened and partly used.',
     ],
     images: [
       {
@@ -1166,7 +1166,7 @@ export const kitProducts: Product[] = [
       {
         file: '10-vial-kit-boxes-2.png',
         alt: 'Cream sleeve and tray box partly open showing ten vials seated in individual cavities',
-        caption: 'Ten individually seated cavities that stay organised as the pack is used.',
+        caption: 'Ten individually seated cavities that stay organized as the pack is used.',
       },
       {
         file: '10-vial-kit-boxes-3.png',
@@ -1185,11 +1185,11 @@ export const kitProducts: Product[] = [
           { term: 'Load into the walls', text: 'A flanged tray transfers weight to the side walls rather than the base panel.' },
           { term: 'No single glued seam under load', text: 'Two-piece and drawer builds remove the weakest link entirely.' },
           { term: 'Edge and corner support', text: 'Corners take the impact in a drop, so they need board, not a window or a die-cut.' },
-          { term: 'Stack behaviour', text: 'If cases will be stacked, the box has to carry the box above it as well as its own contents.' },
+          { term: 'Stack behavior', text: 'If cases will be stacked, the box has to carry the box above it as well as its own contents.' },
         ],
       },
       {
-        heading: 'Keeping ten vials organised',
+        heading: 'Keeping ten vials organized',
         body: [
           'A ten-vial pack is used over time, not all at once. Halfway through, half the cavities are empty — and a pack that was tidy when full often becomes chaotic when half-used.',
         ],
@@ -1240,7 +1240,7 @@ export const kitProducts: Product[] = [
       {
         heading: 'Insert options at ten cavities',
         list: [
-          { term: 'Moulded tray', text: 'Ten formed pockets in one piece. Fast to load and consistent in depth.' },
+          { term: 'Molded tray', text: 'Ten formed pockets in one piece. Fast to load and consistent in depth.' },
           { term: 'Partition grid', text: 'Interlocking board strips forming ten cells. The most cost-effective, and fully recyclable.' },
           { term: 'Folded paperboard tray', text: 'One die-cut sheet folded into a supported deck with ten holes.' },
           { term: 'EVA foam block', text: 'The most protective, and the right choice where the pack ships on its own without an outer case.' },
@@ -1252,9 +1252,9 @@ export const kitProducts: Product[] = [
       {
         heading: 'Printing',
         list: [
-          { term: 'CMYK process', text: 'Full-colour retail artwork across the sleeve or lid.' },
-          { term: 'PMS spot colour', text: 'Brand consistency where the ten-pack sits alongside smaller counts.' },
-          { term: 'One-colour printing', text: 'The usual specification for trade and transit cases, where cost per unit dominates.' },
+          { term: 'CMYK process', text: 'Full-color retail artwork across the sleeve or lid.' },
+          { term: 'PMS spot color', text: 'Brand consistency where the ten-pack sits alongside smaller counts.' },
+          { term: 'One-color printing', text: 'The usual specification for trade and transit cases, where cost per unit dominates.' },
           { term: 'Printed tray or partitions', text: 'Position numbering so a part-used pack stays legible.' },
         ],
       },
@@ -1262,7 +1262,7 @@ export const kitProducts: Product[] = [
         heading: 'Finishing',
         list: [
           { term: 'Matte lamination', text: 'Adds scuff resistance to a box that will be handled repeatedly.' },
-          { term: 'Gloss lamination', text: 'For retail ten-packs where colour impact matters on shelf.' },
+          { term: 'Gloss lamination', text: 'For retail ten-packs where color impact matters on shelf.' },
           { term: 'Soft-touch coating', text: 'A premium option, though less commonly specified at this count.' },
           { term: 'Foil and spot UV', text: 'Effective on the lid or sleeve of a retail ten-pack.' },
           { term: 'Aqueous coating', text: 'A lighter option for trade cases where a laminate film is unnecessary.' },
@@ -1271,7 +1271,7 @@ export const kitProducts: Product[] = [
       {
         heading: 'Structures',
         list: [
-          { term: 'Sleeve and tray (drawer)', text: 'The tray carries the load and slides out cleanly, keeping the remaining vials organised.' },
+          { term: 'Sleeve and tray (drawer)', text: 'The tray carries the load and slides out cleanly, keeping the remaining vials organized.' },
           { term: 'Two-piece lid and base', text: 'Simple, strong, and easy to load at volume.' },
           { term: 'Auto-lock bottom carton', text: 'The economical folding option that can actually take ten vials.' },
           { term: 'Book-style rigid', text: 'Opens flat for full access; best for presentation packs.' },
@@ -1304,7 +1304,7 @@ export const kitProducts: Product[] = [
           { text: 'All ten cavity depths are verified, not sampled.' },
           { text: 'Auto-lock bottoms are erected and loaded on sample cartons.' },
           { text: 'Tray flange fit is checked so the load transfers to the walls as designed.' },
-          { text: 'Colour, registration, count and finish are checked before packing.' },
+          { text: 'Color, registration, count and finish are checked before packing.' },
         ],
       },
       {
@@ -1327,8 +1327,8 @@ export const kitProducts: Product[] = [
       { label: 'Load handling', value: 'Flanged tray transferring weight into the side walls' },
       { label: 'Structures', value: 'Sleeve and tray drawer, two-piece, auto-lock carton, book-style rigid, corrugated case' },
       { label: 'Materials', value: 'Rigid chipboard, corrugated board, heavier SBS, kraft, recyclable paper-based' },
-      { label: 'Inserts', value: 'Moulded tray, partition grid, folded paperboard tray, EVA foam block' },
-      { label: 'Printing', value: 'CMYK, PMS spot, one-colour, printed trays and partitions' },
+      { label: 'Inserts', value: 'Molded tray, partition grid, folded paperboard tray, EVA foam block' },
+      { label: 'Printing', value: 'CMYK, PMS spot, one-color, printed trays and partitions' },
       { label: 'Finishes', value: 'Matte or gloss lamination, soft-touch, spot UV, foil, aqueous' },
       { label: 'Contents supplied', value: 'Empty packaging only — no vials, no vial contents' },
     ],
@@ -1431,8 +1431,8 @@ export const kitProducts: Product[] = [
       capacity: '10 vials',
       boxStyle: 'Sleeve and tray, two-piece, auto-lock, book-style, corrugated case',
       materials: ['Rigid chipboard', 'Corrugated board', 'SBS paperboard', 'Kraft paperboard', 'Recyclable paper-based'],
-      inserts: ['Moulded tray', 'Partition grid', 'Folded paperboard tray', 'EVA foam block'],
-      printing: ['CMYK', 'PMS', 'One-colour', 'Printed trays'],
+      inserts: ['Molded tray', 'Partition grid', 'Folded paperboard tray', 'EVA foam block'],
+      printing: ['CMYK', 'PMS', 'One-color', 'Printed trays'],
       finishes: ['Matte lamination', 'Gloss lamination', 'Soft-touch', 'Spot UV', 'Foil', 'Aqueous'],
     },
   },

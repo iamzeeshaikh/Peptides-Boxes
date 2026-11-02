@@ -172,7 +172,7 @@ export function webPageSchema(options: {
  * Product schema with merchant commercial data.
  *
  * Emits an Offer (starting-from wholesale unit price, in stock, sold by the
- * organisation) so Google product snippets and merchant listing snippets
+ * organization) so Google product snippets and merchant listing snippets
  * qualify. The price mirrors the "from $X per unit at volume" figure that
  * each product page renders visibly in its quick facts. Shipping and return
  * details mirror the published policy pages: ships US-wide (rate and lead
@@ -229,7 +229,9 @@ export function productSchema(options: {
     },
   };
   if (options.material && options.material.length > 0) {
-    product.material = options.material;
+    // One text value: Google's merchant listing check flags an array of
+    // materials as a "Duplicate field material" warning.
+    product.material = options.material.join(', ');
   }
   return product;
 }

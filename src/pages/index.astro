@@ -5,6 +5,7 @@ import ProductCard from '../components/ProductCard.astro';
 import FaqList from '../components/FaqList.astro';
 import CtaBand from '../components/CtaBand.astro';
 import QuoteForm from '../components/QuoteForm.astro';
+import PackagingConfigurator from '../components/PackagingConfigurator.astro';
 import { getProduct, products } from '../data/products';
 import { homepageFaqs } from '../data/faqs';
 import { productImage } from '../lib/images';
@@ -43,7 +44,7 @@ const showcase = ['luxury-peptide-packaging', 'peptide-display-boxes', '10-vial-
   getProduct,
 );
 
-const customisation = [
+const customization = [
   {
     title: 'Materials',
     href: '/packaging-materials/',
@@ -52,7 +53,7 @@ const customisation = [
   {
     title: 'Printing',
     href: '/printing-finishes/',
-    items: ['CMYK process', 'PMS spot colour', 'One- and two-colour', 'Inside printing', 'Variable data on labels'],
+    items: ['CMYK process', 'PMS spot color', 'One- and two-color', 'Inside printing', 'Variable data on labels'],
   },
   {
     title: 'Finishing',
@@ -62,7 +63,7 @@ const customisation = [
   {
     title: 'Inserts',
     href: '/custom-box-inserts/',
-    items: ['Die-cut paperboard', 'EVA foam cavities', 'Folded partitions', 'Moulded and blister trays', 'Moulded pulp'],
+    items: ['Die-cut paperboard', 'EVA foam cavities', 'Folded partitions', 'Molded and blister trays', 'Molded pulp'],
   },
 ];
 
@@ -80,7 +81,7 @@ const orderSteps = [
   {
     n: '03',
     title: 'Die line and proof',
-    body: 'A flat die line for your designer to work onto, followed by a digital proof for colour and layout sign-off.',
+    body: 'A flat die line for your designer to work onto, followed by a digital proof for color and layout sign-off.',
   },
   {
     n: '04',
@@ -165,8 +166,9 @@ const ogImage = new URL(heroImage.src, site.url).toString();
         <span class="eyebrow">Custom vial packaging manufacturer</span>
         <h1>Custom Peptide Boxes Built Around Your Vial</h1>
         <p class="lead">
-          Cartons, rigid boxes, kit packaging, inserts, labels and shipping outers — cut to the
-          exact vial you send us, so nothing moves between your filling line and your customer.
+          Peptide box packaging made to order. Cartons, rigid boxes, kit packaging, inserts, labels
+          and shipping outers — cut to the exact vial you send us, so nothing moves between your
+          filling line and your customer.
         </p>
         <p class="hero__support">
           We are a packaging manufacturer, not a pharmacy or a peptide supplier. Everything we ship
@@ -186,7 +188,7 @@ const ogImage = new URL(heroImage.src, site.url).toString();
       <div class="hero__media">
         <Picture
           src={heroImage}
-          alt="Deep navy rigid peptide box with gold foil detail, opened to show eight labelled vials in a fitted black insert"
+          alt="Deep navy rigid peptide box with gold foil detail, opened to show eight labeled vials in a fitted black insert"
           widths={[480, 720, 960]}
           sizes="(min-width: 1000px) 540px, 92vw"
           formats={['avif']}
@@ -226,6 +228,46 @@ const ogImage = new URL(heroImage.src, site.url).toString();
         <h2>Nationwide shipping</h2>
         <p>Delivered to business and residential addresses across the United States.</p>
       </div>
+    </div>
+  </section>
+
+  <!-- What the pack is made of -->
+  <section class="section section--alt" id="peptide-box-packaging">
+    <div class="wrap pack-layers">
+      <div class="section-head">
+        <span class="eyebrow">One maker, every layer</span>
+        <h2>Peptide box packaging, from vial label to shipper</h2>
+        <p>
+          Peptide box packaging is more than the carton. A finished pack usually has four layers,
+          and they only work well when each one is made to fit the next. Ordering custom peptide
+          boxes, inserts, labels and outer cartons from one maker means one set of measurements,
+          one color reference and one proof cycle.
+        </p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption>The four layers of a peptide pack</caption>
+          <thead>
+            <tr><th scope="col">Layer</th><th scope="col">What it does</th><th scope="col">What sets the specification</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Vial label</th><td>Names the product and stays legible in cold, damp storage</td><td>Label stock, adhesive and the vial curve</td></tr>
+            <tr><th scope="row">Insert</th><td>Holds each vial still so glass never touches glass</td><td>Vial diameter, height and count</td></tr>
+            <tr><th scope="row">Product box</th><td>Presents the product and carries your brand</td><td>Box structure and board grade</td></tr>
+            <tr><th scope="row">Shipping outer</th><td>Protects the product box through sorting and stacking</td><td>Packed weight and the delivery route</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ol class="pack-layers__steps">
+        <li>Send one filled vial, or its exact dimensions.</li>
+        <li>Choose the box structure and insert that suit your count.</li>
+        <li>Add labels and an outer carton once the fit is proven on a sample.</li>
+      </ol>
+      <p class="section-note">
+        Most first orders begin with the carton and insert. If you sell by mail order, the guide to
+        <a data-ctx href="/peptide-shipping-boxes/">peptide shipping boxes and insulated mailers</a>
+        shows how the outer is sized around the packed box.
+      </p>
     </div>
   </section>
 
@@ -387,12 +429,12 @@ const ogImage = new URL(heroImage.src, site.url).toString();
     </div>
   </section>
 
-  <!-- Customisation options -->
+  <!-- Customization options -->
   <section class="section">
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Options</span>
-        <h2>What can be customised</h2>
+        <h2>What can be customized</h2>
         <p>
           Not every option suits every structure — a deep emboss needs rigid board, and foam partly
           defeats the flat-shipping advantage of a folding carton. We will tell you which
@@ -401,7 +443,7 @@ const ogImage = new URL(heroImage.src, site.url).toString();
       </div>
       <div class="option-grid">
         {
-          customisation.map((group) => (
+          customization.map((group) => (
             <div class="option-card">
               <h3>
                 <a href={group.href}>{group.title}</a>
@@ -426,13 +468,13 @@ const ogImage = new URL(heroImage.src, site.url).toString();
         <h2>Substrates, and honest recyclability</h2>
         <p>
           We work in SBS and kraft paperboard, rigid chipboard, corrugated board and recyclable
-          paper-based stocks, with EVA foam, formed plastic trays and moulded pulp for inserts.
+          paper-based stocks, with EVA foam, formed plastic trays and molded pulp for inserts.
         </p>
         <p>
           What we will not do is describe a box as recyclable when it has a plastic window patch, a
           foam insert and a magnetic closure in it. If single-stream paper recycling matters to you,
           we will specify a build that genuinely achieves it — an aqueous coating instead of a
-          laminate, a paperboard or moulded pulp insert, and an open die-cut instead of a film
+          laminate, a paperboard or molded pulp insert, and an open die-cut instead of a film
           window — and tell you plainly what you give up in protection.
         </p>
         <div class="btn-row">
@@ -443,10 +485,17 @@ const ogImage = new URL(heroImage.src, site.url).toString();
         <li><span class="mono">Paper-based</span> SBS, kraft, recycled and uncoated fine papers</li>
         <li><span class="mono">Structural</span> Rigid chipboard, E, B and BC-flute corrugated</li>
         <li><span class="mono">Protective</span> Closed-cell EVA foam, PET and RPET trays</li>
-        <li><span class="mono">Single-stream</span> Moulded pulp trays, folded paperboard decks</li>
+        <li><span class="mono">Single-stream</span> Molded pulp trays, folded paperboard decks</li>
       </ul>
     </div>
   </section>
+
+  <!-- Design Your Custom Peptide Boxes -->
+  <PackagingConfigurator
+    productName="Peptide Boxes"
+    id="home-design"
+    image={{ file: '6-vial-kit-boxes-1.png', alt: 'Orange and white magnetic kit box open flat showing six vials in a single row of black foam cavities' }}
+  />
 
   <!-- Process -->
   <section class="section">
@@ -455,7 +504,7 @@ const ogImage = new URL(heroImage.src, site.url).toString();
         <span class="eyebrow">Process</span>
         <h2>How ordering works</h2>
         <p>
-          Five stages from first enquiry to delivery. The one people skip is the fourth, and it is
+          Five stages from first inquiry to delivery. The one people skip is the fourth, and it is
           the one that catches problems while they are still cheap to fix.
         </p>
       </div>
@@ -509,7 +558,7 @@ const ogImage = new URL(heroImage.src, site.url).toString();
         <h2>Formats worth a closer look</h2>
         <p>
           Three of the more involved builds we produce, each solving a different problem: perceived
-          value, counter presentation, and organised protection at scale.
+          value, counter presentation, and organized protection at scale.
         </p>
       </div>
       <div class="grid grid--3">
@@ -552,7 +601,7 @@ const ogImage = new URL(heroImage.src, site.url).toString();
     <div class="wrap wrap--faq">
       <FaqList
         faqs={homepageFaqs}
-        heading="Questions before you enquire"
+        heading="Questions before you inquire"
         intro="If your question is about running a live job rather than starting one, the full FAQ page goes further."
       />
       <p class="section-note">
@@ -593,6 +642,24 @@ const ogImage = new URL(heroImage.src, site.url).toString();
 </BaseLayout>
 
 <style>
+  /* --- Pack layers ------------------------------------------------------- */
+  .pack-layers .table-scroll {
+    margin-top: 1.25rem;
+  }
+  .pack-layers th[scope='row'] {
+    white-space: normal;
+  }
+  .pack-layers__steps {
+    margin: 1.25rem 0 0;
+    padding-left: 1.4rem;
+    display: grid;
+    gap: 0.45rem;
+  }
+  .pack-layers__steps li::marker {
+    font-weight: 600;
+    color: var(--teal-500);
+  }
+
   /* --- Hero --------------------------------------------------------------- */
   .hero {
     background: linear-gradient(165deg, var(--surface-alt) 0%, var(--surface) 62%);

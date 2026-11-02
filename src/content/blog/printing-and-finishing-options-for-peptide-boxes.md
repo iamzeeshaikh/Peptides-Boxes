@@ -35,21 +35,21 @@ There is a reliable pattern in packaging budgets: money goes into decorative eff
 
 ### CMYK process
 
-Four inks building full colour. The right choice for photographic imagery, gradients and complex artwork.
+Four inks building full color. The right choice for photographic imagery, gradients and complex artwork.
 
 The limitation is consistency. Four variables, each within tolerance individually, compound into a visible shift between runs. On a solid background that shift is obvious, because there is nothing else for the eye to look at.
 
-### PMS spot colour
+### PMS spot color
 
 A pre-mixed ink laid down as a solid. The same ink every time, which removes run-to-run variation almost entirely.
 
-Worth specifying whenever a brand colour appears as a large solid area, and particularly when the pack sits alongside others in a range or is reordered regularly. It is also the only reliable way to match colour across two separately printed components — a lid and a base, or a carton and a label.
+Worth specifying whenever a brand color appears as a large solid area, and particularly when the pack sits alongside others in a range or is reordered regularly. It is also the only reliable way to match color across two separately printed components — a lid and a base, or a carton and a label.
 
-### One- and two-colour
+### One- and two-color
 
-A single spot colour, or a brand colour plus black. Substantially cheaper than process, and entirely appropriate for information-led packaging: research supply, trade cases, distributor cartons.
+A single spot color, or a brand color plus black. Substantially cheaper than process, and entirely appropriate for information-led packaging: research supply, trade cases, distributor cartons.
 
-Do not read this as a downgrade. A confident two-colour carton often looks better than a mediocre four-colour one.
+Do not read this as a downgrade. A confident two-color carton often looks better than a mediocre four-color one.
 
 ### Inside printing
 
@@ -61,7 +61,7 @@ Per dollar, this is one of the better-value additions available, and it is routi
 
 **Matte lamination** — the sensible default. Reduces glare, resists fingerprints, and makes small type easier to read. It also provides a good base for spot UV, which needs contrast to register.
 
-**Gloss lamination** — higher colour saturation and more impact at distance, which is why it suits display units. It shows handling marks more readily and can block, meaning stick to whatever is pressed against it, in warm storage.
+**Gloss lamination** — higher color saturation and more impact at distance, which is why it suits display units. It shows handling marks more readily and can block, meaning stick to whatever is pressed against it, in warm storage.
 
 **Soft-touch coating** — a velvety surface with a slight drag. This is the single most noticeable finish upgrade in our range; customers comment on it without being able to name it. It works best on rigid board, where the thickness amplifies the effect.
 
@@ -89,7 +89,7 @@ Some pairings reinforce each other and some fight:
 - **Matte lamination + spot UV on one element** — clean contrast that draws the eye exactly where you want it.
 - **Dark wrap + hot foil** — maximum contrast, the most immediately "premium" combination available.
 - **Gloss lamination + spot UV** — very little visible difference, because there is no contrast between the two. Avoid.
-- **Three effects on one panel** — each competes with the others and the result reads as busy. If everything is emphasised, nothing is.
+- **Three effects on one panel** — each competes with the others and the result reads as busy. If everything is emphasized, nothing is.
 
 ## Structural constraints
 

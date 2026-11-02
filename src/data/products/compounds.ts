@@ -18,7 +18,7 @@ export const compoundProducts: Product[] = [
     h1: 'Semaglutide Vial Packaging Boxes',
     category: 'compound-specific-packaging',
     summary:
-      'Small-format cartons for single-dose and multi-dose vials, with the panel space and clear label areas that pharmacy and prescriber labelling demands.',
+      'Small-format cartons for single-dose and multi-dose vials, with the panel space and clear label areas that pharmacy and prescriber labeling demands.',
     intro: [
       'Packaging for a semaglutide vial is a small-carton problem with a large information requirement. The vial itself is usually modest — often a 1ml to 3ml format — but the carton frequently has to carry printed content, a barcode, batch and expiry fields, and still leave room for a dispensing label applied downstream.',
       'These are empty cartons, inserts and labels. Peptides Boxes does not manufacture, supply or sell semaglutide or any other compound, and the name is used here only to describe the packaging format customers are asking us to build.',
@@ -26,12 +26,12 @@ export const compoundProducts: Product[] = [
     images: [
       {
         file: 'semaglutide-vial-packaging-boxes-1.png',
-        alt: 'White and blue single-vial carton standing beside a small labelled injection vial with a teal cap',
+        alt: 'White and blue single-vial carton standing beside a small labeled injection vial with a teal cap',
         caption: 'Single-vial carton with a printed side panel for batch and reference fields.',
       },
       {
         file: 'semaglutide-vial-packaging-boxes-2.png',
-        alt: 'Window carton showing one amber-labelled vial behind a clear film opening',
+        alt: 'Window carton showing one amber-labeled vial behind a clear film opening',
         caption: 'Window format allowing the vial and its label to be checked without opening.',
       },
       {
@@ -74,7 +74,7 @@ export const compoundProducts: Product[] = [
         list: [
           { term: 'Printed storage text', text: 'Content you author and approve, positioned where it will be read before the pack is opened.' },
           { term: 'Symbol space', text: 'Layout allowance for any symbols you determine are required.' },
-          { term: 'Contrast for legibility', text: 'Storage text set in solid colour on a light ground rather than reversed out of an image.' },
+          { term: 'Contrast for legibility', text: 'Storage text set in solid color on a light ground rather than reversed out of an image.' },
           { term: 'Outer carton markings', text: 'Handling and orientation markings on the transit shipper rather than the retail carton.' },
         ],
       },
@@ -103,9 +103,9 @@ export const compoundProducts: Product[] = [
       {
         heading: 'Printing and finishing',
         list: [
-          { term: 'CMYK process', text: 'Full-colour artwork where the pack is brand-facing.' },
-          { term: 'PMS spot colour', text: 'For consistent brand colour across repeat production.' },
-          { term: 'Two-colour', text: 'A common, economical specification for clinical layouts.' },
+          { term: 'CMYK process', text: 'Full-color artwork where the pack is brand-facing.' },
+          { term: 'PMS spot color', text: 'For consistent brand color across repeat production.' },
+          { term: 'Two-color', text: 'A common, economical specification for clinical layouts.' },
           { term: 'Matte lamination', text: 'Reduces glare on small type and accepts applied labels reliably.' },
           { term: 'Spot UV', text: 'Used sparingly on a logo where the pack is retail-facing.' },
         ],
@@ -143,14 +143,14 @@ export const compoundProducts: Product[] = [
         list: [
           { text: 'We reproduce the artwork you supply and approve. We do not draft it.' },
           { text: 'We do not review artwork for regulatory compliance, required statements, warnings or identifiers.' },
-          { text: 'We check files for production issues only: bleed, resolution, colour space, fold clearance, registration risk.' },
+          { text: 'We check files for production issues only: bleed, resolution, color space, fold clearance, registration risk.' },
           { text: 'Determining what must appear on your packaging is your responsibility, and should be reviewed by someone qualified for your market.' },
         ],
       },
       {
         heading: 'Quality control',
         list: [
-          { text: 'Colour is checked against the approved proof or PMS reference through the run.' },
+          { text: 'Color is checked against the approved proof or PMS reference through the run.' },
           { text: 'The reserved label zone is checked for coating and position.' },
           { text: 'Barcode area is inspected for print quality and contrast.' },
           { text: 'Insert fit is confirmed with a real vial.' },
@@ -166,7 +166,7 @@ export const compoundProducts: Product[] = [
           { text: 'No medication, peptide, compound or vial content is supplied with any order.' },
           { text: 'We have no affiliation with any pharmaceutical manufacturer or brand owner.' },
           { text: 'Compound names on this site describe compatible packaging applications only.' },
-          { text: 'Customers are responsible for legal, labelling, testing, storage, shipping and regulatory requirements applying to their products.' },
+          { text: 'Customers are responsible for legal, labeling, testing, storage, shipping and regulatory requirements applying to their products.' },
         ],
       },
     ],
@@ -178,7 +178,7 @@ export const compoundProducts: Product[] = [
       { label: 'Materials', value: 'SBS paperboard, recyclable paper-based stock' },
       { label: 'Inserts', value: 'Die-cut paperboard platform, foam cavity, syringe channel' },
       { label: 'Tamper evidence', value: 'Seal labels, perforated tear strip, shrink band, glued end flap' },
-      { label: 'Printing', value: 'CMYK, PMS spot, two-colour' },
+      { label: 'Printing', value: 'CMYK, PMS spot, two-color' },
       { label: 'Finishes', value: 'Matte lamination, aqueous coating, spot UV' },
       { label: 'Contents supplied', value: 'Empty packaging only — no semaglutide, no medication, no vial contents' },
     ],
@@ -198,7 +198,7 @@ export const compoundProducts: Product[] = [
       {
         q: 'Will your packaging make my product compliant?',
         a: [
-          'No. Packaging does not confer regulatory compliance. What must appear on your labelling and packaging, and whether your product may lawfully be supplied at all, are questions for you and your regulatory advisers.',
+          'No. Packaging does not confer regulatory compliance. What must appear on your labeling and packaging, and whether your product may lawfully be supplied at all, are questions for you and your regulatory advisers.',
         ],
       },
       {
@@ -234,7 +234,7 @@ export const compoundProducts: Product[] = [
       {
         q: 'Can I get matching labels and cartons?',
         a: [
-          'Yes. Producing both together means colour and finish match, and it avoids a mismatch between a printed carton and a separately sourced label.',
+          'Yes. Producing both together means color and finish match, and it avoids a mismatch between a printed carton and a separately sourced label.',
         ],
       },
       {
@@ -282,7 +282,7 @@ export const compoundProducts: Product[] = [
       boxStyle: 'Tuck end, window carton, auto-lock trade case',
       materials: ['SBS paperboard', 'Recyclable paper-based'],
       inserts: ['Die-cut paperboard', 'Foam cavity', 'Syringe channel'],
-      printing: ['CMYK', 'PMS', 'Two-colour'],
+      printing: ['CMYK', 'PMS', 'Two-color'],
       finishes: ['Matte lamination', 'Aqueous coating', 'Spot UV'],
     },
   },
@@ -312,7 +312,7 @@ export const compoundProducts: Product[] = [
       },
       {
         file: 'tirzepatide-packaging-boxes-3.png',
-        alt: 'Blue and white carton with a window revealing a prefilled syringe held in a moulded channel',
+        alt: 'Blue and white carton with a window revealing a prefilled syringe held in a molded channel',
         caption: 'Prefilled syringe held in a formed channel with the plunger supported.',
       },
     ],
@@ -355,7 +355,7 @@ export const compoundProducts: Product[] = [
           { term: 'Corrugated channel insert', text: 'For multi-pen trade packs where cost matters more than appearance.' },
         ],
         outro: [
-          'For pens presented behind a window, a formed tray is effectively the only option that keeps them level — see [peptide boxes with blister or moulded tray](/peptide-boxes-blister-tray/).',
+          'For pens presented behind a window, a formed tray is effectively the only option that keeps them level — see [peptide boxes with blister or molded tray](/peptide-boxes-blister-tray/).',
         ],
       },
       {
@@ -391,7 +391,7 @@ export const compoundProducts: Product[] = [
       {
         heading: 'Printing and label areas',
         list: [
-          { term: 'CMYK and PMS', text: 'Full-colour or spot-colour artwork; spot is advisable on solid brand backgrounds.' },
+          { term: 'CMYK and PMS', text: 'Full-color or spot-color artwork; spot is advisable on solid brand backgrounds.' },
           { term: 'Long-panel layout', text: 'A tall narrow panel usually needs a vertical lock-up rather than a horizontal one.' },
           { term: 'Reserved label area', text: 'Kept matte or uncoated where a dispensing label will be applied.' },
           { term: 'Barcode placement', text: 'On a flat panel away from creases and away from any applied label.' },
@@ -425,7 +425,7 @@ export const compoundProducts: Product[] = [
         list: [
           { text: 'We print artwork you supply and approve; we do not author it.' },
           { text: 'We do not review packaging content for regulatory compliance or required statements.' },
-          { text: 'Our preflight covers production issues only — bleed, resolution, colour, fold clearance, registration.' },
+          { text: 'Our preflight covers production issues only — bleed, resolution, color, fold clearance, registration.' },
           { text: 'Responsibility for what appears on the pack rests entirely with you.' },
         ],
         outro: [
@@ -451,7 +451,7 @@ export const compoundProducts: Product[] = [
           { text: 'We supply empty cartons, trays, inserts and labels. Nothing we ship contains a compound.' },
           { text: 'We are not affiliated with, endorsed by or connected to any pharmaceutical manufacturer or brand owner.' },
           { text: 'Compound names are used to describe packaging applications only.' },
-          { text: 'Legal, labelling, testing, storage, shipping and regulatory obligations for your product are yours.' },
+          { text: 'Legal, labeling, testing, storage, shipping and regulatory obligations for your product are yours.' },
         ],
       },
     ],
@@ -493,7 +493,7 @@ export const compoundProducts: Product[] = [
         ],
       },
       {
-        q: 'Are you affiliated with any pharmaceutical manufacturer?',
+        q: 'Is Peptides Boxes connected to any tirzepatide brand owner?',
         a: [
           'No. We have no affiliation, endorsement or relationship with any manufacturer or brand owner. Compound names on this site describe packaging applications only.',
         ],
@@ -525,7 +525,7 @@ export const compoundProducts: Product[] = [
       {
         q: 'Do you produce matching labels?',
         a: [
-          'Yes — carton and label produced together so colour, finish and design stay consistent across the pack.',
+          'Yes — carton and label produced together so color, finish and design stay consistent across the pack.',
         ],
       },
     ],
@@ -579,15 +579,15 @@ export const compoundProducts: Product[] = [
     h1: 'NAD+ Vial Packaging Boxes',
     category: 'compound-specific-packaging',
     summary:
-      'Multi-vial course and subscription packs where the box has to stay organised across weeks of use and look right on a wellness retail shelf.',
+      'Multi-vial course and subscription packs where the box has to stay organized across weeks of use and look right on a wellness retail shelf.',
     intro: [
       'Packaging in this category is usually bought by wellness and private-label brands rather than by distributors, and that changes the brief. The pack is often a course — several vials used in sequence over a period — and it is frequently sold direct to a customer who will keep the box on a shelf at home.',
-      'That makes organisation and appearance the two dominant requirements, ahead of pure transit protection. Peptides Boxes supplies the empty boxes, trays, inserts and labels for these packs; we do not manufacture, supply or sell NAD+ or any other compound.',
+      'That makes organization and appearance the two dominant requirements, ahead of pure transit protection. Peptides Boxes supplies the empty boxes, trays, inserts and labels for these packs; we do not manufacture, supply or sell NAD+ or any other compound.',
     ],
     images: [
       {
         file: 'nad-vial-packaging-boxes-1.png',
-        alt: 'White and pink multi-vial carton shown beside two small labelled vials with coloured caps',
+        alt: 'White and pink multi-vial carton shown beside two small labeled vials with colored caps',
         caption: 'Course pack carton with the individual vials it is designed to hold.',
       },
       {
@@ -597,7 +597,7 @@ export const compoundProducts: Product[] = [
       },
       {
         file: 'nad-vial-packaging-boxes-3.png',
-        alt: 'Dark blue carton with gold detailing shown beside a small labelled vial of the same design',
+        alt: 'Dark blue carton with gold detailing shown beside a small labeled vial of the same design',
         caption: 'Coordinated carton and vial label produced as one specification.',
       },
     ],
@@ -619,7 +619,7 @@ export const compoundProducts: Product[] = [
         heading: 'Formats we build for course packs',
         list: [
           { term: 'Four- and six-vial sets', text: 'A short course, usually in a two-piece or rigid box with printed positions.' },
-          { term: 'Eight- and ten-vial sets', text: 'A longer course; a drawer structure keeps the remaining vials organised.' },
+          { term: 'Eight- and ten-vial sets', text: 'A longer course; a drawer structure keeps the remaining vials organized.' },
           { term: 'Subscription refill packs', text: 'A lower-cost carton designed to refill an original presentation box.' },
           { term: 'Starter pack plus refill', text: 'A premium first box and a plain refill carton sharing the same tray footprint.' },
         ],
@@ -678,7 +678,7 @@ export const compoundProducts: Product[] = [
         heading: 'Printing and finishing',
         list: [
           { term: 'CMYK process', text: 'For the graphic-led artwork common in this category.' },
-          { term: 'PMS spot colour', text: 'For a consistent brand colour across starter and refill packs.' },
+          { term: 'PMS spot color', text: 'For a consistent brand color across starter and refill packs.' },
           { term: 'Inside printing', text: 'Worth the cost on a box opened many times.' },
           { term: 'Soft-touch coating', text: 'The finish customers notice most on a box they handle repeatedly.' },
           { term: 'Foil and deboss', text: 'Used sparingly on the lid of a starter pack.' },
@@ -724,7 +724,7 @@ export const compoundProducts: Product[] = [
           { text: 'Cavity retention is checked with a single vial in an otherwise empty tray.' },
           { text: 'Printed position numbering is verified against the approved cavity map.' },
           { text: 'Starter and refill packs are checked against each other for tray interchangeability.' },
-          { text: 'Colour is compared across box, insert and label as a set.' },
+          { text: 'Color is compared across box, insert and label as a set.' },
           { text: 'Loaded samples are inverted and shaken.' },
         ],
       },
@@ -734,14 +734,14 @@ export const compoundProducts: Product[] = [
           { text: 'Peptides Boxes supplies empty packaging: boxes, trays, inserts and labels.' },
           { text: 'No compound, supplement, medication or vial content is included with any order.' },
           { text: 'We make no health, wellness, efficacy or safety claims about anything a customer packs.' },
-          { text: 'Customers are responsible for all legal, labelling, testing, storage, shipping and regulatory obligations relating to their products.' },
+          { text: 'Customers are responsible for all legal, labeling, testing, storage, shipping and regulatory obligations relating to their products.' },
         ],
       },
     ],
     specs: [
       { label: 'Product', value: 'Empty boxes, trays, inserts and labels for NAD+ vial packaging applications' },
       { label: 'Typical formats', value: '4, 6, 8 and 10-vial course packs, plus refill cartons' },
-      { label: 'Design priority', value: 'Organisation when partly used, and interior presentation' },
+      { label: 'Design priority', value: 'Organization when partly used, and interior presentation' },
       { label: 'Structures', value: 'Sleeve and tray, rigid magnetic, two-piece, auto-lock carton, flip top' },
       { label: 'Materials', value: 'Rigid chipboard, SBS paperboard, kraft and recycled boards, uncoated fine paper wrap' },
       { label: 'Inserts', value: 'Folded paperboard tray, EVA foam block, formed tray, printed insert with position numbering' },
@@ -808,7 +808,7 @@ export const compoundProducts: Product[] = [
       {
         q: 'Can you produce the boxes and the labels together?',
         a: [
-          'Yes, and it is worth doing. Colour and finish match, and there is no mismatch between separately sourced components.',
+          'Yes, and it is worth doing. Color and finish match, and there is no mismatch between separately sourced components.',
         ],
       },
     ],
@@ -821,7 +821,7 @@ export const compoundProducts: Product[] = [
       {
         path: '/sleeve-tray-peptide-boxes/',
         title: 'Sleeve and Tray Peptide Boxes',
-        why: 'The structure that keeps a partly used course pack organised.',
+        why: 'The structure that keeps a partly used course pack organized.',
       },
       {
         path: '/custom-box-inserts/',
@@ -864,7 +864,7 @@ export const compoundProducts: Product[] = [
     summary:
       'Two-component packs pairing a powder vial with a solvent vial, in opaque cartons where light exclusion is a packaging requirement rather than a claim.',
     intro: [
-      'Two packaging characteristics come up repeatedly in this category. The pack is often a pair — a lyophilised powder vial with a separate solvent or diluent vial — and the carton is frequently required to be opaque, because the customer\'s specification calls for the contents to be shielded from light.',
+      'Two packaging characteristics come up repeatedly in this category. The pack is often a pair — a lyophilized powder vial with a separate solvent or diluent vial — and the carton is frequently required to be opaque, because the customer\'s specification calls for the contents to be shielded from light.',
       'Both are packaging problems we can solve concretely: independently sized cavities for unlike components, and board and coating choices that block light. Peptides Boxes supplies these as empty packaging components; we do not manufacture, supply or sell glutathione or any other compound.',
     ],
     images: [
@@ -875,7 +875,7 @@ export const compoundProducts: Product[] = [
       },
       {
         file: 'glutathione-vial-boxes-2.png',
-        alt: 'White and teal carton for a single-dose lyophilised vial, printed with product and dose panels',
+        alt: 'White and teal carton for a single-dose lyophilized vial, printed with product and dose panels',
         caption: 'Single-dose carton with clearly separated information panels.',
       },
       {
@@ -923,7 +923,7 @@ export const compoundProducts: Product[] = [
           { term: 'Single-vial carton', text: 'One powder vial, die-cut insert, opaque board.' },
           { term: 'Powder plus solvent pair', text: 'Two cavities, dividing wall, printed positions.' },
           { term: 'Three- and five-count sets', text: 'Matched vials supplied together, in a partitioned carton.' },
-          { term: 'Clinic multi-packs', text: 'Ten-count cartons for practitioner supply, usually plain and over-labelled.' },
+          { term: 'Clinic multi-packs', text: 'Ten-count cartons for practitioner supply, usually plain and over-labeled.' },
         ],
         outro: [
           'Most of these sit on a 5ml or 10ml footprint, so the cavity and carton guidance on the [5ml vial box page](/5ml-peptide-vial-boxes/) applies directly.',
@@ -934,12 +934,12 @@ export const compoundProducts: Product[] = [
         list: [
           { term: 'SBS paperboard', text: 'The standard; at a sufficient caliper it is fully opaque.' },
           { term: 'Kraft paperboard', text: 'Naturally opaque and lower cost, with limited print contrast.' },
-          { term: 'Rigid chipboard', text: 'For presentation packs; the greyboard core is entirely opaque.' },
-          { term: 'Metallised or foil-lined board', text: 'Where an additional barrier is specified by your own requirements.' },
-          { term: 'Recyclable paper-based stock', text: 'Available where no metallised layer is used.' },
+          { term: 'Rigid chipboard', text: 'For presentation packs; the grayboard core is entirely opaque.' },
+          { term: 'Metallized or foil-lined board', text: 'Where an additional barrier is specified by your own requirements.' },
+          { term: 'Recyclable paper-based stock', text: 'Available where no metallized layer is used.' },
         ],
         outro: [
-          'Opacity is a function of caliper and coating rather than colour, and a light-coloured board can be entirely opaque — see the [board grade reference](/packaging-materials/).',
+          'Opacity is a function of caliper and coating rather than color, and a light-colored board can be entirely opaque — see the [board grade reference](/packaging-materials/).',
         ],
       },
       {
@@ -954,8 +954,8 @@ export const compoundProducts: Product[] = [
       {
         heading: 'Printing and finishing',
         list: [
-          { term: 'CMYK process', text: 'For full-colour clinical or aesthetic-market artwork.' },
-          { term: 'PMS spot colour', text: 'For consistent brand colour, particularly on solid backgrounds.' },
+          { term: 'CMYK process', text: 'For full-color clinical or aesthetic-market artwork.' },
+          { term: 'PMS spot color', text: 'For consistent brand color, particularly on solid backgrounds.' },
           { term: 'Inside printing', text: 'A dark inner panel reduces internal reflection and can carry position labels.' },
           { term: 'Matte lamination', text: 'Reduces glare; also accepts applied labels reliably.' },
           { term: 'Spot UV and foil', text: 'Used sparingly, usually confined to a logo.' },
@@ -965,7 +965,7 @@ export const compoundProducts: Product[] = [
         heading: 'Vial labels for paired packs',
         list: [
           { term: 'Visually distinct labels', text: 'The powder and solvent labels should be immediately distinguishable at a glance.' },
-          { term: 'Consistent brand, different colour block', text: 'The usual solution — same design, clearly different accent.' },
+          { term: 'Consistent brand, different color block', text: 'The usual solution — same design, clearly different accent.' },
           { term: 'Variable data', text: 'Batch and lot fields printed per unit.' },
           { term: 'Moisture resistance', text: 'For vials that may be refrigerated and handled with damp hands.' },
         ],
@@ -995,7 +995,7 @@ export const compoundProducts: Product[] = [
           { text: 'Both cavities are fit-tested with their actual vials, not with one representative sample.' },
           { text: 'Wall thickness between cavities is verified.' },
           { text: 'Cartons are checked for full closure with no light gaps at the flaps where opacity is specified.' },
-          { text: 'Colour is checked against the approved proof.' },
+          { text: 'Color is checked against the approved proof.' },
           { text: 'Loaded samples are inverted and shaken.' },
         ],
       },
@@ -1005,16 +1005,16 @@ export const compoundProducts: Product[] = [
           { text: 'Peptides Boxes manufactures empty cartons, inserts, trays and labels only.' },
           { text: 'No glutathione, solvent, diluent, medication or vial content is supplied with any order.' },
           { text: 'We make no claims about the stability, safety or efficacy of anything a customer packs.' },
-          { text: 'Legal, labelling, testing, storage, shipping and regulatory responsibility rests with the customer.' },
+          { text: 'Legal, labeling, testing, storage, shipping and regulatory responsibility rests with the customer.' },
         ],
       },
     ],
     specs: [
       { label: 'Product', value: 'Empty cartons, inserts and labels for glutathione vial packaging applications' },
       { label: 'Typical formats', value: 'Single vial, powder plus solvent pair, 3, 5 and 10-count sets' },
-      { label: 'Light exclusion', value: 'Opaque board, no window, optional dark inside printing, optional metallised or foil-lined board' },
+      { label: 'Light exclusion', value: 'Opaque board, no window, optional dark inside printing, optional metallized or foil-lined board' },
       { label: 'Cavity design', value: 'Independently sized cavities with a dividing wall and optional depth staggering' },
-      { label: 'Materials', value: 'SBS paperboard, kraft paperboard, rigid chipboard, metallised board, recyclable paper-based' },
+      { label: 'Materials', value: 'SBS paperboard, kraft paperboard, rigid chipboard, metallized board, recyclable paper-based' },
       { label: 'Inserts', value: 'Two-cavity die-cut platform, two-cavity foam block, folded partition, formed tray' },
       { label: 'Printing', value: 'CMYK, PMS spot, inside printing' },
       { label: 'Finishes', value: 'Matte lamination, spot UV, foil' },
@@ -1047,9 +1047,9 @@ export const compoundProducts: Product[] = [
         ],
       },
       {
-        q: 'What is metallised or foil-lined board?',
+        q: 'What is metallized or foil-lined board?',
         a: [
-          'Board with a metallised layer that adds a barrier beyond what paper alone provides. It is specified where a customer\'s own requirements call for it. It also complicates recycling, so we will tell you what the trade-off is.',
+          'Board with a metallized layer that adds a barrier beyond what paper alone provides. It is specified where a customer\'s own requirements call for it. It also complicates recycling, so we will tell you what the trade-off is.',
         ],
       },
       {
@@ -1065,7 +1065,7 @@ export const compoundProducts: Product[] = [
         ],
       },
       {
-        q: 'Will your packaging make my product compliant?',
+        q: 'Does this carton make my product compliant?',
         a: [
           'No. Packaging does not create compliance. What your product requires, and whether it may lawfully be supplied, are matters for you and your regulatory advisers.',
         ],
@@ -1073,7 +1073,7 @@ export const compoundProducts: Product[] = [
       {
         q: 'Can these cartons be recycled?',
         a: [
-          'A paperboard carton with a paperboard insert and an aqueous coating goes into a standard paper stream. Adding a metallised layer or a plastic lamination changes that, and we will say so explicitly rather than describing the pack as recyclable regardless.',
+          'A paperboard carton with a paperboard insert and an aqueous coating goes into a standard paper stream. Adding a metallized layer or a plastic lamination changes that, and we will say so explicitly rather than describing the pack as recyclable regardless.',
         ],
       },
       {
@@ -1092,7 +1092,7 @@ export const compoundProducts: Product[] = [
       {
         path: '/bacteriostatic-water-packaging-boxes/',
         title: 'Bacteriostatic Water Packaging Boxes',
-        why: 'Covers the diluent side of a paired pack and its distinct labelling area.',
+        why: 'Covers the diluent side of a paired pack and its distinct labeling area.',
       },
       {
         path: '/packaging-materials/',
@@ -1119,7 +1119,7 @@ export const compoundProducts: Product[] = [
       vialSizes: ['2ml', '3ml', '5ml', '10ml'],
       capacity: '1–10 vials',
       boxStyle: 'Tuck end, two-piece, partitioned carton',
-      materials: ['SBS paperboard', 'Kraft paperboard', 'Rigid chipboard', 'Metallised board', 'Recyclable paper-based'],
+      materials: ['SBS paperboard', 'Kraft paperboard', 'Rigid chipboard', 'Metallized board', 'Recyclable paper-based'],
       inserts: ['Two-cavity die-cut platform', 'Two-cavity foam block', 'Folded partition', 'Formed tray'],
       printing: ['CMYK', 'PMS', 'Inside printing'],
       finishes: ['Matte lamination', 'Spot UV', 'Foil'],
@@ -1135,7 +1135,7 @@ export const compoundProducts: Product[] = [
     summary:
       'Multi-component kit cartons holding a vial, a diluent ampoule and often a syringe — three different shapes that each need a different cavity profile.',
     intro: [
-      'The defining packaging characteristic in this category is component variety. A pack frequently contains a lyophilised vial, a diluent ampoule and sometimes a syringe — three objects with three completely different geometries, all of which have to be held securely in one insert.',
+      'The defining packaging characteristic in this category is component variety. A pack frequently contains a lyophilized vial, a diluent ampoule and sometimes a syringe — three objects with three completely different geometries, all of which have to be held securely in one insert.',
       'An ampoule in particular is the awkward one: it has no flat base, so it cannot sit in a punched hole the way a vial can. Peptides Boxes builds the empty cartons and inserts for these kits, and supplies no compound, diluent or device of any kind.',
     ],
     images: [
@@ -1146,12 +1146,12 @@ export const compoundProducts: Product[] = [
       },
       {
         file: 'hcg-vial-boxes-2.png',
-        alt: 'Flat white carton lying beside a small labelled vial with a dark cap',
+        alt: 'Flat white carton lying beside a small labeled vial with a dark cap',
         caption: 'Low-profile carton proportion suited to a vial packed alongside an ampoule.',
       },
       {
         file: 'hcg-vial-boxes-3.png',
-        alt: 'White and teal kit carton standing next to a labelled 5ml vial with a teal cap',
+        alt: 'White and teal kit carton standing next to a labeled 5ml vial with a teal cap',
         caption: 'Two-component kit carton with the vial that sets the cavity size.',
       },
     ],
@@ -1291,13 +1291,13 @@ export const compoundProducts: Product[] = [
           { text: 'Peptides Boxes supplies empty cartons, inserts, trays and labels.' },
           { text: 'No HCG, diluent, ampoule, syringe, medication or vial content is supplied with any order.' },
           { text: 'We are not affiliated with any pharmaceutical manufacturer or brand owner.' },
-          { text: 'Customers are responsible for all legal, labelling, testing, storage, shipping and regulatory obligations.' },
+          { text: 'Customers are responsible for all legal, labeling, testing, storage, shipping and regulatory obligations.' },
         ],
       },
     ],
     specs: [
       { label: 'Product', value: 'Empty kit cartons, inserts and labels for HCG vial packaging applications' },
-      { label: 'Typical components', value: 'Lyophilised vial, diluent ampoule, optional syringe and accessories' },
+      { label: 'Typical components', value: 'Lyophilized vial, diluent ampoule, optional syringe and accessories' },
       { label: 'Cavity profiles', value: 'Punched hole or milled cavity for vials, curved cradle for ampoules, channel with flange relief for syringes' },
       { label: 'Layouts', value: 'Side by side, three-position, multi-vial with shared diluent, stacked' },
       { label: 'Structures', value: 'Straight tuck end, two-piece, flip top, sleeve and tray, auto-lock carton' },
@@ -1327,7 +1327,7 @@ export const compoundProducts: Product[] = [
         ],
       },
       {
-        q: 'Can the kit include a syringe?',
+        q: 'Can an hCG kit box hold a syringe as well?',
         a: [
           'Yes — a channel with a relief at the plunger flange. Send the actual syringe, because barrel length and flange width vary between suppliers.',
         ],
@@ -1359,7 +1359,7 @@ export const compoundProducts: Product[] = [
       {
         q: 'Can I have a plain carton to over-label later?',
         a: [
-          'Yes. Plain or single-colour cartons with a defined matte area for an applied label are common in this category, particularly for practitioner supply.',
+          'Yes. Plain or single-color cartons with a defined matte area for an applied label are common in this category, particularly for practitioner supply.',
         ],
       },
       {
@@ -1419,9 +1419,9 @@ export const compoundProducts: Product[] = [
     h1: 'Bacteriostatic Water Packaging Boxes',
     category: 'compound-specific-packaging',
     summary:
-      'High-count, cost-driven cartons for larger multi-dose diluent vials, usually plain or lightly printed and designed to be over-labelled downstream.',
+      'High-count, cost-driven cartons for larger multi-dose diluent vials, usually plain or lightly printed and designed to be over-labeled downstream.',
     intro: [
-      'Diluent packaging is a volume business, and the economics work differently from branded product cartons. Vials are larger — commonly 10ml to 30ml — counts per case are higher, printing is often minimal, and the carton is frequently over-labelled by whoever distributes it.',
+      'Diluent packaging is a volume business, and the economics work differently from branded product cartons. Vials are larger — commonly 10ml to 30ml — counts per case are higher, printing is often minimal, and the carton is frequently over-labeled by whoever distributes it.',
       'That makes cost per unit and case efficiency the dominant considerations. Peptides Boxes produces these cartons, partitions and labels as empty packaging components; we do not manufacture, supply or sell bacteriostatic water or any other liquid.',
     ],
     images: [
@@ -1455,9 +1455,9 @@ export const compoundProducts: Product[] = [
         ],
       },
       {
-        heading: 'Designing for over-labelling',
+        heading: 'Designing for over-labeling',
         body: [
-          'These cartons are frequently labelled downstream, and designing for that from the start avoids a common and expensive problem.',
+          'These cartons are frequently labeled downstream, and designing for that from the start avoids a common and expensive problem.',
         ],
         list: [
           { term: 'Defined clear zone', text: 'An area sized to the applied label, kept free of printed content.' },
@@ -1488,7 +1488,7 @@ export const compoundProducts: Product[] = [
           { term: 'B-flute corrugated', text: 'The workhorse for ten- and twenty-five count cases. Strong, cheap, prints adequately.' },
           { term: 'E-flute corrugated', text: 'Where the case is retail-facing and print quality matters more.' },
           { term: 'Heavier SBS paperboard', text: 'For single-vial cartons and smaller counts.' },
-          { term: 'Kraft board', text: 'Plain, functional and the lowest-cost option for a carton that will be over-labelled anyway.' },
+          { term: 'Kraft board', text: 'Plain, functional and the lowest-cost option for a carton that will be over-labeled anyway.' },
           { term: 'Recyclable paper-based stock', text: 'Straightforward here, since these packs rarely need lamination or foam.' },
         ],
       },
@@ -1498,7 +1498,7 @@ export const compoundProducts: Product[] = [
           { term: 'Twin-wall corrugated partitions', text: 'The standard for multi-count cases; cells stiffen the case as well as separating vials.' },
           { term: 'Single-wall partitions', text: 'Adequate for lighter counts and smaller vials.' },
           { term: 'Die-cut deck', text: 'For single-vial cartons where the vial base rests on the box floor.' },
-          { term: 'Moulded pulp tray', text: 'Where a formed tray is wanted without plastic.' },
+          { term: 'Molded pulp tray', text: 'Where a formed tray is wanted without plastic.' },
         ],
         outro: [
           'Partition assembly is worth planning: a twenty-five cell grid takes noticeably longer to erect than a ten cell one, and that time is a real cost at volume. The [custom box inserts](/custom-box-inserts/) page covers the options.',
@@ -1507,8 +1507,8 @@ export const compoundProducts: Product[] = [
       {
         heading: 'Printing that suits a low-cost carton',
         list: [
-          { term: 'One-colour printing', text: 'The most common specification. Product identification and handling text in a single ink.' },
-          { term: 'Two-colour', text: 'A brand colour plus black, where some differentiation is wanted.' },
+          { term: 'One-color printing', text: 'The most common specification. Product identification and handling text in a single ink.' },
+          { term: 'Two-color', text: 'A brand color plus black, where some differentiation is wanted.' },
           { term: 'CMYK process', text: 'Where the case is retail-facing rather than trade.' },
           { term: 'Plain unprinted', text: 'A genuine option, and the cheapest; all content applied by label.' },
         ],
@@ -1571,7 +1571,7 @@ export const compoundProducts: Product[] = [
           { text: 'Peptides Boxes supplies empty cartons, cases, partitions and labels only.' },
           { text: 'No bacteriostatic water, diluent, solvent or liquid of any kind is supplied with any order.' },
           { text: 'We make no claims about the sterility, suitability or safety of anything a customer packs.' },
-          { text: 'Customers are responsible for all legal, labelling, testing, storage, shipping and regulatory obligations.' },
+          { text: 'Customers are responsible for all legal, labeling, testing, storage, shipping and regulatory obligations.' },
         ],
       },
     ],
@@ -1581,9 +1581,9 @@ export const compoundProducts: Product[] = [
       { label: 'Common counts', value: '1, 10 (5 × 2) and 25 (5 × 5) per case' },
       { label: 'Structures', value: 'Auto-lock carton, two-piece, partitioned corrugated case' },
       { label: 'Materials', value: 'B-flute and E-flute corrugated, heavier SBS paperboard, kraft board, recyclable paper-based' },
-      { label: 'Inserts', value: 'Twin-wall partitions, single-wall partitions, die-cut deck, moulded pulp tray' },
-      { label: 'Over-labelling', value: 'Defined matte or uncoated clear zone on a flat panel, sized to your label' },
-      { label: 'Printing', value: 'One-colour, two-colour, CMYK, or entirely plain' },
+      { label: 'Inserts', value: 'Twin-wall partitions, single-wall partitions, die-cut deck, molded pulp tray' },
+      { label: 'Over-labeling', value: 'Defined matte or uncoated clear zone on a flat panel, sized to your label' },
+      { label: 'Printing', value: 'One-color, two-color, CMYK, or entirely plain' },
       { label: 'Finishes', value: 'Uncoated, aqueous coating, matte lamination (outside the label zone)' },
       { label: 'Contents supplied', value: 'Empty packaging only — no bacteriostatic water, no diluent, no liquid' },
     ],
@@ -1631,7 +1631,7 @@ export const compoundProducts: Product[] = [
         ],
       },
       {
-        q: 'Will your packaging make my product compliant?',
+        q: 'Will this packaging make my product compliant to sell?',
         a: [
           'No. Packaging does not create compliance. What your product requires, and whether it may lawfully be supplied, are matters for you and your regulatory advisers.',
         ],
@@ -1686,8 +1686,8 @@ export const compoundProducts: Product[] = [
       capacity: '1–25 vials',
       boxStyle: 'Auto-lock carton, two-piece, partitioned corrugated case',
       materials: ['B-flute corrugated', 'E-flute corrugated', 'SBS paperboard', 'Kraft board', 'Recyclable paper-based'],
-      inserts: ['Twin-wall partitions', 'Single-wall partitions', 'Die-cut deck', 'Moulded pulp tray'],
-      printing: ['One-colour', 'Two-colour', 'CMYK', 'Plain unprinted'],
+      inserts: ['Twin-wall partitions', 'Single-wall partitions', 'Die-cut deck', 'Molded pulp tray'],
+      printing: ['One-color', 'Two-color', 'CMYK', 'Plain unprinted'],
       finishes: ['Uncoated', 'Aqueous coating', 'Matte lamination'],
     },
   },

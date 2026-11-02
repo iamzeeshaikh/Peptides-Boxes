@@ -47,7 +47,7 @@ Plenty. The components are entirely specifiable, and each has known characterist
 
 - *Expanded polystyrene (EPS)* — the traditional option. Effective insulator, bulky, and difficult to recycle in most areas.
 - *Polyurethane (PU) panels* — thinner than EPS for a comparable insulating effect, so more internal space within the same outer dimension.
-- *Paper-based insulated liners* — moulded or padded paper structures that go into paper recycling streams. They behave differently from foam and that difference has to be tested rather than assumed.
+- *Paper-based insulated liners* — molded or padded paper structures that go into paper recycling streams. They behave differently from foam and that difference has to be tested rather than assumed.
 - *Foil-faced bubble* — thin, flexible, lowest cost, lowest bulk, and the least insulating.
 - *Insulated corrugated* — an integrated insulating layer, giving a single-material shipper.
 
@@ -77,7 +77,7 @@ A shipper sized to its load, with dividers filling the remaining gaps, performs 
 
 A common and expensive assumption is that an insulated shipper replaces the product box.
 
-It does not. The shipper protects the box; the box and its insert hold the vial. Relying on a shipper alone to immobilise glass is how vials get damaged inside packaging that performed exactly as intended thermally.
+It does not. The shipper protects the box; the box and its insert hold the vial. Relying on a shipper alone to immobilize glass is how vials get damaged inside packaging that performed exactly as intended thermally.
 
 ## What validation actually involves
 

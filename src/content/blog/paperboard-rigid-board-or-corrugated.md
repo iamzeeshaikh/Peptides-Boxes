@@ -45,7 +45,7 @@ The main variable within this family is caliper — thickness. A taller carton n
 
 ## Rigid board
 
-Greyboard — a thick, dense recycled chipboard — cut flat, cornered, and then wrapped in a separately printed sheet. The greyboard gives structure; the wrap gives the surface.
+Grayboard — a thick, dense recycled chipboard — cut flat, cornered, and then wrapped in a separately printed sheet. The grayboard gives structure; the wrap gives the surface.
 
 **Good at:** squareness, perceived value, holding shape when empty, taking a deep emboss or deboss, surviving repeated opening.
 
@@ -69,7 +69,7 @@ A fluted medium sandwiched between liners. The flute size determines the charact
 
 The most useful question is: **what is the loaded weight, and does the box carry it or does something else?**
 
-- A carton whose contents are held by an insert, travelling inside a case → folding board.
+- A carton whose contents are held by an insert, traveling inside a case → folding board.
 - A carton carrying several filled vials with nothing outside it → corrugated, or folding board with an auto-lock bottom.
 - A box that is opened repeatedly and kept → rigid.
 - A case holding ten or more filled vials → corrugated, without much argument.
@@ -85,11 +85,11 @@ All three families are paper-based and all three are recyclable in principle. Wh
 - Magnets in a rigid box have to be removed.
 - Foam inserts are not paper.
 
-If single-stream recycling is a requirement, it is entirely achievable — kraft or SBS with an aqueous coating, a folded paperboard or moulded pulp insert, and either no window or an unfilmed die-cut. What you give up is some moisture resistance and some impact protection, and it is better to know that up front than to discover it.
+If single-stream recycling is a requirement, it is entirely achievable — kraft or SBS with an aqueous coating, a folded paperboard or molded pulp insert, and either no window or an unfilmed die-cut. What you give up is some moisture resistance and some impact protection, and it is better to know that up front than to discover it.
 
 ## Grain direction, briefly
 
-Paperboard has a fibre direction. Folds running with the grain crease cleanly; folds running across it crack, and they crack far more readily in very dry conditions.
+Paperboard has a fiber direction. Folds running with the grain crease cleanly; folds running across it crack, and they crack far more readily in very dry conditions.
 
 This is not a detail you have to specify — we set it when cutting — but it explains a common complaint. If cartons from a previous supplier cracked at the creases, grain direction is the usual culprit rather than board quality.
 

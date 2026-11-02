@@ -3,7 +3,7 @@ import type { Category } from './types';
 /**
  * Category hubs. Each one is written as a selection guide for its own
  * decision — vial size, kit capacity, construction, protection, compound
- * application, labelling — rather than as an archive of product cards.
+ * application, labeling — rather than as an archive of product cards.
  */
 export const categories: Category[] = [
   {
@@ -24,7 +24,7 @@ export const categories: Category[] = [
           'Between 2ml and 10ml the vial roughly triples in filled mass and gains about 15 mm in height. Those two changes drive almost every difference between the four pages below.',
         ],
         list: [
-          { term: 'Smaller vials are a tolerance problem', text: 'At 2ml, a cavity a millimetre too wide lets the vial rock. Precision matters more than strength.' },
+          { term: 'Smaller vials are a tolerance problem', text: 'At 2ml, a cavity a millimeter too wide lets the vial rock. Precision matters more than strength.' },
           { term: 'Mid sizes are a layout problem', text: 'At 3ml and 5ml the decisions are about count, row arrangement and how the box ships.' },
           { term: 'Larger vials are a structural problem', text: 'At 10ml, cavity depth, board caliper and base strength start to determine whether the pack survives.' },
           { term: 'Cap diameter sets the insert opening', text: 'On any size, the vial passes cap-first through a die-cut hole, so the cap governs.' },
@@ -33,13 +33,13 @@ export const categories: Category[] = [
       {
         heading: 'Choosing between adjacent sizes',
         body: [
-          'A surprising number of enquiries arrive before the fill volume is finally settled. If that is where you are, two points are worth knowing.',
+          'A surprising number of inquiries arrive before the fill volume is finally settled. If that is where you are, two points are worth knowing.',
         ],
         list: [
           { term: '2ml and 3ml often share a diameter', text: 'Which means one carton can sometimes serve both, using a dual-depth insert.' },
           { term: '5ml and 10ml rarely share anything', text: 'Both diameter and height change, so the die line has to be new even if the artwork carries over.' },
           { term: 'Decide before tooling a tray', text: 'Formed tray tooling is vial-specific and not cheap to redo.' },
-          { term: 'Artwork can usually carry across', text: 'Colours, typography and finishing translate between sizes; the die line does not.' },
+          { term: 'Artwork can usually carry across', text: 'Colors, typography and finishing translate between sizes; the die line does not.' },
         ],
         outro: [
           'If the volume is still moving, the practical sequence in our guide to [choosing boxes for common vial sizes](/blog/how-to-choose-boxes-for-vial-sizes/) sets out what to lock down first.',
@@ -87,7 +87,7 @@ export const categories: Category[] = [
       {
         q: 'How many vials should go in one box?',
         a: [
-          'That is a separate decision from vial size, and it is covered on the [vial kit boxes](/vial-kit-boxes/) hub, which is organised by capacity rather than by vial dimension.',
+          'That is a separate decision from vial size, and it is covered on the [vial kit boxes](/vial-kit-boxes/) hub, which is organized by capacity rather than by vial dimension.',
         ],
       },
       {
@@ -138,9 +138,9 @@ export const categories: Category[] = [
     name: 'Vial Kit Boxes',
     navLabel: 'By capacity',
     h1: 'Vial Kit Boxes by Capacity',
-    summary: 'Boxes organised by how many vials they hold and how those vials relate to one another.',
+    summary: 'Boxes organized by how many vials they hold and how those vials relate to one another.',
     intro: [
-      'Capacity changes packaging more than most people expect. One vial is a presentation problem. Two is usually a pairing problem. Four introduces layout and sequence. Six shifts the economics toward trays. Ten becomes a question of load distribution and organisation.',
+      'Capacity changes packaging more than most people expect. One vial is a presentation problem. Two is usually a pairing problem. Four introduces layout and sequence. Six shifts the economics toward trays. Ten becomes a question of load distribution and organization.',
       'These five pages follow that progression, and each is written around the specific thing that count makes difficult.',
     ],
     sections: [
@@ -281,7 +281,7 @@ export const categories: Category[] = [
     summary: 'Constructions compared honestly — how each is made, what it costs, and where it fails.',
     intro: [
       'Structure is the largest single cost in any packaging project and the hardest thing to change once artwork is finished. It is worth choosing deliberately rather than defaulting to whatever the last supplier quoted.',
-      'These eight pages describe each construction from the die line or the greyboard up, including the failure modes. A tuck carton is not a cheap rigid box; it is a different thing that is good at different jobs.',
+      'These eight pages describe each construction from the die line or the grayboard up, including the failure modes. A tuck carton is not a cheap rigid box; it is a different thing that is good at different jobs.',
     ],
     sections: [
       {
@@ -330,7 +330,7 @@ export const categories: Category[] = [
         ],
         list: [
           { term: 'Tuck cartons', text: 'Bottom flaps give way under load; flaps soften with repeated opening; the box collapses once empty.' },
-          { term: 'Two-piece boxes', text: 'Lid fit loosens on folding board, and lid and base can show slight colour variation.' },
+          { term: 'Two-piece boxes', text: 'Lid fit loosens on folding board, and lid and base can show slight color variation.' },
           { term: 'Rigid magnetic boxes', text: 'Wrap corners scuff easily and the box takes real volume in storage.' },
           { term: 'Sleeve and tray', text: 'A belly band or loose sleeve lets the tray slide out unless a stop is designed in.' },
           { term: 'Window cartons', text: 'The window panel is the weakest face; place it badly and the box crushes there.' },
@@ -345,7 +345,7 @@ export const categories: Category[] = [
       {
         q: 'Which box style is cheapest?',
         a: [
-          'A straight tuck end carton in SBS board with one-colour printing and no lamination. Nothing else comes close on unit cost, and for many vial packs it is entirely adequate.',
+          'A straight tuck end carton in SBS board with one-color printing and no lamination. Nothing else comes close on unit cost, and for many vial packs it is entirely adequate.',
         ],
       },
       {
@@ -443,7 +443,7 @@ export const categories: Category[] = [
           },
           {
             term: 'Formed tray',
-            text: 'Holds by moulded pocket. Identical every time, machine-loadable, but carries vial-specific tooling costs.',
+            text: 'Holds by molded pocket. Identical every time, machine-loadable, but carries vial-specific tooling costs.',
           },
         ],
         outro: [
@@ -487,13 +487,13 @@ export const categories: Category[] = [
       {
         q: 'Is foam always the safest choice?',
         a: [
-          'It is the most protective, but it is frequently unnecessary. A light vial travelling inside an outer shipping case is well served by a die-cut paperboard platform at a fraction of the cost.',
+          'It is the most protective, but it is frequently unnecessary. A light vial traveling inside an outer shipping case is well served by a die-cut paperboard platform at a fraction of the cost.',
         ],
       },
       {
         q: 'Can an insert be fully recyclable?',
         a: [
-          'A paperboard insert goes into the same stream as the carton, provided it is uncoated or aqueous-coated. Foam and plastic trays do not, and need separating. Moulded pulp is a formed tray that does recycle with paper.',
+          'A paperboard insert goes into the same stream as the carton, provided it is uncoated or aqueous-coated. Foam and plastic trays do not, and need separating. Molded pulp is a formed tray that does recycle with paper.',
         ],
       },
       {
@@ -587,7 +587,7 @@ export const categories: Category[] = [
           { term: 'Unlike components in one pack', text: 'Vials, ampoules, syringes and diluents each need their own cavity profile.' },
           { term: 'Storage communication', text: 'Where storage information appears on the pack, and how legibly.' },
           { term: 'Tamper evidence', text: 'Which option is appropriate, and who decides that it is required.' },
-          { term: 'Over-labelling', text: 'Reserving a matte, flat area so applied labels adhere reliably.' },
+          { term: 'Over-labeling', text: 'Reserving a matte, flat area so applied labels adhere reliably.' },
         ],
         outro: [
           'Every one of these is a layout decision made before artwork starts, which is why the [file preparation requirements](/artwork-guidelines/) matter as much on these formats as the structure does.',
@@ -599,8 +599,8 @@ export const categories: Category[] = [
           'This matters more on these pages than anywhere else on the site.',
         ],
         list: [
-          { text: 'You determine what must appear on your packaging and labelling.' },
-          { text: 'You are responsible for legal, labelling, testing, storage, shipping and regulatory requirements.' },
+          { text: 'You determine what must appear on your packaging and labeling.' },
+          { text: 'You are responsible for legal, labeling, testing, storage, shipping and regulatory requirements.' },
           { text: 'We reproduce approved artwork and check it for production issues only.' },
           { text: 'We do not review content for mandatory statements, warnings, symbols or claims.' },
           { text: 'Nothing we supply contains a compound, medication or vial content.' },
@@ -626,7 +626,7 @@ export const categories: Category[] = [
       {
         q: 'Will your packaging make my product legally compliant?',
         a: [
-          'No. Packaging is a component; it does not create regulatory compliance. Whether your product may lawfully be supplied, and what its labelling must contain, are questions for you and your regulatory advisers.',
+          'No. Packaging is a component; it does not create regulatory compliance. Whether your product may lawfully be supplied, and what its labeling must contain, are questions for you and your regulatory advisers.',
         ],
       },
       {
@@ -638,13 +638,13 @@ export const categories: Category[] = [
       {
         q: 'Are you affiliated with any pharmaceutical company?',
         a: [
-          'No. We have no affiliation, endorsement, licence or supply relationship with any pharmaceutical manufacturer or brand owner.',
+          'No. We have no affiliation, endorsement, license or supply relationship with any pharmaceutical manufacturer or brand owner.',
         ],
       },
       {
         q: 'Can you supply plain, unbranded cartons?',
         a: [
-          'Yes. Plain or single-colour cartons with a reserved matte area for an applied label are common in these categories, particularly for distributor and practitioner supply.',
+          'Yes. Plain or single-color cartons with a reserved matte area for an applied label are common in these categories, particularly for distributor and practitioner supply.',
         ],
       },
     ],
@@ -702,7 +702,7 @@ export const categories: Category[] = [
         list: [
           {
             term: 'Facestock',
-            text: 'Determines moisture behaviour. A film label is waterproof; a paper one is not, regardless of what is printed on it.',
+            text: 'Determines moisture behavior. A film label is waterproof; a paper one is not, regardless of what is printed on it.',
           },
           {
             term: 'Adhesive',
@@ -764,7 +764,7 @@ export const categories: Category[] = [
       {
         q: 'Do labels make a product compliant?',
         a: [
-          'No. A label is a printed component. What your labelling must contain, and whether your product may lawfully be supplied, are matters for you and your regulatory advisers. We do not review label content.',
+          'No. A label is a printed component. What your labeling must contain, and whether your product may lawfully be supplied, are matters for you and your regulatory advisers. We do not review label content.',
         ],
       },
       {
@@ -776,7 +776,7 @@ export const categories: Category[] = [
       {
         q: 'Can you match labels to our cartons?',
         a: [
-          'Yes, and producing both together is the reliable way to do it. Different substrates reproduce colour differently, so a spot colour reference and a physical sample are both worth having.',
+          'Yes, and producing both together is the reliable way to do it. Different substrates reproduce color differently, so a spot color reference and a physical sample are both worth having.',
         ],
       },
     ],
@@ -799,7 +799,7 @@ export const categories: Category[] = [
       },
     ],
     cta: {
-      heading: 'Send a vial, get a labelled sample',
+      heading: 'Send a vial, get a labeled sample',
       body: 'Tell us the application temperature and what the label will contact. We will print a sample, apply it to your vial and send it back for you to test.',
       button: 'Request a label sample',
     },

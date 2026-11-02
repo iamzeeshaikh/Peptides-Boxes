@@ -5,7 +5,7 @@ summary: 'Foam is not automatically the better insert. The question that settles
 published: '2026-02-19'
 updated: '2026-06-25'
 heroImage: 'peptide-boxes-eva-foam-insert-2.png'
-heroAlt: 'Kraft mailer box open showing six labelled vials seated in a black foam insert'
+heroAlt: 'Kraft mailer box open showing six labeled vials seated in a black foam insert'
 topic: 'Inserts'
 cta:
   heading: 'Let us tell you which one you need'
@@ -56,7 +56,7 @@ Everything else is a secondary consideration.
 - **Heavy vials.** A filled 10ml vial has enough momentum to tear a single-layer paperboard hole.
 - **Repeated opening.** Every removal flexes a paperboard relief tab a little further; after several cycles the grip weakens. Foam tolerates the cycle far better.
 - **Mixed components.** One block can carry a round vial cavity, a syringe channel and an ampoule cradle, each cut to its own item.
-- **Presentation.** A flush black foam surface makes labelled vials read cleanly on opening in a way bare board does not.
+- **Presentation.** A flush black foam surface makes labeled vials read cleanly on opening in a way bare board does not.
 
 ## Where paperboard is the right answer
 
@@ -70,7 +70,7 @@ Everything else is a secondary consideration.
 
 We would rather give you the shape of it than a misleading number, since it varies with size, count and quantity.
 
-Foam typically costs several times a comparable paperboard insert. The gap is widest at low volumes, where foam cutting is relatively labour-intensive and paperboard die-cutting amortises quickly. It narrows at high volumes but never closes.
+Foam typically costs several times a comparable paperboard insert. The gap is widest at low volumes, where foam cutting is relatively labor-intensive and paperboard die-cutting amortizes quickly. It narrows at high volumes but never closes.
 
 Set against that, foam removes a component from the pack in some cases — a foam block with a lid pad can replace a platform, a partition and void fill.
 
@@ -100,7 +100,7 @@ For a 10ml vial inside an outer case, that is often the right specification — 
 
 1. Does the box ship on its own? → **Foam.**
 2. Is the vial 10ml or heavier? → **Foam, or twin-wall paperboard.**
-3. Must the pack recycle in one stream? → **Paperboard or moulded pulp.**
+3. Must the pack recycle in one stream? → **Paperboard or molded pulp.**
 4. Will it be opened repeatedly? → **Foam.**
 5. None of the above? → **Paperboard**, and put the saving into the printing.
 

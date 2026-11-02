@@ -2,8 +2,8 @@ import type { Product } from '../types';
 
 /**
  * Labels and extras. One product page, written around the practical
- * constraints of labelling small glass vials: panel geometry, adhesive
- * behaviour on cold glass, moisture and oil resistance, variable data,
+ * constraints of labeling small glass vials: panel geometry, adhesive
+ * behavior on cold glass, moisture and oil resistance, variable data,
  * and print legibility at very small sizes.
  */
 export const labelProducts: Product[] = [
@@ -32,7 +32,7 @@ export const labelProducts: Product[] = [
       },
       {
         file: 'custom-peptide-vial-labels-3.png',
-        alt: 'Gloved hand holding a labelled peptide vial with the printed label clearly legible',
+        alt: 'Gloved hand holding a labeled peptide vial with the printed label clearly legible',
         caption: 'Label legibility checked at the distance it is actually read from.',
       },
     ],
@@ -107,7 +107,7 @@ export const labelProducts: Product[] = [
           },
           {
             term: 'Removable adhesive',
-            text: 'Peels away without residue. Used for temporary identification, inventory marking or trial labelling.',
+            text: 'Peels away without residue. Used for temporary identification, inventory marking or trial labeling.',
           },
           {
             term: 'Cold-temperature adhesive',
@@ -151,7 +151,7 @@ export const labelProducts: Product[] = [
           { term: 'Batch and lot numbers', text: 'Printed per batch, or per label where each unit is individually tracked.' },
           { term: 'Expiry and manufacture dates', text: 'Printed as part of the label rather than overprinted later.' },
           { term: 'Sequential numbering', text: 'For course packs where each vial has a position, or for unit-level traceability.' },
-          { term: 'Serialised codes', text: 'Unique codes per label, supplied by you as a data file.' },
+          { term: 'Serialized codes', text: 'Unique codes per label, supplied by you as a data file.' },
           { term: 'Product name variation', text: 'One design across a set, with the product name changing per position.' },
         ],
         outro: [
@@ -177,7 +177,7 @@ export const labelProducts: Product[] = [
           { term: 'Quiet zone', text: 'The clear margin either side of the code. Crowding it with other content is a common cause of failure.' },
           { term: 'Curvature', text: 'A linear barcode wrapped around a small-diameter vial distorts. Orienting the bars parallel to the vial axis helps considerably.' },
           { term: 'QR and 2D codes', text: 'Tolerate curvature better than linear barcodes and fit a small square area more efficiently.' },
-          { term: 'Contrast', text: 'Dark bars on a light ground. Coloured or reversed codes scan unreliably.' },
+          { term: 'Contrast', text: 'Dark bars on a light ground. Colored or reversed codes scan unreliably.' },
         ],
         outro: [
           'We will flag a code that looks likely to fail at proofing. Verifying that the code is correct, registered to you and appropriate for your market is your responsibility.',
@@ -210,13 +210,13 @@ export const labelProducts: Product[] = [
         list: [
           { text: 'Work on the label die line we supply, at 100% scale.' },
           { text: 'Keep all critical content at least 2 mm inside the label edge, more on a wrap-around.' },
-          { text: 'Extend background colour 2 mm beyond the die line on every edge.' },
+          { text: 'Extend background color 2 mm beyond the die line on every edge.' },
           { text: 'Supply barcodes as vector artwork, not as placed images.' },
-          { text: 'Outline all fonts and supply as print-ready PDF, with any spot colours named explicitly.' },
+          { text: 'Outline all fonts and supply as print-ready PDF, with any spot colors named explicitly.' },
           { text: 'If a thermal transfer zone is needed, mark it clearly as a separate layer.' },
         ],
         outro: [
-          'The complete file specification, including how we handle spot colours and separations, is on the [artwork guidelines for print files](/artwork-guidelines/) page.',
+          'The complete file specification, including how we handle spot colors and separations, is on the [artwork guidelines for print files](/artwork-guidelines/) page.',
         ],
       },
       {
@@ -229,7 +229,7 @@ export const labelProducts: Product[] = [
           { text: 'We do not review label content for mandatory statements, warnings, symbols or identifiers.' },
           { text: 'We do not verify barcode registration, product identifiers or claims.' },
           { text: 'Reviewing and approving the final label content, and its suitability for your market, is your responsibility.' },
-          { text: 'We check files for production issues only — resolution, bleed, colour, code sizing risk.' },
+          { text: 'We check files for production issues only — resolution, bleed, color, code sizing risk.' },
         ],
       },
       {
@@ -269,7 +269,7 @@ export const labelProducts: Product[] = [
       { label: 'Protection', value: 'Clear overlaminate or UV varnish for oil, solvent and abrasion resistance' },
       { label: 'Adhesives', value: 'Permanent, removable, cold-temperature, freezer-grade, tamper-evident' },
       { label: 'Formats', value: 'Roll (core size and winding direction to your applicator) or sheet' },
-      { label: 'Variable data', value: 'Batch, lot, expiry, sequential numbering, serialised codes, per-position naming' },
+      { label: 'Variable data', value: 'Batch, lot, expiry, sequential numbering, serialized codes, per-position naming' },
       { label: 'Code support', value: 'Linear barcodes and 2D/QR codes, supplied as vector artwork by the customer' },
       { label: 'Tamper evidence', value: 'Destructible vinyl, void-pattern facestock, perforated seal labels, security overlaminate' },
       { label: 'Regulatory position', value: 'Labels do not confer compliance; content review and approval is the customer\'s responsibility' },
@@ -290,13 +290,13 @@ export const labelProducts: Product[] = [
       {
         q: 'Will these labels make my product FDA compliant?',
         a: [
-          'No. A label is a printed component. It does not make a product compliant with any regulation. Determining what your labelling must contain, and whether your product may lawfully be supplied, is your responsibility and should be reviewed by someone qualified for your market.',
+          'No. A label is a printed component. It does not make a product compliant with any regulation. Determining what your labeling must contain, and whether your product may lawfully be supplied, is your responsibility and should be reviewed by someone qualified for your market.',
         ],
       },
       {
         q: 'Do you check that my label content is correct?',
         a: [
-          'No. We check files for production issues — resolution, bleed, colour space, barcode sizing risk. We do not review content for mandatory statements, warnings, symbols or claims.',
+          'No. We check files for production issues — resolution, bleed, color space, barcode sizing risk. We do not review content for mandatory statements, warnings, symbols or claims.',
         ],
       },
       {
@@ -308,7 +308,7 @@ export const labelProducts: Product[] = [
       {
         q: 'Can each label carry a different number?',
         a: [
-          'Yes, through variable data printing. Sequential numbers, batch codes, dates or serialised identifiers can all vary per label within a single run, from a data file you supply.',
+          'Yes, through variable data printing. Sequential numbers, batch codes, dates or serialized identifiers can all vary per label within a single run, from a data file you supply.',
         ],
       },
       {
@@ -330,9 +330,9 @@ export const labelProducts: Product[] = [
         ],
       },
       {
-        q: 'Can you match label colours to my carton?',
+        q: 'Can you match label colors to my carton?',
         a: [
-          'Yes, and producing both together is the reliable way to do it. Different substrates reproduce colour differently, so a spot colour reference and a physical sample are both worth having.',
+          'Yes, and producing both together is the reliable way to do it. Different substrates reproduce color differently, so a spot color reference and a physical sample are both worth having.',
         ],
       },
       {
@@ -365,7 +365,7 @@ export const labelProducts: Product[] = [
       },
     ],
     cta: {
-      heading: 'Send a vial, get a labelled sample back',
+      heading: 'Send a vial, get a labeled sample back',
       body: 'Tell us the application temperature and what the label will contact. We will specify a facestock and adhesive, print a sample, apply it to your vial and send it back.',
       button: 'Request a label sample',
     },

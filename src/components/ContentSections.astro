@@ -35,6 +35,34 @@ const Heading = `h${level}` as 'h2' | 'h3';
           </ul>
         )}
 
+        {section.steps && (
+          <ol class="content-steps">
+            {section.steps.map((step) => (
+              <li set:html={renderRich(step)} />
+            ))}
+          </ol>
+        )}
+
+        {section.table && (
+          <div class="table-scroll content-table">
+            <table>
+              <caption>{section.table.caption}</caption>
+              <thead>
+                <tr>{section.table.head.map((cell) => <th scope="col">{cell}</th>)}</tr>
+              </thead>
+              <tbody>
+                {section.table.rows.map((row) => (
+                  <tr>
+                    {row.map((cell, index) =>
+                      index === 0 ? <th scope="row">{cell}</th> : <td>{cell}</td>,
+                    )}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+
         {section.outro && <RichText paragraphs={section.outro} />}
       </section>
     ))
@@ -44,5 +72,23 @@ const Heading = `h${level}` as 'h2' | 'h3';
 <style>
   .content-section {
     scroll-margin-top: 90px;
+  }
+  .content-steps {
+    padding-left: 1.4rem;
+    margin-block: 1rem;
+  }
+  .content-steps li {
+    margin-bottom: 0.6rem;
+    padding-left: 0.3rem;
+  }
+  .content-steps li::marker {
+    font-weight: 600;
+    color: var(--teal-500);
+  }
+  .content-table {
+    margin-block: 1.25rem;
+  }
+  .content-table th[scope='row'] {
+    white-space: normal;
   }
 </style>

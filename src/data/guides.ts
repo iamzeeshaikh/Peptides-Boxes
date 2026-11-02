@@ -32,8 +32,8 @@ export const guides: Guide[] = [
       {
         heading: 'What "custom" actually means here',
         body: [
-          'Nothing we make is a stock item. There is no catalogue of box sizes to pick from, because a vial that is a millimetre wider than the one a stock box was designed for is a vial that rattles.',
-          'Custom means the die line is drawn for your carton, the cavity is cut from your vial, and the board grade is chosen for what your pack weighs when it is loaded. It also means there is a specification stage before there is a price, which is why enquiries start with questions rather than with a quote.',
+          'Nothing we make is a stock item. There is no catalog of box sizes to pick from, because a vial that is a millimeter wider than the one a stock box was designed for is a vial that rattles.',
+          'Custom means the die line is drawn for your carton, the cavity is cut from your vial, and the board grade is chosen for what your pack weighs when it is loaded. It also means there is a specification stage before there is a price, which is why inquiries start with questions rather than with a quote.',
         ],
         list: [
           { term: 'Made to order', text: 'Every die line, cavity and tray is produced for the job it belongs to.' },
@@ -70,7 +70,7 @@ export const guides: Guide[] = [
           },
           {
             term: '6. Material and print',
-            text: 'Substrate, coating, colour method and finishing — the layer where late savings are easiest to make.',
+            text: 'Substrate, coating, color method and finishing — the layer where late savings are easiest to make.',
           },
         ],
       },
@@ -82,12 +82,12 @@ export const guides: Guide[] = [
         list: [
           { term: 'Primary carton or box', text: 'The unit that holds the vials.' },
           { term: 'Insert', text: 'Die-cut paperboard, foam, partitions or a formed tray.' },
-          { term: 'Vial labels', text: 'Produced alongside the carton so colour matches across substrates.' },
+          { term: 'Vial labels', text: 'Produced alongside the carton so color matches across substrates.' },
           { term: 'Outer case or shipper', text: 'Sized to the loaded pack rather than to a stock dimension.' },
           { term: 'Display units', text: 'Where the product is sold from a counter rather than stored.' },
         ],
         outro: [
-          'Producing cartons and labels together matters more than people expect: they are different substrates and reproduce process colour differently, so a shared spot reference is the only way to get them close.',
+          'Producing cartons and labels together matters more than people expect: they are different substrates and reproduce process color differently, so a shared spot reference is the only way to get them close.',
         ],
       },
       {
@@ -115,7 +115,7 @@ export const guides: Guide[] = [
           },
           {
             term: 'A range',
-            text: 'Two or three vial sizes sharing artwork, colour and finishing but with separate die lines. Worth planning together so a case footprint can be shared.',
+            text: 'Two or three vial sizes sharing artwork, color and finishing but with separate die lines. Worth planning together so a case footprint can be shared.',
           },
           {
             term: 'A kit',
@@ -123,7 +123,7 @@ export const guides: Guide[] = [
           },
           {
             term: 'Trade supply',
-            text: 'Plain or one-colour cartons with a reserved over-label zone, and partitioned corrugated cases. Cost per unit dominates.',
+            text: 'Plain or one-color cartons with a reserved over-label zone, and partitioned corrugated cases. Cost per unit dominates.',
           },
           {
             term: 'Direct-to-customer',
@@ -157,7 +157,7 @@ export const guides: Guide[] = [
       {
         q: 'Do I need to know the box dimensions?',
         a: [
-          'No, and we would rather you did not guess them. Internal dimensions are derived from the vial plus the insert, and an assumed figure usually turns out to be a few millimetres out in a way that matters.',
+          'No, and we would rather you did not guess them. Internal dimensions are derived from the vial plus the insert, and an assumed figure usually turns out to be a few millimeters out in a way that matters.',
         ],
       },
       {
@@ -226,11 +226,11 @@ export const guides: Guide[] = [
           },
           {
             term: 'Formed tray',
-            text: 'Holds by moulded pocket. Identical every time, machine-loadable, needs vial-specific tooling that is fixed cost regardless of quantity.',
+            text: 'Holds by molded pocket. Identical every time, machine-loadable, needs vial-specific tooling that is fixed cost regardless of quantity.',
           },
         ],
         outro: [
-          'A fourth option exists and is often overlooked: moulded pulp, which forms like plastic and recycles like paper. It is opaque, so it cannot be used where the product must be visible through the tray.',
+          'A fourth option exists and is often overlooked: molded pulp, which forms like plastic and recycles like paper. It is opaque, so it cannot be used where the product must be visible through the tray.',
         ],
       },
       {
@@ -245,19 +245,19 @@ export const guides: Guide[] = [
           },
           {
             term: 'At high volume',
-            text: 'Tray tooling amortises to almost nothing and trays can undercut foam. Paperboard stays cheapest on material.',
+            text: 'Tray tooling amortizes to almost nothing and trays can undercut foam. Paperboard stays cheapest on material.',
           },
           {
-            term: 'Labour',
+            term: 'Labor',
             text: 'A one-piece foam block or tray is one placement per box. A partition grid has to be assembled, and a twenty-five cell grid takes disproportionately longer than a ten cell one.',
           },
           {
             term: 'Freight',
-            text: 'Paperboard ships flat. Foam and formed trays take real volume, which is a recurring cost worth modelling.',
+            text: 'Paperboard ships flat. Foam and formed trays take real volume, which is a recurring cost worth modeling.',
           },
         ],
         outro: [
-          'Tooling behaves very differently at low and high volume, and the crossover is worth modelling rather than assuming — the detail sits on the [formed tray and blister page](/peptide-boxes-blister-tray/).',
+          'Tooling behaves very differently at low and high volume, and the crossover is worth modeling rather than assuming — the detail sits on the [formed tray and blister page](/peptide-boxes-blister-tray/).',
         ],
       },
       {
@@ -308,7 +308,7 @@ export const guides: Guide[] = [
         ],
         list: [
           { term: 'Paperboard', text: 'Same stream as the carton, provided it is uncoated or aqueous-coated rather than laminated.' },
-          { term: 'Moulded pulp', text: 'Also paper. Formed protection without plastic, at the cost of transparency.' },
+          { term: 'Molded pulp', text: 'Also paper. Formed protection without plastic, at the cost of transparency.' },
           { term: 'PET and RPET trays', text: 'Widely accepted in plastic streams, but must be separated from the carton.' },
           { term: 'EVA foam', text: 'Not paper and not widely recycled. It must be removed before the carton goes in a paper stream.' },
         ],
@@ -322,7 +322,7 @@ export const guides: Guide[] = [
           { term: 'Box ships on its own?', text: 'Foam.' },
           { term: 'Vial 10ml or heavier?', text: 'Foam, or twin-wall paperboard if it travels inside a case.' },
           { term: 'Behind a window, or machine-loaded?', text: 'Formed tray.' },
-          { term: 'Must recycle in one stream?', text: 'Paperboard or moulded pulp.' },
+          { term: 'Must recycle in one stream?', text: 'Paperboard or molded pulp.' },
           { term: 'Opened repeatedly?', text: 'Foam.' },
           { term: 'None of the above?', text: 'Paperboard, and spend the saving on the printing.' },
         ],
@@ -350,7 +350,7 @@ export const guides: Guide[] = [
       {
         q: 'Are partitions cheaper than a tray?',
         a: [
-          'Cheaper to buy, more expensive to use. The crossover depends on your volume and labour cost, which is why we quote both against your actual quantity rather than recommending one in the abstract.',
+          'Cheaper to buy, more expensive to use. The crossover depends on your volume and labor cost, which is why we quote both against your actual quantity rather than recommending one in the abstract.',
         ],
       },
       {
@@ -411,19 +411,19 @@ export const guides: Guide[] = [
         list: [
           {
             term: 'CMYK process',
-            text: 'Four inks building full colour. Right for photographic imagery and gradients. Varies between runs, and that variation is most visible on solid backgrounds.',
+            text: 'Four inks building full color. Right for photographic imagery and gradients. Varies between runs, and that variation is most visible on solid backgrounds.',
           },
           {
-            term: 'PMS spot colour',
-            text: 'A pre-mixed ink laid down solid. The same ink every time, which removes run-to-run variation. Essential for brand colours that appear as large solids or across a range.',
+            term: 'PMS spot color',
+            text: 'A pre-mixed ink laid down solid. The same ink every time, which removes run-to-run variation. Essential for brand colors that appear as large solids or across a range.',
           },
           {
-            term: 'One-colour',
+            term: 'One-color',
             text: 'A single ink, usually on white or kraft board. The most economical option and entirely appropriate for information-led packaging.',
           },
           {
-            term: 'Two-colour',
-            text: 'A spot brand colour plus black. Covers most clinical and technical layouts at well below process cost.',
+            term: 'Two-color',
+            text: 'A spot brand color plus black. Covers most clinical and technical layouts at well below process cost.',
           },
           {
             term: 'Inside printing',
@@ -435,7 +435,7 @@ export const guides: Guide[] = [
           },
         ],
         outro: [
-          'If you reorder regularly and a brand colour appears as a solid, specify it as a named PMS spot. That single decision prevents the most common complaint we hear about reprints.',
+          'If you reorder regularly and a brand color appears as a solid, specify it as a named PMS spot. That single decision prevents the most common complaint we hear about reprints.',
         ],
       },
       {
@@ -447,7 +447,7 @@ export const guides: Guide[] = [
           },
           {
             term: 'Gloss lamination',
-            text: 'Higher colour saturation and more impact at distance. Shows handling marks more readily, and can block — stick to whatever is pressed against it — in warm storage.',
+            text: 'Higher color saturation and more impact at distance. Shows handling marks more readily, and can block — stick to whatever is pressed against it — in warm storage.',
           },
           {
             term: 'Soft-touch coating',
@@ -500,14 +500,14 @@ export const guides: Guide[] = [
           { term: 'Soft-touch plus blind deboss', text: 'Restrained and tactile, expensive-feeling without being loud.' },
           { term: 'Matte lamination plus spot UV on one element', text: 'Clean contrast that directs the eye precisely.' },
           { term: 'Dark wrap plus hot foil', text: 'Maximum contrast; the most immediately premium combination available.' },
-          { term: 'Kraft board plus one-colour print', text: 'Materially honest, and it looks deliberate rather than cheap.' },
+          { term: 'Kraft board plus one-color print', text: 'Materially honest, and it looks deliberate rather than cheap.' },
         ],
       },
       {
         heading: 'Combinations to avoid',
         list: [
           { term: 'Gloss lamination plus spot UV', text: 'There is no contrast between the two, so the effect is invisible and the cost is not.' },
-          { term: 'Three effects on one panel', text: 'Each competes with the others. If everything is emphasised, nothing is.' },
+          { term: 'Three effects on one panel', text: 'Each competes with the others. If everything is emphasized, nothing is.' },
           { term: 'Gloss laminate on a hinge line', text: 'Gloss film is less flexible and can craze into fine white cracks with repeated folding.' },
           { term: 'Deep emboss on folding board', text: 'There is not enough caliper to hold the impression cleanly.' },
           { term: 'Any laminate over an applied-label zone', text: 'Laminate rejects some adhesives. Keep that area matte or uncoated.' },
@@ -518,9 +518,9 @@ export const guides: Guide[] = [
         list: [
           { term: 'Rigid board', text: 'Takes every process well, and is the only substrate that holds a deep emboss or deboss properly.' },
           { term: 'SBS paperboard', text: 'Excellent print surface for fine type and gradients; shallow impressions only.' },
-          { term: 'Kraft board', text: 'Lower print contrast, so bolder artwork and one- or two-colour work suit it best.' },
+          { term: 'Kraft board', text: 'Lower print contrast, so bolder artwork and one- or two-color work suit it best.' },
           { term: 'E-flute corrugated', text: 'Prints acceptably, but fine reversed type shows flute lines through it and foil sits unevenly.' },
-          { term: 'Label films', text: 'Take CMYK, spot colour and variable data; protection comes from an overlaminate or UV varnish.' },
+          { term: 'Label films', text: 'Take CMYK, spot color and variable data; protection comes from an overlaminate or UV varnish.' },
         ],
         outro: [
           'What a substrate can carry is often what settles the finishing decision, which is why material and print are chosen together rather than in sequence — see [board and material options](/packaging-materials/).',
@@ -529,7 +529,7 @@ export const guides: Guide[] = [
       {
         heading: 'How to brief a print specification',
         list: [
-          { text: 'Name spot colours explicitly with their PMS reference; do not convert them to process.' },
+          { text: 'Name spot colors explicitly with their PMS reference; do not convert them to process.' },
           { text: 'Supply foil, emboss, deboss and spot UV as separate vector layers in 100% black, not as visual effects.' },
           { text: 'State which coating applies where, particularly if part of the panel must accept an applied label.' },
           { text: 'Say whether lid and base, or carton and label, must match — that changes how the job is scheduled.' },
@@ -544,13 +544,13 @@ export const guides: Guide[] = [
       {
         q: 'Why did my reprint not match the original run?',
         a: [
-          'Most often because the colour was specified as a CMYK build rather than a spot. Four inks each varying within tolerance compound into a visible shift, and a solid background shows it clearly.',
+          'Most often because the color was specified as a CMYK build rather than a spot. Four inks each varying within tolerance compound into a visible shift, and a solid background shows it clearly.',
         ],
       },
       {
-        q: 'Is spot colour worth the extra cost?',
+        q: 'Is spot color worth the extra cost?',
         a: [
-          'If a brand colour appears as a large solid and you reorder, yes. If the artwork is photographic with no critical solid, process colour is usually fine and cheaper.',
+          'If a brand color appears as a large solid and you reorder, yes. If the artwork is photographic with no critical solid, process color is usually fine and cheaper.',
         ],
       },
       {
@@ -560,7 +560,7 @@ export const guides: Guide[] = [
         ],
       },
       {
-        q: 'Can you match colour between a carton and a label?',
+        q: 'Can you match color between a carton and a label?',
         a: [
           'Closely, not exactly. They are different substrates with different absorbency and surface. A named spot reference plus a physical comparison at proofing gets you as close as the materials allow.',
         ],
@@ -580,7 +580,7 @@ export const guides: Guide[] = [
       {
         q: 'How small can printed text be?',
         a: [
-          'It depends on typeface, colour contrast and coating rather than a single figure. Solid dark text on a light ground survives reduction far better than light text reversed out of dark, and we flag anything likely to be a problem at proofing.',
+          'It depends on typeface, color contrast and coating rather than a single figure. Solid dark text on a light ground survives reduction far better than light text reversed out of dark, and we flag anything likely to be a problem at proofing.',
         ],
       },
       {
@@ -625,8 +625,8 @@ export const guides: Guide[] = [
         ],
         list: [
           { term: 'SBS', text: 'Bleached, clay-coated white board. The best print surface we work with for fine type and gradients.' },
-          { term: 'Kraft', text: 'Unbleached brown board. Folds well, but print contrast is limited, so it suits bolder or one-colour artwork.' },
-          { term: 'Recycled grades', text: 'Higher recycled content with slightly less consistent folding behaviour and a greyer base.' },
+          { term: 'Kraft', text: 'Unbleached brown board. Folds well, but print contrast is limited, so it suits bolder or one-color artwork.' },
+          { term: 'Recycled grades', text: 'Higher recycled content with slightly less consistent folding behavior and a grayer base.' },
           { term: 'Strengths', text: 'Print quality, cost, flat shipping, fine die-cut detail, fast hand assembly.' },
           { term: 'Limits', text: 'Carrying weight, surviving repeated opening, holding shape once empty, compression in a stack.' },
         ],
@@ -634,11 +634,11 @@ export const guides: Guide[] = [
       {
         heading: 'Rigid board',
         body: [
-          'Greyboard — a thick, dense recycled chipboard — cut flat, cornered, then wrapped in a separately printed sheet. The greyboard gives structure; the wrap gives the surface.',
+          'Grayboard — a thick, dense recycled chipboard — cut flat, cornered, then wrapped in a separately printed sheet. The grayboard gives structure; the wrap gives the surface.',
         ],
         list: [
           { term: 'Typical thickness', text: 'Between 1.5 mm and 3 mm, specified against lid size and content weight.' },
-          { term: 'Wrap options', text: 'Printed art paper, uncoated fine paper, textured stock, kraft, or metallised board.' },
+          { term: 'Wrap options', text: 'Printed art paper, uncoated fine paper, textured stock, kraft, or metallized board.' },
           { term: 'Strengths', text: 'Squareness, perceived value, holding shape when empty, deep emboss and deboss, surviving repeated opening.' },
           { term: 'Limits', text: 'Cost, storage and freight volume, edge moisture stability, and it cannot ship flat.' },
         ],
@@ -677,7 +677,7 @@ export const guides: Guide[] = [
       {
         heading: 'Grain direction',
         body: [
-          'Paperboard has a fibre direction, and it explains a complaint we hear often: cartons that crack at the creases.',
+          'Paperboard has a fiber direction, and it explains a complaint we hear often: cartons that crack at the creases.',
         ],
         list: [
           { term: 'With the grain', text: 'Folds cleanly and stays crisp.' },
@@ -692,7 +692,7 @@ export const guides: Guide[] = [
           { term: 'Closed-cell EVA foam', text: 'Compresses and returns, so it grips by interference and absorbs impact. Not paper.' },
           { term: 'PET and RPET', text: 'Clear, rigid thermoformed trays. Widely recycled, but separately from the carton.' },
           { term: 'PP', text: 'More flexible and heat-tolerant than PET, and less optically clear.' },
-          { term: 'Moulded pulp', text: 'Formed paper fibre. Opaque and matte, and it recycles with the box — the format is described on the [formed tray page](/peptide-boxes-blister-tray/).' },
+          { term: 'Molded pulp', text: 'Formed paper fiber. Opaque and matte, and it recycles with the box — the format is described on the [formed tray page](/peptide-boxes-blister-tray/).' },
           { term: 'Paperboard', text: 'Die-cut and folded platforms and partitions, in the same material family as the carton.' },
         ],
         outro: [
@@ -705,9 +705,9 @@ export const guides: Guide[] = [
           'We will describe what a specification contains and what that means. We will not describe a pack as recyclable in general terms when parts of it are not.',
         ],
         list: [
-          { term: 'Keeps a pack single-stream', text: 'Aqueous coating instead of laminate; paperboard or moulded pulp insert; open die-cut instead of a film window; no magnets.' },
+          { term: 'Keeps a pack single-stream', text: 'Aqueous coating instead of laminate; paperboard or molded pulp insert; open die-cut instead of a film window; no magnets.' },
           { term: 'Breaks single-stream', text: 'Plastic laminate film, film window patches, foam inserts, plastic trays, magnetic closures, foil.' },
-          { term: 'Recycled content', text: 'Available in kraft, recycled folding grades, greyboard and RPET.' },
+          { term: 'Recycled content', text: 'Available in kraft, recycled folding grades, grayboard and RPET.' },
           { term: 'The honest trade-off', text: 'Paper-based builds protect less against impact and moisture. If that matters for your pack, we will say so rather than let the specification through.' },
         ],
       },
@@ -722,7 +722,7 @@ export const guides: Guide[] = [
       {
         q: 'When does a carton need to become a corrugated case?',
         a: [
-          'When it carries the load itself rather than travelling inside something else, and the weight is meaningful. Around ten filled 10ml vials is where we stop recommending folding board for a pack that ships alone.',
+          'When it carries the load itself rather than traveling inside something else, and the weight is meaningful. Around ten filled 10ml vials is where we stop recommending folding board for a pack that ships alone.',
         ],
       },
       {
@@ -740,7 +740,7 @@ export const guides: Guide[] = [
       {
         q: 'What is the most environmentally responsible specification you offer?',
         a: [
-          'A kraft or recycled folding carton with an aqueous coating, a folded paperboard or moulded pulp insert, no film window and no foil. It is genuinely single-stream, and it is often cheaper than a laminated carton with foam.',
+          'A kraft or recycled folding carton with an aqueous coating, a folded paperboard or molded pulp insert, no film window and no foil. It is genuinely single-stream, and it is often cheaper than a laminated carton with foam.',
         ],
       },
       {
@@ -786,7 +786,7 @@ export const guides: Guide[] = [
     eyebrow: 'Process',
     h1: 'How to Order',
     intro: [
-      'Five stages, from first enquiry to delivery. The one people skip is the fourth, and it is the stage that catches problems while they are still cheap to fix.',
+      'Five stages, from first inquiry to delivery. The one people skip is the fourth, and it is the stage that catches problems while they are still cheap to fix.',
       'Nothing here requires a visit. The only physical step is posting us a vial, and that single step removes several rounds of measurement questions.',
     ],
     sections: [
@@ -825,8 +825,8 @@ export const guides: Guide[] = [
         list: [
           { term: 'We issue the die line', text: 'Drawn for your carton, at 100%. Your designer works onto it.' },
           { term: 'Do not redraw or scale it', text: 'Panels will not align with the cutting tool, and that is the most common reason a file has to go back.' },
-          { term: 'Preflight', text: 'We check bleed, resolution, colour space, fold clearance, registration risk, barcode sizing and separations.' },
-          { term: 'Digital proof', text: 'For colour and layout sign-off before anything is made.' },
+          { term: 'Preflight', text: 'We check bleed, resolution, color space, fold clearance, registration risk, barcode sizing and separations.' },
+          { term: 'Digital proof', text: 'For color and layout sign-off before anything is made.' },
         ],
         outro: [
           'What we do not check is content. Accuracy, claims, mandatory statements and regulatory requirements are yours to review. The file requirements are on the [artwork guidelines for print files](/artwork-guidelines/) page.',
@@ -847,7 +847,7 @@ export const guides: Guide[] = [
       {
         heading: 'Stage 5 — Production and delivery',
         list: [
-          { term: 'Quality checks', text: 'Colour against the approved proof or spot reference, cut and crease against the die line, insert fit with a real vial, glue seam strength, and counts at packing.' },
+          { term: 'Quality checks', text: 'Color against the approved proof or spot reference, cut and crease against the die line, insert fit with a real vial, glue seam strength, and counts at packing.' },
           { term: 'How components arrive', text: 'Folding cartons, partitions and folded trays flat and banded. Foam cut, loose or pre-fitted. Formed trays nested. Rigid boxes assembled and interleaved.' },
           { term: 'A retained sample', text: 'We keep an approved reference against the job so a reorder reproduces it rather than approximating it.' },
           { term: 'Delivery', text: 'To business and residential addresses across the United States. Transit time depends on the carrier and is not something we guarantee.' },
@@ -861,7 +861,7 @@ export const guides: Guide[] = [
         list: [
           { text: 'Quote the previous job reference and confirm the quantity.' },
           { text: 'Tell us immediately if the vial, the closure or any component has changed — even a supplier change with the same nominal size.' },
-          { text: 'Colour is matched against the retained sample rather than against a fresh proof.' },
+          { text: 'Color is matched against the retained sample rather than against a fresh proof.' },
           { text: 'If artwork has changed, a new proof is issued; if only the quantity has changed, it usually goes straight to production.' },
         ],
       },
@@ -878,7 +878,7 @@ export const guides: Guide[] = [
           { term: 'After delivery', text: 'Most expensive of all, and it is the only stage where the problem is also your customer\'s problem.' },
         ],
         outro: [
-          'That is the argument for spending an extra day at stage one. The mistakes we see most often are catalogued in our note on [common ordering mistakes](/blog/common-mistakes-ordering-custom-vial-boxes/).',
+          'That is the argument for spending an extra day at stage one. The mistakes we see most often are cataloged in our note on [common ordering mistakes](/blog/common-mistakes-ordering-custom-vial-boxes/).',
         ],
       },
     ],
@@ -975,20 +975,20 @@ export const guides: Guide[] = [
       {
         heading: 'Bleed, trim and safety',
         list: [
-          { term: 'Bleed', text: 'Extend background colour and images at least 3 mm past every trim edge, including into flaps.' },
+          { term: 'Bleed', text: 'Extend background color and images at least 3 mm past every trim edge, including into flaps.' },
           { term: 'Safety margin', text: 'Keep critical content at least 4 mm inside the trim.' },
           { term: 'Fold clearance', text: 'Keep text and barcodes 3–4 mm clear of every crease. Ink crazes at a fold, and a logo straddling one will crack.' },
-          { term: 'Glue seam', text: 'It overlaps the rear panel by a few millimetres and sits slightly proud. Artwork there is partly obscured.' },
+          { term: 'Glue seam', text: 'It overlaps the rear panel by a few millimeters and sits slightly proud. Artwork there is partly obscured.' },
         ],
       },
       {
-        heading: 'Colour',
+        heading: 'Color',
         list: [
           { term: 'Build in CMYK', text: 'Files supplied in RGB are converted automatically, and the conversion rarely matches what was on screen.' },
-          { term: 'Name spot colours', text: 'Use the PMS reference and do not convert to process. A colour intended as a spot must be a spot in the file.' },
+          { term: 'Name spot colors', text: 'Use the PMS reference and do not convert to process. A color intended as a spot must be a spot in the file.' },
           { term: 'Rich black for large solids', text: 'Black with supporting cyan, magenta and yellow, for areas larger than a few square centimetres.' },
           { term: '100% K for small text', text: 'Rich black on small type causes registration fringing.' },
-          { term: 'Matched components', text: 'If a lid and base, or a carton and label, must match, specify the colour as a spot — they are printed separately.' },
+          { term: 'Matched components', text: 'If a lid and base, or a carton and label, must match, specify the color as a spot — they are printed separately.' },
         ],
       },
       {
@@ -1061,7 +1061,7 @@ export const guides: Guide[] = [
           'This distinction matters, so it is stated plainly rather than buried.',
         ],
         list: [
-          { term: 'We check', text: 'Bleed, resolution, colour space, fold clearance, print-to-die registration risk, barcode sizing, minimum stroke widths and whether separations are usable.' },
+          { term: 'We check', text: 'Bleed, resolution, color space, fold clearance, print-to-die registration risk, barcode sizing, minimum stroke widths and whether separations are usable.' },
           { term: 'We do not check', text: 'Whether copy is accurate, whether claims are supportable, or whether mandatory statements, warnings, symbols or identifiers required for your product and market are present.' },
           { term: 'Where that leaves you', text: 'Content review is your responsibility and should be carried out by someone qualified for your market. Approving a proof confirms the artwork, not its compliance.' },
           { term: 'What we will decline', text: 'Work we consider misleading — for example packaging implying a regulatory approval that has not been granted.' },
@@ -1070,7 +1070,7 @@ export const guides: Guide[] = [
     ],
     faqs: [
       {
-        q: 'Can I start designing before the structure is finalised?',
+        q: 'Can I start designing before the structure is finalized?',
         a: [
           'You can, but expect the layout to change. Carton proportions are set by the vial and the count, not by the design, and artwork built to a rectangle that turns out not to match has to be redrawn.',
         ],
@@ -1088,9 +1088,9 @@ export const guides: Guide[] = [
         ],
       },
       {
-        q: 'Why do my colours look different on the proof?',
+        q: 'Why does the printed color differ from my screen proof?',
         a: [
-          'Screens emit light and print reflects it, so an exact match is not achievable. What matters is that brand-critical solids are specified as spot colours, which removes most variation between runs and substrates.',
+          'Screens emit light and print reflects it, so an exact match is not achievable. What matters is that brand-critical solids are specified as spot colors, which removes most variation between runs and substrates.',
         ],
       },
       {
@@ -1132,7 +1132,7 @@ export const guides: Guide[] = [
     seo: {
       title: 'Artwork Guidelines | Packaging File Requirements',
       description:
-        'How to prepare a packaging file that passes preflight — die lines, bleed, colour, separations, windows, labels and small-format constraints.',
+        'How to prepare a packaging file that passes preflight — die lines, bleed, color, separations, windows, labels and small-format constraints.',
     },
   },
 ];

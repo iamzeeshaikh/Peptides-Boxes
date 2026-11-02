@@ -16,7 +16,7 @@ export const insertProducts: Product[] = [
       'Milled closed-cell foam cavities that grip a vial along its body — the insert that absorbs impact rather than simply locating the contents.',
     intro: [
       'EVA foam is a closed-cell material that compresses under load and returns to shape. In a vial box that gives you two things a paper insert cannot: a cavity that grips the glass with slight interference, and a material that absorbs energy in a drop instead of transmitting it.',
-      'It is also the insert most people over-specify. Foam is not automatically better — it costs more, it is not recyclable with the carton, and on a light vial travelling inside an outer case it does nothing a die-cut platform would not do. This page is about when it genuinely earns its place.',
+      'It is also the insert most people over-specify. Foam is not automatically better — it costs more, it is not recyclable with the carton, and on a light vial traveling inside an outer case it does nothing a die-cut platform would not do. This page is about when it genuinely earns its place.',
     ],
     images: [
       {
@@ -26,13 +26,13 @@ export const insertProducts: Product[] = [
       },
       {
         file: 'peptide-boxes-eva-foam-insert-2.png',
-        alt: 'Kraft mailer box open showing six labelled vials seated in a black foam insert',
+        alt: 'Kraft mailer box open showing six labeled vials seated in a black foam insert',
         caption: 'Foam block inside a corrugated mailer for packs posted on their own.',
       },
       {
         file: 'peptide-boxes-eva-foam-insert-3.png',
         alt: 'Dark presentation box with a black foam insert holding five vials and a syringe below a printed lid',
-        caption: 'Foam colour chosen against the interior rather than the artwork.',
+        caption: 'Foam color chosen against the interior rather than the artwork.',
       },
     ],
     sections: [
@@ -83,7 +83,7 @@ export const insertProducts: Product[] = [
           { term: 'Light vials in an outer case', text: 'A [die-cut cardboard insert](/peptide-boxes-cardboard-insert/) does the same job for considerably less.' },
           { term: 'Single-stream recyclability', text: 'Foam is not paper. If the whole pack must recycle together, use paperboard.' },
           { term: 'High counts', text: 'At ten cavities and above, a partition grid or tray usually gives better value.' },
-          { term: 'Contents must be visible', text: 'A moulded tray presents better behind a window than a foam block does.' },
+          { term: 'Contents must be visible', text: 'A molded tray presents better behind a window than a foam block does.' },
         ],
       },
       {
@@ -100,15 +100,15 @@ export const insertProducts: Product[] = [
         ],
       },
       {
-        heading: 'Colours and surface finish',
+        heading: 'Colors and surface finish',
         list: [
-          { term: 'Black', text: 'The default. Recedes visually, makes labelled vials the focus.' },
+          { term: 'Black', text: 'The default. Recedes visually, makes labeled vials the focus.' },
           { term: 'White', text: 'Clean and clinical, though it shows handling marks.' },
-          { term: 'Brand-matched colours', text: 'Available depending on quantity; we advise choosing against a physical wrap swatch.' },
+          { term: 'Brand-matched colors', text: 'Available depending on quantity; we advise choosing against a physical wrap swatch.' },
           { term: 'Laminated top layer', text: 'A thin contrasting sheet bonded to the foam surface for a two-tone effect.' },
         ],
         outro: [
-          'Foam colour is chosen against the box interior rather than the artwork file, which is one reason premium builds are specified from [physical swatches rather than screen proofs](/luxury-peptide-packaging/).',
+          'Foam color is chosen against the box interior rather than the artwork file, which is one reason premium builds are specified from [physical swatches rather than screen proofs](/luxury-peptide-packaging/).',
         ],
       },
       {
@@ -165,7 +165,7 @@ export const insertProducts: Product[] = [
       { label: 'Material', value: 'Closed-cell EVA foam, density selected to vial weight and handling' },
       { label: 'Fit', value: 'Interference fit against the vial body, confirmed on a physical sample' },
       { label: 'Cavity types', value: 'Straight round, stepped, syringe channel, ampoule cradle, finger relief' },
-      { label: 'Colours', value: 'Black, white, brand-matched subject to quantity, laminated top layer' },
+      { label: 'Colors', value: 'Black, white, brand-matched subject to quantity, laminated top layer' },
       { label: 'Compatible structures', value: 'Rigid magnetic, two-piece, flip top, corrugated mailer, folding carton' },
       { label: 'Lid pad', value: 'Optional thin foam layer removing vertical movement' },
       { label: 'Recyclability', value: 'Foam is not paper — it must be separated from the carton for paper recycling' },
@@ -188,7 +188,7 @@ export const insertProducts: Product[] = [
       {
         q: 'Is EVA foam recyclable?',
         a: [
-          'Not through standard kerbside paper recycling, and it needs to be separated from the carton. If single-stream recyclability is a requirement, a paperboard insert is the honest answer rather than a foam one.',
+          'Not through standard curbside paper recycling, and it needs to be separated from the carton. If single-stream recyclability is a requirement, a paperboard insert is the honest answer rather than a foam one.',
         ],
       },
       {
@@ -206,7 +206,7 @@ export const insertProducts: Product[] = [
       {
         q: 'What is a lid pad?',
         a: [
-          'A thin foam sheet fixed inside the lid that lightly contacts the vial caps when the box closes. It removes the last few millimetres of vertical movement and is worth adding on any pack posted without an outer case.',
+          'A thin foam sheet fixed inside the lid that lightly contacts the vial caps when the box closes. It removes the last few millimeters of vertical movement and is worth adding on any pack posted without an outer case.',
         ],
       },
       {
@@ -218,7 +218,7 @@ export const insertProducts: Product[] = [
       {
         q: 'Is foam always better than cardboard?',
         a: [
-          'No. For a light vial travelling inside an outer shipping case, a die-cut paperboard platform performs the same job, costs less and recycles with the box. Foam earns its cost on heavy vials, posted packs and presentation-led products.',
+          'No. For a light vial traveling inside an outer shipping case, a die-cut paperboard platform performs the same job, costs less and recycles with the box. Foam earns its cost on heavy vials, posted packs and presentation-led products.',
         ],
       },
       {
@@ -228,7 +228,7 @@ export const insertProducts: Product[] = [
         ],
       },
       {
-        q: 'Do you supply the vials?',
+        q: 'Does the EVA foam insert come with vials?',
         a: [
           'No. We supply the box, the foam insert and any labels. What goes into the cavities is yours.',
         ],
@@ -273,7 +273,7 @@ export const insertProducts: Product[] = [
       materials: ['Closed-cell EVA foam'],
       inserts: ['Straight cavity', 'Stepped cavity', 'Syringe channel', 'Ampoule cradle', 'Lid pad'],
       printing: ['Simple marking', 'Laminated top layer'],
-      finishes: ['Black', 'White', 'Brand-matched colour'],
+      finishes: ['Black', 'White', 'Brand-matched color'],
     },
   },
 
@@ -297,7 +297,7 @@ export const insertProducts: Product[] = [
       },
       {
         file: 'peptide-boxes-cardboard-insert-3.png',
-        alt: 'Kraft cardboard box open to show one labelled vial held in a brown die-cut paperboard insert',
+        alt: 'Kraft cardboard box open to show one labeled vial held in a brown die-cut paperboard insert',
         caption: 'Kraft insert in a kraft box — one material throughout.',
       },
       {
@@ -352,12 +352,12 @@ export const insertProducts: Product[] = [
           { term: 'SBS paperboard', text: 'White both sides. Clean interior appearance, folds crisply.' },
           { term: 'Kraft paperboard', text: 'Brown, unbleached. Pairs naturally with a kraft carton.' },
           { term: 'E-flute corrugated', text: 'For partitions carrying heavier vials, where the flute adds stiffness.' },
-          { term: 'Recycled board', text: 'Higher recycled content, with slightly less consistent folding behaviour.' },
+          { term: 'Recycled board', text: 'Higher recycled content, with slightly less consistent folding behavior.' },
           { term: 'Coated board', text: 'A laminated or coated surface where the insert needs to resist marking.' },
           { term: 'Matching the carton', text: 'An insert cut from the same grade as its [tuck end peptide boxes](/tuck-end-peptide-boxes/) keeps the pack in one material and one delivery.' },
         ],
         outro: [
-          'Fibre direction matters more on inserts than on cartons. Folds running across the grain crack; folds running with it stay clean. It is one of the reasons we cut inserts rather than sourcing generic ones — the detail is covered on the [board and material options](/packaging-materials/) page.',
+          'Fiber direction matters more on inserts than on cartons. Folds running across the grain crack; folds running with it stay clean. It is one of the reasons we cut inserts rather than sourcing generic ones — the detail is covered on the [board and material options](/packaging-materials/) page.',
         ],
       },
       {
@@ -368,9 +368,9 @@ export const insertProducts: Product[] = [
         list: [
           { term: 'Cavity numbering', text: 'Position numbers printed beside each hole.' },
           { term: 'Position labels', text: 'Short product names or codes for multi-product kits.' },
-          { term: 'Brand colour', text: 'A solid colour across the deck, which reads as a designed interior.' },
+          { term: 'Brand color', text: 'A solid color across the deck, which reads as a designed interior.' },
           { term: 'Handling notes', text: 'Content you author and approve, printed on the visible deck surface.' },
-          { term: 'One-colour printing', text: 'Usually sufficient, and it keeps the insert cost close to plain board.' },
+          { term: 'One-color printing', text: 'Usually sufficient, and it keeps the insert cost close to plain board.' },
         ],
       },
       {
@@ -428,7 +428,7 @@ export const insertProducts: Product[] = [
       { label: 'Structures', value: 'Raised platform, folded partitions, twin-wall partitions, wrap-around cradle, laminated platform' },
       { label: 'Hold mechanism', value: 'Punched hole with relief tabs; vial base rests on the box floor' },
       { label: 'Materials', value: 'SBS paperboard, kraft paperboard, E-flute corrugated, recycled board, coated board' },
-      { label: 'Printing', value: 'One-colour and full-colour; cavity numbering and position labels' },
+      { label: 'Printing', value: 'One-color and full-color; cavity numbering and position labels' },
       { label: 'Recyclability', value: 'Same material stream as the carton — no separation required' },
       { label: 'Best suited to', value: 'Lighter vials, cased packs, single-opening boxes, high-volume runs' },
       { label: 'Supply format', value: 'Flat, banded in counted bundles' },
@@ -473,13 +473,13 @@ export const insertProducts: Product[] = [
         ],
       },
       {
-        q: 'Can inserts be printed?',
+        q: 'Can a cardboard insert carry printing?',
         a: [
-          'Yes. One-colour numbering and position labels are common and add very little cost. Full-colour printing is available where the deck is a visible part of the interior.',
+          'Yes. One-color numbering and position labels are common and add very little cost. Full-color printing is available where the deck is a visible part of the interior.',
         ],
       },
       {
-        q: 'Do inserts arrive assembled?',
+        q: 'Do cardboard inserts arrive folded and ready?',
         a: [
           'No, they arrive flat and are folded during packing. Folding takes a few seconds and keeps freight cost down substantially.',
         ],
@@ -491,7 +491,7 @@ export const insertProducts: Product[] = [
         ],
       },
       {
-        q: 'Do you supply the vials?',
+        q: 'Are vials included with the cardboard insert?',
         a: [
           'No. We supply the carton, the insert and any labels. The vials and their contents are yours.',
         ],
@@ -535,7 +535,7 @@ export const insertProducts: Product[] = [
       boxStyle: 'Fits tuck end, two-piece, sleeve and tray, corrugated and rigid structures',
       materials: ['SBS paperboard', 'Kraft paperboard', 'E-flute corrugated', 'Recycled board', 'Coated board'],
       inserts: ['Raised platform', 'Folded partitions', 'Twin-wall partitions', 'Wrap-around cradle', 'Laminated platform'],
-      printing: ['One-colour', 'CMYK', 'Cavity numbering'],
+      printing: ['One-color', 'CMYK', 'Cavity numbering'],
       finishes: ['Uncoated', 'Aqueous coating', 'Laminated'],
     },
   },
@@ -555,12 +555,12 @@ export const insertProducts: Product[] = [
     images: [
       {
         file: 'peptide-boxes-blister-tray-1.png',
-        alt: 'Printed box beside a clear moulded tray holding ten small peptide vials in two rows of pockets',
+        alt: 'Printed box beside a clear molded tray holding ten small peptide vials in two rows of pockets',
         caption: 'Ten-pocket formed tray alongside the carton it sits inside.',
       },
       {
         file: 'peptide-boxes-blister-tray-2.png',
-        alt: 'Two white peptide cartons above a clear blister tray holding eight labelled vials in formed pockets',
+        alt: 'Two white peptide cartons above a clear blister tray holding eight labeled vials in formed pockets',
         caption: 'Blister tray with individual pockets sized to the vial body.',
       },
       {
@@ -613,7 +613,7 @@ export const insertProducts: Product[] = [
           'A formed tray needs a tool, and the tool is a one-off cost that is independent of the run size. That changes the economics considerably.',
         ],
         list: [
-          { term: 'Tooling is a fixed cost', text: 'Paid once, then amortised across every tray made from it.' },
+          { term: 'Tooling is a fixed cost', text: 'Paid once, then amortized across every tray made from it.' },
           { term: 'Low volumes suffer', text: 'On a short first run, tooling can dominate the unit price.' },
           { term: 'High volumes benefit', text: 'Per-tray cost falls quickly, and can undercut foam at scale.' },
           { term: 'Changes need new tooling', text: 'A different vial diameter means a new tool, so confirm the vial before committing.' },
@@ -626,11 +626,11 @@ export const insertProducts: Product[] = [
           { term: 'RPET', text: 'Recycled PET, slightly less optically clear, with lower embodied impact.' },
           { term: 'PVC', text: 'Very formable and inexpensive, though increasingly avoided on recyclability grounds.' },
           { term: 'PP', text: 'More flexible and heat-tolerant; less clear than PET.' },
-          { term: 'Moulded pulp', text: 'A paper-based formed tray. Opaque, matte, and recyclable with paper — a genuine alternative when clarity is not needed.' },
+          { term: 'Molded pulp', text: 'A paper-based formed tray. Opaque, matte, and recyclable with paper — a genuine alternative when clarity is not needed.' },
           { term: 'Choosing between them', text: 'Clarity, recyclability and cost pull in different directions; the [board and substrate reference](/packaging-materials/) sets out what each family gives up.' },
         ],
         outro: [
-          'If clarity is not essential, moulded pulp is worth considering: it forms like plastic, recycles like paper, and gives a distinctly different look. We will send samples of both so the difference is tangible.',
+          'If clarity is not essential, molded pulp is worth considering: it forms like plastic, recycles like paper, and gives a distinctly different look. We will send samples of both so the difference is tangible.',
         ],
       },
       {
@@ -661,7 +661,7 @@ export const insertProducts: Product[] = [
         list: [
           { term: '1. Confirm the vial finally', text: 'Tooling is vial-specific and expensive to change. Do not tool until the vial is settled.' },
           { term: '2. Tray or sealed blister', text: 'Sealing adds equipment and material at your end, so decide early.' },
-          { term: '3. Material selection', text: 'PET, RPET, PP or moulded pulp — we send samples.' },
+          { term: '3. Material selection', text: 'PET, RPET, PP or molded pulp — we send samples.' },
           { term: '4. Tooling and sample', text: 'A sample tray is produced and loaded with your actual vials.' },
           { term: '5. Production', text: 'Trays formed, trimmed, nested and shipped with the cartons.' },
         ],
@@ -699,9 +699,9 @@ export const insertProducts: Product[] = [
     specs: [
       { label: 'Product', value: 'Formed trays and blister packaging for peptide vials' },
       { label: 'Types', value: 'Open formed tray, sealed blister, peel-open blister' },
-      { label: 'Materials', value: 'PET, RPET, PVC, PP, moulded pulp' },
+      { label: 'Materials', value: 'PET, RPET, PVC, PP, molded pulp' },
       { label: 'Pocket features', value: 'Draft angle, controlled depth, finger relief, tray flange' },
-      { label: 'Tooling', value: 'One-off, vial-specific; amortised across the run' },
+      { label: 'Tooling', value: 'One-off, vial-specific; amortized across the run' },
       { label: 'Best suited to', value: 'Window boxes, machine loading, consistent presentation, individually enclosed vials' },
       { label: 'Compatible structures', value: 'Window cartons, two-piece, sleeve and tray, rigid magnetic, folding cartons' },
       { label: 'Sealing', value: 'Sealed blisters require lidding material and sealing equipment at your facility' },
@@ -724,19 +724,19 @@ export const insertProducts: Product[] = [
       {
         q: 'Can I change the vial after tooling?',
         a: [
-          'Not without new tooling if the diameter changes. Pocket dimensions are cut into the tool. This is the single most important reason to finalise the vial before committing to a tray.',
+          'Not without new tooling if the diameter changes. Pocket dimensions are cut into the tool. This is the single most important reason to finalize the vial before committing to a tray.',
         ],
       },
       {
         q: 'Is a plastic tray recyclable?',
         a: [
-          'PET and RPET are widely accepted in plastic recycling streams, but they must be separated from the carton. If you need one material throughout, moulded pulp or a paperboard insert is the honest answer.',
+          'PET and RPET are widely accepted in plastic recycling streams, but they must be separated from the carton. If you need one material throughout, molded pulp or a paperboard insert is the honest answer.',
         ],
       },
       {
-        q: 'What is moulded pulp and how does it compare?',
+        q: 'What is molded pulp and how does it compare?',
         a: [
-          'A formed tray made from paper fibre rather than plastic. It is opaque and matte rather than clear, it recycles with paper, and it has a distinctly natural appearance. It cannot be used where the vial must be visible through the tray.',
+          'A formed tray made from paper fiber rather than plastic. It is opaque and matte rather than clear, it recycles with paper, and it has a distinctly natural appearance. It cannot be used where the vial must be visible through the tray.',
         ],
       },
       {
@@ -806,7 +806,7 @@ export const insertProducts: Product[] = [
       vialSizes: ['2ml', '3ml', '5ml', '10ml'],
       capacity: '1–20 pockets',
       boxStyle: 'Fits window cartons, two-piece, sleeve and tray, rigid and folding structures',
-      materials: ['PET', 'RPET', 'PVC', 'PP', 'Moulded pulp'],
+      materials: ['PET', 'RPET', 'PVC', 'PP', 'Molded pulp'],
       inserts: ['Open formed tray', 'Sealed blister', 'Peel-open blister'],
       printing: ['Printed carton', 'Printed lidding board'],
       finishes: ['Clear', 'Frosted', 'Matte pulp'],
@@ -861,7 +861,7 @@ export const insertProducts: Product[] = [
         list: [
           { term: 'Expanded polystyrene (EPS) liner', text: 'The traditional option. Effective as an insulator, bulky, and difficult to recycle in most areas.' },
           { term: 'Polyurethane (PU) panel liner', text: 'Thinner than EPS for a similar insulating effect, so more internal space for the same outer size.' },
-          { term: 'Paper-based insulated liner', text: 'A moulded or padded paper structure. Recyclable with paper streams; insulating performance differs from foam and must be tested.' },
+          { term: 'Paper-based insulated liner', text: 'A molded or padded paper structure. Recyclable with paper streams; insulating performance differs from foam and must be tested.' },
           { term: 'Foil-faced bubble liner', text: 'A thin flexible liner that folds around the contents. Lowest cost and lowest bulk; also the least insulating.' },
           { term: 'Liner-free insulated board', text: 'Corrugated with an integrated insulating layer, giving a single-material shipper.' },
         ],
@@ -917,6 +917,28 @@ export const insertProducts: Product[] = [
         ],
         outro: [
           'Whether tamper evidence is required for your shipments, and what form it must take, is a decision for you and your regulatory advisers. We supply the components.',
+        ],
+      },
+      {
+        heading: 'Peptide shipping supplies, matched in one order',
+        body: [
+          'Peptide shipping supplies work best when they are specified together. A mailer from one source, a liner from another and seals from a third rarely fit as one system, and the gaps show up as loose loads and crushed corners.',
+          'These are the parts we build to one specification, so each one fits the others and the product boxes inside.',
+        ],
+        table: {
+          caption: 'Shipping components and when you need them',
+          head: ['Component', 'What it does', 'When you need it'],
+          rows: [
+            ['Corrugated outer carton', 'Takes the knocks of sorting, stacking and drops', 'Every shipment'],
+            ['Insulated mailer or liner', 'Slows heat moving through the walls', 'When your own testing shows the product needs it'],
+            ['Dividers and partitions', 'Stop several product boxes rubbing together', 'Orders with more than one box inside'],
+            ['Gel pack cavity', 'Holds coolant in place, away from the product box', 'Whenever coolant is packed'],
+            ['Tamper-evident seals', 'Show whether the box was opened on the way', 'When you or your advisers require it'],
+            ['Printed handling marks', 'Tell carriers which way up and how to handle it', 'Optional, or choose a plain outer'],
+          ],
+        },
+        outro: [
+          'A shipper only protects what is already secure inside it, so each vial should be held on its own first, for example in [die-cut EVA foam vial inserts](/peptide-boxes-eva-foam-insert/) inside the product box.',
         ],
       },
       {
@@ -1043,13 +1065,25 @@ export const insertProducts: Product[] = [
       {
         q: 'Do I still need a product box inside the shipper?',
         a: [
-          'Almost always. The shipper protects the product box; the product box and its insert hold the vial. Relying on a shipper alone to immobilise a vial is how glass gets damaged.',
+          'Almost always. The shipper protects the product box; the product box and its insert hold the vial. Relying on a shipper alone to immobilize a vial is how glass gets damaged.',
         ],
       },
       {
         q: 'Can you make a shipper that fits our existing product boxes?',
         a: [
           'Yes, and that is the right way round. Send us the product boxes and we will design the shipper around the actual load rather than a nominal size.',
+        ],
+      },
+      {
+        q: 'Which peptide shipping supplies can you make in one order?',
+        a: [
+          'Outer cartons, insulated mailers and liners, dividers, gel pack cavities, tamper-evident seals and printed handling marks. Ordering them together means they are sized to each other and to your product boxes. Coolant, temperature monitors and the product itself are not things we supply.',
+        ],
+      },
+      {
+        q: 'Can a printed product box go into the mail without a shipper?',
+        a: [
+          'We do not recommend it for vials. A folding carton is built to present and hold the vial, not to survive sorting machines and stacking. A plain corrugated outer around it adds little cost and keeps the printed box clean for your customer.',
         ],
       },
       {
@@ -1096,7 +1130,7 @@ export const insertProducts: Product[] = [
       boxStyle: 'Corrugated shipper, insulated mailer',
       materials: ['B-flute corrugated', 'C-flute corrugated', 'BC double-wall', 'E-flute corrugated'],
       inserts: ['EPS liner', 'PU panel liner', 'Paper-based liner', 'Foil-faced bubble', 'Dividers and partitions'],
-      printing: ['One-colour', 'CMYK', 'Handling markings', 'Plain unbranded'],
+      printing: ['One-color', 'CMYK', 'Handling markings', 'Plain unbranded'],
       finishes: ['Uncoated kraft', 'Aqueous coating', 'Clear label panel'],
     },
   },

@@ -167,6 +167,8 @@ const LISTING_CLASSES = [
   // Forms and calls to action are repeated chrome, not authored article copy.
   'quote-mini',
   'quote-form',
+  // The "Design Your Custom ..." step-by-step order form (PackagingConfigurator).
+  'cfg',
   'home-quote',
   'enquiry-band',
   'cta-band',

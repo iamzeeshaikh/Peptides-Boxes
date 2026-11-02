@@ -1,5 +1,5 @@
 /**
- * Client behaviour shared by every quote form on the site — the full form on
+ * Client behavior shared by every quote form on the site — the full form on
  * the quote and homepage, and the compact form embedded across product,
  * category, guide and location pages.
  *

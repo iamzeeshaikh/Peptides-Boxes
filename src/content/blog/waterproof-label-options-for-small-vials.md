@@ -10,7 +10,7 @@ heroAlt: 'Roll of black and blue peptide vial labels beside a small glass vial w
 topic: 'Labels'
 cta:
   heading: 'Two temperatures decide the adhesive'
-  body: 'What temperature is the vial when the label goes on, and what does it live at afterwards? Send those and a vial, and we will post back a labelled sample.'
+  body: 'What temperature is the vial when the label goes on, and what does it live at afterwards? Send those and a vial, and we will post back a labeled sample.'
   button: 'Request a label sample'
 related:
   - path: '/custom-peptide-vial-labels/'
@@ -53,7 +53,7 @@ The facestock is the printed material, and it determines how the label behaves i
 
 **Vinyl** — highly conformable, so it handles tight vial curvature well. Softer surface, so less scratch-resistant.
 
-**Coated paper** — good print quality and low cost, but it wrinkles, discolours and delaminates in damp conditions. Only appropriate for dry, short-life applications.
+**Coated paper** — good print quality and low cost, but it wrinkles, discolors and delaminates in damp conditions. Only appropriate for dry, short-life applications.
 
 **Synthetic paper** — looks and feels like uncoated paper but is water-resistant. Useful when a matte, natural appearance is wanted without paper's fragility.
 
@@ -99,7 +99,7 @@ Small vial labels are exactly where barcodes fail.
 - **Quiet zone.** The clear margin either side of the code. Crowding it is a common cause of failure and easy to miss in a tight layout.
 - **Curvature.** A linear barcode wrapped around a narrow vial distorts. Orienting the bars parallel to the vial axis helps considerably.
 - **2D codes.** QR and DataMatrix fit a small square area more efficiently and tolerate curvature far better. On a 2ml vial they are usually the better choice.
-- **Contrast.** Dark bars on a light ground. Coloured or reversed codes scan unreliably.
+- **Contrast.** Dark bars on a light ground. Colored or reversed codes scan unreliably.
 
 We flag codes that look likely to fail at proofing. Verifying that the code is correct and appropriate for your market is your responsibility.
 
@@ -111,13 +111,13 @@ We flag codes that look likely to fail at proofing. Verifying that the code is c
 
 ## Variable data
 
-If each label needs its own identity — a lot number, a date, a sequence position, a serialised code — variable data printing handles it within a single run from a data file you supply.
+If each label needs its own identity — a lot number, a date, a sequence position, a serialized code — variable data printing handles it within a single run from a data file you supply.
 
 The alternative is a printed blank field for handwriting or inline overprinting at your facility, which needs an unlaminated thermal transfer zone left in the label. Both work; which is better depends on whether the data is known at label production or assigned at fill time.
 
 ## What labels do not do
 
-A label is a printed component. It does not make a product compliant with any regulation, and we do not review label content for mandatory statements, warnings, symbols or identifiers. Determining what your labelling must contain is your responsibility and should be reviewed by someone qualified for your market.
+A label is a printed component. It does not make a product compliant with any regulation, and we do not review label content for mandatory statements, warnings, symbols or identifiers. Determining what your labeling must contain is your responsibility and should be reviewed by someone qualified for your market.
 
 ## Getting it right first time
 

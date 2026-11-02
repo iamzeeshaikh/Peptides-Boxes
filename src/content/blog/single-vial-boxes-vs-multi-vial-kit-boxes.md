@@ -57,7 +57,7 @@ Done well, that is a strength. A fitted cavity, a printed inner lid and a consid
 
 Counter-intuitively, a single vial in a box is the harder protection problem.
 
-A lone vial has no neighbours to help hold it in place, and it will find every millimetre of free space you leave it. Multi-vial packs benefit from the contents constraining each other, provided each vial is in its own cell and glass never touches glass.
+A lone vial has no neighbours to help hold it in place, and it will find every millimeter of free space you leave it. Multi-vial packs benefit from the contents constraining each other, provided each vial is in its own cell and glass never touches glass.
 
 This is why a single-vial box that ships on its own usually needs foam, while a multi-vial box of the same vials inside a case can often use paperboard partitions.
 
@@ -67,7 +67,7 @@ This is why a single-vial box that ships on its own usually needs foam, while a 
 
 - Direct-to-customer sales where a typical order is one unit
 - Sample and evaluation units
-- Products dispensed individually and over-labelled at the point of dispensing
+- Products dispensed individually and over-labeled at the point of dispensing
 - High-value items where packaging cost is small relative to the product
 
 **Multi-vial kit boxes suit:**
@@ -83,12 +83,12 @@ A pattern that solves the tension neatly: a premium multi-vial starter box the c
 
 The customer gets the presentation once and the economics improve on every repeat order. The catch is that both packs must be designed together — a common tray dimension is not something you can retrofit — so it has to be a decision made at the start.
 
-## Modelling it properly
+## Modeling it properly
 
 If you are genuinely undecided, the comparison worth running is total cost per vial delivered, not cost per box. That means adding:
 
 - Packaging cost per vial
-- Assembly labour per vial
+- Assembly labor per vial
 - Freight per vial for a typical order
 - Damage rate, if you have one
 

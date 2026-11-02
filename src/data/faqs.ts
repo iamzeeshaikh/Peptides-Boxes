@@ -1,7 +1,7 @@
 import type { Faq } from './types';
 
 /**
- * Homepage FAQs — written for someone deciding whether to make an enquiry at
+ * Homepage FAQs — written for someone deciding whether to make an inquiry at
  * all. Deliberately distinct from the grouped set on /faqs/, which answers
  * questions that arise once a project is under way.
  */
@@ -48,20 +48,20 @@ export const homepageFaqs: Faq[] = [
   {
     q: 'Can you produce the box and the vial labels together?',
     a: [
-      'Yes, and it is worth doing. Cartons and labels are different substrates and reproduce colour differently, so producing them together with a shared spot colour reference gets the two as close as the materials allow.',
+      'Yes, and it is worth doing. Cartons and labels are different substrates and reproduce color differently, so producing them together with a shared spot color reference gets the two as close as the materials allow.',
     ],
   },
   {
     q: 'Will your packaging make my product compliant with regulations?',
     a: [
-      'No. Packaging is a component; it does not create regulatory compliance. What must appear on your packaging and labelling, and whether your product may lawfully be supplied, are matters for you and your regulatory advisers.',
+      'No. Packaging is a component; it does not create regulatory compliance. What must appear on your packaging and labeling, and whether your product may lawfully be supplied, are matters for you and your regulatory advisers.',
       'We print artwork you supply and approve, and we check it for production issues only.',
     ],
   },
   {
     q: 'Do you check artwork before printing?',
     a: [
-      'We preflight every file for bleed, resolution, colour space, fold clearance, registration risk and barcode sizing, and we will flag anything likely to cause a production problem. We do not review content for accuracy, claims or regulatory requirements.',
+      'We preflight every file for bleed, resolution, color space, fold clearance, registration risk and barcode sizing, and we will flag anything likely to cause a production problem. We do not review content for accuracy, claims or regulatory requirements.',
     ],
   },
   {
@@ -74,6 +74,12 @@ export const homepageFaqs: Faq[] = [
     q: 'Where do you ship?',
     a: [
       'Anywhere in the United States, to business and residential addresses. Delivery timescales depend on the carrier and the destination, and are not something we guarantee.',
+    ],
+  },
+  {
+    q: 'What does peptide box packaging from you include?',
+    a: [
+      'As much of the pack as you need. We make the product box, the insert that holds each vial, matching vial labels and the corrugated outer it ships in. Most customers start with the box and insert, then add labels and an outer once the first sample fits. Everything arrives empty.',
     ],
   },
 ];
@@ -137,7 +143,7 @@ export const faqGroups: FaqGroup[] = [
       {
         q: 'What file format should artwork be supplied in?',
         a: [
-          'Print-ready PDF, built on our supplied die line at 100%, with fonts outlined, images at 300 dpi at final size, 3 mm bleed and any spot colours named explicitly rather than converted.',
+          'Print-ready PDF, built on our supplied die line at 100%, with fonts outlined, images at 300 dpi at final size, 3 mm bleed and any spot colors named explicitly rather than converted.',
           'Full requirements are on the [artwork guidelines for print files](/artwork-guidelines/) page.',
         ],
       },
@@ -148,9 +154,9 @@ export const faqGroups: FaqGroup[] = [
         ],
       },
       {
-        q: 'Why do my colours look different on the proof?',
+        q: 'Why do my colors look different on the proof?',
         a: [
-          'Screens emit light and print reflects it, so a perfect match is not possible. What matters is that solid brand colours are specified as spot colours, which removes most of the variability between runs and between substrates.',
+          'Screens emit light and print reflects it, so a perfect match is not possible. What matters is that solid brand colors are specified as spot colors, which removes most of the variability between runs and between substrates.',
         ],
       },
       {
@@ -175,7 +181,7 @@ export const faqGroups: FaqGroup[] = [
       {
         q: 'What quality checks do you carry out?',
         a: [
-          'Colour against the approved proof or spot reference, cut and crease position against the die line, insert fit with a real vial, glue seam strength, and counts at packing. Structures that fold or lock are erected and function-tested from the run.',
+          'Color against the approved proof or spot reference, cut and crease position against the die line, insert fit with a real vial, glue seam strength, and counts at packing. Structures that fold or lock are erected and function-tested from the run.',
         ],
       },
       {
@@ -212,13 +218,13 @@ export const faqGroups: FaqGroup[] = [
       {
         q: 'Are you affiliated with any pharmaceutical manufacturer?',
         a: [
-          'No. We have no affiliation, endorsement, licence or supply relationship with any pharmaceutical manufacturer or brand owner. Compound names used on this site describe packaging applications only.',
+          'No. We have no affiliation, endorsement, license or supply relationship with any pharmaceutical manufacturer or brand owner. Compound names used on this site describe packaging applications only.',
         ],
       },
       {
         q: 'Can you tell me whether my product is legal to sell?',
         a: [
-          'No, and we would not attempt to. We are a packaging manufacturer. Legal, regulatory, labelling, testing, storage and distribution obligations relating to your product are entirely yours.',
+          'No, and we would not attempt to. We are a packaging manufacturer. Legal, regulatory, labeling, testing, storage and distribution obligations relating to your product are entirely yours.',
         ],
       },
       {

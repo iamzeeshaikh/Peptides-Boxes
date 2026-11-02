@@ -61,9 +61,9 @@ Foam absorbs impact; paperboard locates. If the box travels inside an outer case
 
 Foam earns its money on posted packs, heavy vials, and boxes opened repeatedly. Elsewhere it is often money that would do more in the printing or the interior. The [comparison between the two](/blog/eva-foam-vs-cardboard-inserts/) sets out where each wins.
 
-## 6. Specifying a colour as a process build
+## 6. Specifying a color as a process build
 
-If a brand colour appears as a large solid and you reorder regularly, a CMYK build will drift visibly between runs. Four inks each varying within tolerance compound into a shift, and a solid background shows it because there is nothing else to look at.
+If a brand color appears as a large solid and you reorder regularly, a CMYK build will drift visibly between runs. Four inks each varying within tolerance compound into a shift, and a solid background shows it because there is nothing else to look at.
 
 Name it as a PMS spot in the file. It also solves matching across a lid and a base, or a carton and a label, which are printed separately.
 
@@ -87,7 +87,7 @@ Sometimes that is the right trade — a row communicates an order of use in a wa
 
 ## 10. Approving from a screen proof alone
 
-A digital proof shows layout and approximate colour. It cannot show you soft-touch texture, foil brightness, deboss depth, board weight, lid friction, or whether the vial actually sits properly in the cavity.
+A digital proof shows layout and approximate color. It cannot show you soft-touch texture, foil brightness, deboss depth, board weight, lid friction, or whether the vial actually sits properly in the cavity.
 
 On anything with a fitted insert or a premium finish, approve from a physical sample. Load it, close it, invert it, shake it. If it makes a noise, the specification is wrong and it is far cheaper to find out now.
 

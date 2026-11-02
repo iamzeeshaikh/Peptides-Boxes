@@ -43,7 +43,7 @@ Take measurements from more than one vial. Glass varies within a batch and varie
 
 Measure across the widest part of the straight glass body, ignoring the shoulder and the base. This is the number a foam cavity is cut against, because foam grips the body directly.
 
-Take it in two places at ninety degrees to each other. Moulded vials in particular are not perfectly round, and the difference between the two readings tells us how much variation the cavity has to tolerate.
+Take it in two places at ninety degrees to each other. Molded vials in particular are not perfectly round, and the difference between the two readings tells us how much variation the cavity has to tolerate.
 
 ### 2. Cap diameter
 
@@ -67,7 +67,7 @@ It is also the number that sets the usable height of a [custom peptide vial labe
 
 Measuring the body and assuming the cap is the same or smaller.
 
-On most peptide vials the flip cap overhangs the glass by a millimetre or more on each side. An insert cut to the body measurement will not accept the vial at all, and the first anyone knows about it is when the tooling has been made and a sample arrives that will not load.
+On most peptide vials the flip cap overhangs the glass by a millimeter or more on each side. An insert cut to the body measurement will not accept the vial at all, and the first anyone knows about it is when the tooling has been made and a sample arrives that will not load.
 
 If you take only one measurement from this article, take the cap.
 
@@ -75,7 +75,7 @@ If you take only one measurement from this article, take the cap.
 
 Numbers alone do not describe everything that affects the fit.
 
-- **Whether the vial is moulded or tubing glass.** Moulded vials have thicker walls and more dimensional variation; tubing vials are more consistent and slightly narrower for the same nominal volume.
+- **Whether the vial is molded or tubing glass.** Molded vials have thicker walls and more dimensional variation; tubing vials are more consistent and slightly narrower for the same nominal volume.
 - **The closure type.** A flip cap, a plain crimp seal and a screw cap behave differently in a cavity.
 - **Whether the vial is filled at the point of packing.** A filled vial is heavier, which changes insert and board specification.
 - **Whether loading is by hand or by machine.** This changes cavity chamfer and fit tolerance more than the dimensions do.
