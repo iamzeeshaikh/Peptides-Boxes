@@ -1,0 +1,146 @@
+---
+/**
+ * Product-page order box. The price is the category's starting-from unit price,
+ * the same figure the Product Offer JSON-LD carries, sold online in packs of 100.
+ * "Add to order" keeps the line in localStorage (src/scripts/order-box.ts) and
+ * opens /checkout/; without JavaScript the form still lands on
+ * /checkout/?add=<slug>&qty=<n>. Only "Starting from" is shown here (owner,
+ * 2026-11-02); the real bill is on /checkout/. Config travels on data attributes
+ * because the strict CSP hashes no inline script.
+ */
+import PayBadges from './PayBadges.astro';
+import { QUANTITIES, DEFAULT_QTY, PACK_QTY, MAX_QTY, CART_KEY, QTY_WORD, PAYMENT_LINE, money, num } from '../lib/order';
+
+export interface Props {
+  slug: string;
+  name: string;
+  unit: number;
+}
+const { slug, name, unit } = Astro.props;
+const id = `ob-${slug}`;
+---
+
+<div class="obox" id="order">
+  <p class="obox__from"><strong>Starting from {money(unit)} per unit</strong></p>
+  <p class="obox__sub">
+    Plain or printed with your artwork, the same unit price at every quantity. Sold online in packs of
+    {PACK_QTY}. Delivered to business and residential addresses across the United States.
+  </p>
+  <form
+    class="obox__form"
+    method="get"
+    action="/checkout/"
+    data-order-box
+    data-key={CART_KEY}
+    data-slug={slug}
+    data-unit={unit}
+    aria-label={`Order ${name.toLowerCase()}`}
+  >
+    <input type="hidden" name="add" value={slug} />
+    <label class="obox__field" for={`${id}-qty`}>
+      <span>Quantity</span>
+      <select id={`${id}-qty`} name="qty" required data-order-qty>
+        {QUANTITIES.map((q) => (
+          <option value={q} selected={q === DEFAULT_QTY}>{num(q)} {QTY_WORD}</option>
+        ))}
+      </select>
+    </label>
+    <button type="submit" class="btn btn--primary obox__btn" data-order-add>Add to order</button>
+    <p class="obox__note">Delivery address and payment come next. No payment is taken online.</p>
+    <PayBadges />
+  </form>
+  <ol class="obox__steps">
+    <li>Add the packaging you need, then check out with your US delivery address.</li>
+    <li>We check your artwork and email a digital proof for color and layout sign-off. Nothing prints before you approve it.</li>
+    <li>{PAYMENT_LINE}</li>
+    <li>Lead time is quoted per job and confirmed with your proof; delivery is by carrier to your address.</li>
+  </ol>
+  <p class="obox__links">
+    Our <a href="/shipping-policy/">shipping policy</a> and <a href="/refund-revision-policy/">refund and revision policy</a>
+    cover delivery and what happens if an order is not right. More than {num(MAX_QTY)} units, or a custom build? Use the
+    quote form on this page.
+  </p>
+</div>
+<script>
+  import '../scripts/order-box.ts';
+</script>
+
+<style>
+  .obox {
+    margin: 1.5rem 0 0;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--teal-600);
+    border-radius: var(--radius);
+    padding: 1.1rem 1.15rem 1.2rem;
+  }
+  .obox__from {
+    margin: 0 0 0.25rem;
+    font-size: 0.95rem;
+  }
+  .obox__from strong {
+    font-family: var(--font-display-stack);
+    font-size: 1.3rem;
+    color: var(--navy-900);
+  }
+  .obox__sub {
+    margin: 0 0 0.9rem;
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+  .obox__form {
+    display: grid;
+    gap: 0.75rem;
+  }
+  .obox__field {
+    display: grid;
+    gap: 0.3rem;
+  }
+  .obox__field span {
+    font-family: var(--font-display-stack);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--navy-800);
+  }
+  .obox__field select {
+    width: 100%;
+    min-height: 44px;
+    padding: 0.5rem 0.7rem;
+    font: inherit;
+    font-size: 0.95rem;
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  .obox__field select:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+  .obox__btn {
+    width: 100%;
+  }
+  .obox__note {
+    margin: 0;
+    font-size: 0.78rem;
+    color: var(--ink-muted);
+  }
+  .obox__steps {
+    margin: 1rem 0 0;
+    padding-left: 1.2rem;
+    font-size: 0.84rem;
+    color: var(--ink-soft);
+    display: grid;
+    gap: 0.25rem;
+  }
+  .obox__steps li {
+    margin: 0;
+  }
+  .obox__links {
+    margin: 0.8rem 0 0;
+    font-size: 0.78rem;
+    color: var(--ink-muted);
+    line-height: 1.5;
+  }
+</style>

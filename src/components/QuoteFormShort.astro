@@ -1,5 +1,6 @@
 ---
 import { HONEYPOT_FIELD, TIMESTAMP_FIELD, ALLOWED_UPLOAD_EXTENSIONS } from '../lib/quote-schema';
+import PayBadges from './PayBadges.astro';
 
 export interface Props {
   /** Which page the inquiry came from — sent to us with the message. */
@@ -89,6 +90,7 @@ const accept = ALLOWED_UPLOAD_EXTENSIONS.join(',');
   <input type="hidden" name={TIMESTAMP_FIELD} value="" data-form-timestamp />
 
   <button type="submit" class="btn btn--primary quote-mini__submit" data-submit>Send inquiry</button>
+  <PayBadges />
 </form>
 
 <style>

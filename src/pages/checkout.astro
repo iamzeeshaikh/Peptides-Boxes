@@ -1,0 +1,182 @@
+---
+/**
+ * Checkout for the product-page order box. No card is taken here: the order is
+ * emailed to the office and paid by PayPal invoice or bank transfer after the
+ * digital proof, or cash on delivery in the US. Lines live in localStorage
+ * (src/scripts/checkout.ts); /api/order/ re-prices every line from
+ * src/lib/order.ts. Noindex, follow; not in the route registry, so never in
+ * the sitemap. The page config is a JSON block because the strict CSP hashes no
+ * inline script.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import PayBadges from '../components/PayBadges.astro';
+import { site } from '../config/site';
+import { CATALOG, PACK_QTY, MAX_QTY, SHIP_COUNTRIES, COD_COUNTRIES, PAYMENT_METHODS, CART_KEY, QTY_WORD } from '../lib/order';
+import { HONEYPOT_FIELD } from '../lib/quote-schema';
+
+const cfg = JSON.stringify({ catalog: CATALOG, pack: PACK_QTY, max: MAX_QTY, cod: COD_COUNTRIES, key: CART_KEY, all: '/products/', phone: site.phoneDisplay, qtyWord: QTY_WORD });
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Checkout', path: '/checkout/' },
+];
+const email = `${site.email.user}@${site.email.domain}`;
+---
+
+<BaseLayout
+  title="Checkout | Peptides Boxes"
+  description="Check out your custom peptide packaging: add a US delivery address, pick PayPal invoice, bank transfer or cash on delivery, and approve a digital proof first."
+  path="/checkout/"
+  indexable={false}
+>
+  <Breadcrumbs crumbs={crumbs} />
+  <section class="section section--tight">
+    <div class="wrap">
+      <span class="eyebrow">Checkout</span>
+      <h1>Your order</h1>
+      <p class="lead co__lede">
+        Every product is sold online in packs of {PACK_QTY} at its starting-from unit price, delivered to business and
+        residential addresses across the United States. Nothing is printed or paid before you approve a digital proof.
+      </p>
+
+      <form id="checkout-form" class="co" method="post" action="/api/order/" enctype="multipart/form-data" novalidate>
+        <div class="co__main">
+          <section class="co__card" aria-labelledby="co-h1">
+            <h2 id="co-h1">1. Who is ordering</h2>
+            <p>We send the proof, the invoice and tracking to this email.</p>
+            <div class="co__grid">
+              <label class="co__field" for="co-name"><span>Full name</span><input id="co-name" name="name" type="text" autocomplete="name" required maxlength="120" /></label>
+              <label class="co__field" for="co-business"><span>Business name</span><input id="co-business" name="company" type="text" autocomplete="organization" maxlength="140" /></label>
+              <label class="co__field" for="co-email"><span>Email</span><input id="co-email" name="email" type="email" autocomplete="email" required maxlength="160" /></label>
+              <label class="co__field" for="co-phone"><span>Phone</span><input id="co-phone" name="phone" type="tel" autocomplete="tel" required maxlength="40" /></label>
+            </div>
+          </section>
+
+          <section class="co__card" aria-labelledby="co-h2">
+            <h2 id="co-h2">2. Delivery address</h2>
+            <p>We deliver to business and residential addresses across the United States. Transit is by carrier and confirmed with your proof.</p>
+            <div class="co__grid">
+              <label class="co__field co__field--full" for="co-country"><span>Country</span>
+                <select id="co-country" name="country" autocomplete="country" required>
+                  {SHIP_COUNTRIES.map((c) => <option value={c.code}>{c.name}</option>)}
+                </select>
+              </label>
+              <label class="co__field co__field--full" for="co-address1"><span>Street address</span><input id="co-address1" name="address1" type="text" autocomplete="address-line1" required maxlength="200" /></label>
+              <label class="co__field co__field--full" for="co-address2"><span>Suite or unit</span><input id="co-address2" name="address2" type="text" autocomplete="address-line2" maxlength="200" /></label>
+              <label class="co__field" for="co-city"><span>City</span><input id="co-city" name="city" type="text" autocomplete="address-level2" required maxlength="100" /></label>
+              <label class="co__field" for="co-region"><span>State</span><input id="co-region" name="region" type="text" autocomplete="address-level1" maxlength="60" /></label>
+              <label class="co__field" for="co-postal"><span>ZIP code</span><input id="co-postal" name="postal" type="text" autocomplete="postal-code" required maxlength="20" /></label>
+            </div>
+          </section>
+
+          <fieldset class="co__card">
+            <legend>3. How you will pay</legend>
+            <p>No card is taken on this site. Choose how we invoice you after the proof is approved.</p>
+            <div class="co__pay">
+              {PAYMENT_METHODS.map((m, i) => (
+                <label for={`co-pay-${m.id}`}>
+                  <input type="radio" id={`co-pay-${m.id}`} name="payment" value={m.id} checked={i === 0} />
+                  <span><strong>{m.name}</strong><small>{m.detail}</small></span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+
+          <section class="co__card" aria-labelledby="co-h4">
+            <h2 id="co-h4">4. Artwork and notes</h2>
+            <p>Optional now. You can also email artwork after ordering, and our team asks for anything missing before the proof.</p>
+            <div class="co__grid">
+              <label class="co__field co__field--full" for="co-artwork"><span>Artwork or logo</span><input type="file" id="co-artwork" name="artwork" accept=".pdf,.ai,.eps,.svg,.zip,.png,.jpg,.jpeg,.tif,.tiff" /><small class="co__hint">PDF, AI, EPS, SVG, PNG, JPG, TIFF or ZIP, up to 10 MB. See the <a href="/artwork-guidelines/">artwork guidelines</a>.</small></label>
+              <label class="co__field co__field--full" for="co-notes"><span>Vial, count, material or deadline</span><textarea id="co-notes" name="notes" rows="4" maxlength="3000" placeholder="Vial size, vials per box, material, printing, the date you need delivery"></textarea></label>
+            </div>
+          </section>
+
+          <div class="co__hp" aria-hidden="true">
+            <label for={`co-${HONEYPOT_FIELD}`}>Leave this field empty</label>
+            <input type="text" id={`co-${HONEYPOT_FIELD}`} name={HONEYPOT_FIELD} tabindex="-1" autocomplete="off" />
+          </div>
+          <input type="hidden" name="submitted_at" value="" />
+          <input type="hidden" name="source_url" value="" />
+          <input type="hidden" name="items" value="[]" />
+        </div>
+
+        <aside class="co__side" aria-labelledby="co-sum">
+          <h2 id="co-sum">Order summary</h2>
+          <p><span data-order-count>0 {QTY_WORD}</span> in your order</p>
+          <table class="co__lines"><tbody data-lines><tr><td colspan="2" class="co__empty">Your order is empty. <a href="/products/">Choose a product</a> to add it here.</td></tr></tbody></table>
+          <table class="co__sum"><tbody>
+            <tr><td>Shipping</td><td class="r">Confirmed with your proof</td></tr>
+            <tr><th scope="row">Total</th><td class="r" data-grand>$0.00</td></tr>
+          </tbody></table>
+          <p class="co__hint">Prices in US dollars at each product's starting-from unit price. Lead time is quoted per job and confirmed with your proof.</p>
+          <p class="co__msg" data-status role="status" aria-live="polite" hidden></p>
+          <button type="submit" class="btn btn--primary co__place" data-place disabled>Place order</button>
+          <PayBadges />
+          <p class="co__legal">
+            By placing the order you agree to our <a href="/terms-and-conditions/">terms</a>, <a href="/shipping-policy/">shipping policy</a>
+            and <a href="/refund-revision-policy/">refund and revision policy</a>. Questions? Call <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a>
+            or email <a href={`mailto:${email}`}>{email}</a>.
+          </p>
+        </aside>
+      </form>
+    </div>
+  </section>
+  <script type="application/json" id="checkout-cfg" set:html={cfg} />
+  <script>
+    import '../scripts/checkout.ts';
+  </script>
+</BaseLayout>
+
+<style>
+  .co__lede { max-width: 68ch; }
+  .co { display: grid; gap: 1.5rem; align-items: start; margin-top: 1.75rem; }
+  .co__main { display: grid; gap: 1.25rem; min-width: 0; }
+  .co__card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1.3rem; min-width: 0; margin: 0; }
+  .co__card h2, .co__card legend { font-size: var(--step-1); margin: 0 0 0.25rem; }
+  .co__card legend { padding: 0; float: left; width: 100%; }
+  .co__card legend + p { clear: both; }
+  .co__card > p { font-size: 0.88rem; color: var(--ink-soft); margin: 0 0 0.9rem; }
+  .co__grid { display: grid; gap: 0.75rem; }
+  .co__field { display: grid; gap: 0.3rem; }
+  .co__field > span { font-family: var(--font-display-stack); font-size: 0.8rem; font-weight: 600; color: var(--navy-800); }
+  .co__field input, .co__field select, .co__field textarea {
+    width: 100%; min-height: 44px; padding: 0.55rem 0.7rem; font: inherit; font-size: 0.92rem; color: var(--ink);
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  }
+  .co__field textarea { min-height: 6rem; resize: vertical; }
+  .co__field input[type='file'] { padding: 0.45rem 0.6rem; }
+  .co__field input:focus-visible, .co__field select:focus-visible, .co__field textarea:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+  .co__field [aria-invalid='true'] { border-color: #b4453a; }
+  .co__hint { font-size: 0.78rem; color: var(--ink-muted); line-height: 1.5; }
+  .co__pay { display: grid; gap: 0.5rem; }
+  .co__pay label { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.65rem; align-items: start; padding: 0.75rem 0.9rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); cursor: pointer; }
+  .co__pay label:has(input:checked) { border-color: var(--teal-600); background: var(--teal-100); }
+  .co__pay label[data-off] { opacity: 0.5; cursor: not-allowed; }
+  .co__pay input { margin: 0.25rem 0 0; width: 18px; height: 18px; accent-color: var(--teal-600); }
+  .co__pay strong { display: block; font-family: var(--font-display-stack); font-size: 0.92rem; }
+  .co__pay small { display: block; color: var(--ink-soft); font-size: 0.8rem; line-height: 1.45; margin-top: 0.15rem; }
+  .co__hp { position: absolute; left: -9999px; }
+  .co__side { position: sticky; top: 1rem; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--teal-600); border-radius: var(--radius); padding: 1.25rem 1.3rem; display: grid; gap: 0.75rem; }
+  .co__side h2 { font-size: var(--step-1); margin: 0; }
+  .co__side > p { margin: 0; font-size: 0.88rem; color: var(--ink-soft); }
+  .co__lines, .co__sum { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+  .co__lines :global(td) { padding: 0.6rem 0; border-bottom: 1px solid var(--line-soft); vertical-align: top; }
+  .co__lines :global(a) { font-weight: 600; }
+  .co__lines :global(.r), .co__sum .r { text-align: right; white-space: nowrap; padding-left: 0.6rem; }
+  .co__lines :global(.co__unit) { display: block; font-size: 0.76rem; color: var(--ink-muted); }
+  .co__lines :global(.co__ctl) { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; margin-top: 0.5rem; }
+  .co__lines :global(.co__ctl select) { border: 1px solid var(--line); border-radius: var(--radius); background: #fff; padding: 0.35rem 0.5rem; font: inherit; font-size: 0.86rem; max-width: 100%; }
+  .co__lines :global(.co__rm) { background: none; border: 0; padding: 0; color: #b4453a; font: inherit; font-size: 0.8rem; text-decoration: underline; cursor: pointer; }
+  .co__lines :global(.co__empty) { color: var(--ink-muted); }
+  .co__sum td, .co__sum th { padding: 0.5rem 0; text-align: left; font-weight: 400; }
+  .co__sum tr:last-child th, .co__sum tr:last-child td { border-top: 2px solid var(--navy-900); font-family: var(--font-display-stack); font-weight: 700; font-size: 1.2rem; padding-top: 0.65rem; }
+  .co__msg { margin: 0; font-size: 0.86rem; }
+  .co__msg--err { color: #8a1c1c; background: #fdeceb; padding: 0.6rem 0.75rem; border-radius: var(--radius); }
+  .co__side :global(.co__ferr) { display: block; color: #b4453a; font-size: 0.76rem; }
+  .co__main :global(.co__ferr) { display: block; color: #b4453a; font-size: 0.76rem; }
+  .co__place { width: 100%; }
+  .co__legal { font-size: 0.78rem; color: var(--ink-muted); line-height: 1.5; margin: 0; }
+  @media (min-width: 26rem) { .co__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .co__field--full { grid-column: 1 / -1; } }
+  @media (min-width: 960px) { .co { grid-template-columns: minmax(0, 7fr) minmax(320px, 5fr); gap: 2.25rem; } }
+  @media (max-width: 959px) { .co__side { position: static; } }
+</style>

@@ -11,6 +11,7 @@
 import { Image } from 'astro:assets';
 import { HONEYPOT_FIELD, TIMESTAMP_FIELD, ALLOWED_UPLOAD_EXTENSIONS } from '../lib/quote-schema';
 import { productImage } from '../lib/images';
+import PayBadges from './PayBadges.astro';
 
 export interface Props {
   /** Product or category the visitor is ordering. */
@@ -334,6 +335,7 @@ const headImage = image ? productImage(image.file) : null;
           <button type="submit" class="btn btn--primary cfg__submit" data-submit>
             Send this specification
           </button>
+          <PayBadges />
           <p class="cfg__aside-note">We supply empty packaging only — no vials or vial contents.</p>
         </div>
       </aside>

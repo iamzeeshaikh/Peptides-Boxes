@@ -1,0 +1,65 @@
+---
+/**
+ * Landing page after /api/order/ accepts an order. The order number and the chosen
+ * payment method arrive in the query string (read by src/scripts/order-confirmed.ts);
+ * the office and the buyer both already have the email. Noindex, follow; not in
+ * the route registry, so never in the sitemap.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { site } from '../config/site';
+import { PAYMENT_METHODS, CART_KEY } from '../lib/order';
+
+const pay = Object.fromEntries(PAYMENT_METHODS.map((m) => [m.id, m.detail]));
+const email = `${site.email.user}@${site.email.domain}`;
+---
+
+<BaseLayout
+  title="Order Received | Peptides Boxes"
+  description="Your custom peptide packaging order has reached Peptides Boxes. We email a digital proof before anything is printed, then invoice you for the order."
+  path="/order-confirmed/"
+  indexable={false}
+>
+  <section class="section oc">
+    <div class="wrap-narrow">
+      <span class="eyebrow">Order received</span>
+      <h1>Thank you, your order is in</h1>
+      <p class="lead">
+        Your order is with our packaging team and a copy is on its way to your inbox. Keep the order number below for
+        any question about it.
+      </p>
+      <p class="oc__ref" data-ref hidden>
+        <span class="oc__ref-label">Your order number</span>
+        <strong class="oc__ref-value" data-ref-value></strong>
+      </p>
+
+      <h2>What happens next</h2>
+      <ol class="oc__next">
+        <li><div><h3>We check the artwork and send a digital proof</h3><p>Within one business day, Monday to Friday. If a file is missing we ask for it first.</p></div></li>
+        <li><div><h3>You approve the proof, or ask for changes</h3><p>Nothing is printed before you approve it. Change it as many times as you need.</p></div></li>
+        <li><div><h3>Payment</h3><p data-pay>{pay.paypal}</p></div></li>
+        <li><div><h3>Production and delivery</h3><p>Lead time is confirmed with your proof, then your order ships by carrier to your US address. Our <a href="/shipping-policy/">shipping policy</a> and <a href="/refund-revision-policy/">refund and revision policy</a> cover the details.</p></div></li>
+      </ol>
+      <p>Questions? Call <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a> or email <a href={`mailto:${email}`}>{email}</a> and quote your order number.</p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="/products/">Browse all products</a>
+        <a class="btn btn--outline" href="/artwork-guidelines/">Artwork guidelines</a>
+      </div>
+    </div>
+  </section>
+  <script type="application/json" id="pay-cfg" data-key={CART_KEY} set:html={JSON.stringify(pay)} />
+  <script>
+    import '../scripts/order-confirmed.ts';
+  </script>
+</BaseLayout>
+
+<style>
+  .oc h2 { margin: 2rem 0 1rem; }
+  .oc__ref { margin: 1.25rem 0 0; }
+  .oc__ref-label { display: block; font-family: var(--font-mono-stack); font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 0.4rem; }
+  .oc__ref-value { display: inline-block; font-family: var(--font-display-stack); font-size: clamp(1.4rem, 3.5vw, 2rem); letter-spacing: 0.04em; padding: 0.55rem 1.1rem; border: 1px solid var(--line); border-left: 4px solid var(--teal-600); border-radius: var(--radius); background: var(--surface); max-width: 100%; overflow-wrap: anywhere; }
+  .oc__next { margin: 0 0 1.5rem; padding: 0; list-style: none; counter-reset: n; display: grid; gap: 1rem; }
+  .oc__next li { counter-increment: n; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 0.8rem; align-items: start; margin: 0; }
+  .oc__next li::before { content: counter(n); width: 34px; height: 34px; border-radius: 50%; background: var(--navy-800); color: #fff; font-family: var(--font-display-stack); font-weight: 700; display: grid; place-items: center; }
+  .oc__next h3 { font-size: 1.02rem; margin: 0.3rem 0 0.25rem; }
+  .oc__next p { margin: 0; color: var(--ink-soft); font-size: 0.92rem; }
+</style>

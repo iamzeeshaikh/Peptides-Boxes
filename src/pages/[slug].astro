@@ -12,6 +12,7 @@ import ProductCard from '../components/ProductCard.astro';
 import RichText from '../components/RichText.astro';
 import QuoteFormShort from '../components/QuoteFormShort.astro';
 import PackagingConfigurator from '../components/PackagingConfigurator.astro';
+import OrderBox from '../components/OrderBox.astro';
 import { products, getProduct } from '../data/products';
 import { categories, getCategory } from '../data/categories';
 import type { Category, Product } from '../data/types';
@@ -161,9 +162,11 @@ const jsonLd = product
                 </div>
                 <div>
                   <dt>Wholesale pricing</dt>
-                  <dd>From ${startingPrice} per unit at volume — exact price quoted per job</dd>
+                  <dd>From ${startingPrice} per unit; order online in packs of 100 or ask for a custom quote</dd>
                 </div>
               </dl>
+
+              <OrderBox slug={product.slug} name={product.name} unit={Number(startingPrice)} />
 
               <div class="btn-row">
                 <a class="btn btn--primary" href="/request-a-quote/">

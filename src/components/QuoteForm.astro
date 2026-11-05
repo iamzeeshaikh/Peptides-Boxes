@@ -7,6 +7,7 @@ import {
 } from '../lib/quote-schema';
 import { site } from '../config/site';
 import EmailLink from './EmailLink.astro';
+import PayBadges from './PayBadges.astro';
 
 export interface Props {
   /** Pre-selects the product dropdown when the form is embedded on a product page. */
@@ -130,6 +131,7 @@ const accept = ALLOWED_UPLOAD_EXTENSIONS.join(',');
 
   <div class="quote-form__actions">
     <button type="submit" class="btn btn--primary" data-submit>Send my request</button>
+    <PayBadges />
     <p class="quote-form__alt">
       Prefer email? Write to <EmailLink channel={site.email} /> with your vial dimensions and
       quantity.
