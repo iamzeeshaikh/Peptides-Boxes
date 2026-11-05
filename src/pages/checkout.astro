@@ -112,11 +112,7 @@ const email = `${site.email.user}@${site.email.domain}`;
           <p class="co__msg" data-status role="status" aria-live="polite" hidden></p>
           <button type="submit" class="btn btn--primary co__place" data-place disabled>Place order</button>
           <PayBadges />
-          <p class="co__legal">
-            By placing the order you agree to our <a href="/terms-and-conditions/">terms</a>, <a href="/shipping-policy/">shipping policy</a>
-            and <a href="/refund-revision-policy/">refund and revision policy</a>. Questions? Call <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a>
-            or email <a href={`mailto:${email}`}>{email}</a>.
-          </p>
+          <p class="co__legal" set:html={`By placing the order you agree to our <a href="/terms-and-conditions/">terms</a>, <a href="/shipping-policy/">shipping policy</a> and <a href="/refund-revision-policy/">refund and revision policy</a>. Questions? Call <a href="tel:${site.phone}">${site.phoneDisplay}</a> or email <a href="mailto:${email}">${email}</a>.`} />
         </aside>
       </form>
     </div>
