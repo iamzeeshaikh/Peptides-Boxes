@@ -23,7 +23,7 @@ export const homepageFaqs: Faq[] = [
   {
     q: 'Do you have a minimum order quantity?',
     a: [
-      'We quote low minimums so that pilot runs and new products are practical. The exact figure depends on the structure, material and finishing you choose, because setup costs differ considerably between a folding carton and a rigid box. It is confirmed with your quote rather than being a single site-wide number.',
+      'Yes. The minimum order (MOQ) is 100 units, so pilot runs and new products are practical. Larger or custom runs are quoted per job, because setup costs differ considerably between a folding carton and a rigid box.',
     ],
   },
   {

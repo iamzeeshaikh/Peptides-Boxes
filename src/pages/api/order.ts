@@ -166,7 +166,7 @@ export const POST: APIRoute = async ({ request }) => {
 
   const officeText = [
     `PAYMENT: ${payLine}`, spamLine, `Order ${ref}`, '', itemText,
-    `Total: ${money(total)} for ${num(units)} ${QTY_WORD} in packs of ${PACK_QTY}; shipping to be confirmed with the proof`, '',
+    `Total: ${money(total)} for ${num(units)} ${QTY_WORD} (MOQ ${PACK_QTY}); shipping to be confirmed with the proof`, '',
     `Name: ${v.name}`, v.company ? `Business: ${v.company}` : '', `Email: ${v.email}`, `Phone: ${v.phone}`, '', 'Ship to:', address, '',
     v.notes ? `Notes: ${v.notes}` : '', fileNote, attachments.length ? `Attached: ${attachments.map((file) => file.filename).join(', ')}` : 'No artwork attached.',
     v.sourceUrl ? `Submitted from: ${v.sourceUrl}` : '', `Received: ${new Date().toISOString().replace('T', ' ').slice(0, 19)} UTC`, `Site: ${DOMAIN}`,

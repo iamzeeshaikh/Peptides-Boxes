@@ -325,9 +325,9 @@ export const vialSizeProducts: Product[] = [
         ],
       },
       {
-        q: 'Do you offer low minimum orders?',
+        q: 'What is the minimum order for these boxes?',
         a: [
-          'Yes, we quote low minimums so that new brands and short pilot runs are practical. The exact figure depends on the structure, material and finishing you choose, so it is confirmed with your quote.',
+          'The minimum order (MOQ) is 100 units, so new brands and short pilot runs are practical. Larger or custom runs are quoted per job.',
         ],
       },
     ],
@@ -891,7 +891,7 @@ export const vialSizeProducts: Product[] = [
       {
         q: 'Can I order a small trial run first?',
         a: [
-          'Yes. Low minimum orders are available so you can test a design before committing to volume. The minimum depends on the structure and finishing you choose.',
+          'Yes. The minimum order (MOQ) is 100 units, so you can test a design before committing to volume.',
         ],
       },
       {

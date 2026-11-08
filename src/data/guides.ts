@@ -39,7 +39,7 @@ export const guides: Guide[] = [
           { term: 'Made to order', text: 'Every die line, cavity and tray is produced for the job it belongs to.' },
           { term: 'Specified, not selected', text: 'The structure follows from the contents and the journey, not from a size chart.' },
           { term: 'Fit-tested', text: 'A physical sample with your vial in it, before production is released.' },
-          { term: 'Low minimums', text: 'So a first run or a pilot is practical rather than theoretical.' },
+          { term: 'MOQ 100 units', text: 'So a first run or a pilot is practical rather than theoretical.' },
         ],
       },
       {
@@ -111,7 +111,7 @@ export const guides: Guide[] = [
         list: [
           {
             term: 'A first product',
-            text: 'One vial size, a single-vial carton, a die-cut insert, matching labels. Low minimum, sample-led, usually four decisions in total.',
+            text: 'One vial size, a single-vial carton, a die-cut insert, matching labels. Minimum order 100 units, sample-led, usually four decisions in total.',
           },
           {
             term: 'A range',

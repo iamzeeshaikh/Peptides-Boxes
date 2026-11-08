@@ -6,7 +6,7 @@
  * Every figure is one the site already states (2026-11-05): the starting-from unit
  * price per category is the Product Offer price in src/lib/schema.ts (vial-size and
  * box-style cartons $0.45, kits $0.85, inserts $0.20, labels $0.05), sold online in
- * packs of 100 up to 5,000 per product. Delivery is to business and residential
+ * a minimum order (MOQ) of 100 units, up to 5,000 per product. Delivery is to business and residential
  * addresses across the United States (shipping policy); lead time is quoted per job
  * and confirmed with the proof, so no production or transit days are promised here.
  * Payment is a PayPal invoice or a bank transfer invoice sent after the digital

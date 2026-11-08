@@ -344,7 +344,7 @@ export const locations: LocationPage[] = [
           { term: 'Sleeve and tray', text: 'Sleeves ship flat, and folded trays do too.' },
           { term: 'Auto-lock cartons', text: 'Ship flat, erect in one motion, and take real weight.' },
           { term: 'Compact counter displays', text: 'Two-tier units with a modest footprint rather than large floor-standing formats.' },
-          { term: 'Smaller, more frequent runs', text: 'Low minimums make this practical without holding months of stock.' },
+          { term: 'Smaller, more frequent runs', text: 'A minimum order of 100 units makes this practical without holding months of stock.' },
         ],
       },
     ],
@@ -370,7 +370,7 @@ export const locations: LocationPage[] = [
       {
         q: 'Can we order in smaller, more frequent batches?',
         a: [
-          'Yes. Low minimums are available, though unit price improves with quantity. If storage is the constraint, more frequent smaller runs often work out better overall.',
+          'Yes. The minimum order (MOQ) is 100 units, so smaller batches are practical. If storage is the constraint, more frequent smaller runs often work out better overall.',
         ],
       },
       {

@@ -240,7 +240,7 @@ export const compoundProducts: Product[] = [
       {
         q: 'What is your minimum order?',
         a: [
-          'We quote low minimums so pilot runs are practical. The exact figure depends on structure, material and finishing, and is confirmed with your quote.',
+          'The minimum order (MOQ) is 100 units, so pilot runs are practical. Larger or custom runs are quoted per job.',
         ],
       },
     ],

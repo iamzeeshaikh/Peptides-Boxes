@@ -97,7 +97,7 @@ export const site = {
  */
 export const serviceBenefits = [
   'Custom sizes & inserts',
-  'Low minimum orders',
+  'Minimum order 100 units',
   'Free design support',
   'Fast turnaround',
   'Nationwide shipping',

@@ -1,7 +1,7 @@
 ---
 /**
  * Product-page order box. The price is the category's starting-from unit price,
- * the same figure the Product Offer JSON-LD carries, sold online in packs of 100.
+ * the same figure the Product Offer JSON-LD carries; minimum order (MOQ) 100 units.
  * "Add to order" keeps the line in localStorage (src/scripts/order-box.ts) and
  * opens /checkout/; without JavaScript the form still lands on
  * /checkout/?add=<slug>&qty=<n>. Only "Starting from" is shown here (owner,
@@ -23,8 +23,7 @@ const id = `ob-${slug}`;
 <div class="obox" id="order">
   <p class="obox__from"><strong>Starting from {money(unit)} per unit</strong></p>
   <p class="obox__sub">
-    Plain or printed with your artwork, the same unit price at every quantity. Sold online in packs of
-    {PACK_QTY}. Delivered to business and residential addresses across the United States.
+    Plain or printed with your artwork. Minimum order (MOQ) {PACK_QTY} units. Delivered to business and residential addresses across the United States.
   </p>
   <form
     class="obox__form"
