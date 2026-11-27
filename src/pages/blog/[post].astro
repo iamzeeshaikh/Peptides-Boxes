@@ -40,6 +40,15 @@ const furtherReading = post.data.furtherReading
   })
   .filter((item): item is { slug: string; title: string; summary: string } => item !== null);
 
+// FAQs authored in the article's own front matter win; older articles keep
+// their route-keyed entry in page-faqs.json. Block and schema share one list.
+const postFaqs = post.data.faqs?.length
+  ? post.data.faqs.map((faq) => ({ q: faq.q, a: [faq.a] }))
+  : faqsFor(path);
+const postFaqHeading = post.data.faqs?.length
+  ? (post.data.faqHeading ?? 'Frequently asked questions')
+  : faqHeading(path);
+
 const jsonLd = graph([
   organizationSchema(),
   blogPostingSchema({
@@ -51,7 +60,7 @@ const jsonLd = graph([
     image: new URL(hero.src, site.url).toString(),
   }),
   breadcrumbSchema(crumbs),
-  ...(faqsFor(path).length ? [pageFaqSchema(faqsFor(path))] : []),
+  ...(postFaqs.length ? [pageFaqSchema(postFaqs)] : []),
 ]);
 
 function formatDate(value: string): string {
@@ -156,7 +165,7 @@ function formatDate(value: string): string {
         )
       }
 
-      {faqsFor(path).length > 0 && <FaqList faqs={faqsFor(path)} heading={faqHeading(path)} />}
+      {postFaqs.length > 0 && <FaqList faqs={postFaqs} heading={postFaqHeading} />}
       <RelatedLinks items={post.data.related} heading={`Products this ${post.data.topic.toLowerCase()} guide relates to`} />
     </div>
   </article>
@@ -295,6 +304,22 @@ function formatDate(value: string): string {
   }
   .article__prose :global(li) {
     margin-bottom: 0.55rem;
+  }
+  .article__prose :global(table) {
+    display: block;
+    overflow-x: auto;
+    margin-block: 1.5rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+  .article__prose :global(th) {
+    color: var(--navy-800);
+    background: var(--surface-alt);
+    white-space: nowrap;
+  }
+  .article__prose :global(td) {
+    color: var(--ink-soft);
   }
   .article__prose :global(strong) {
     color: var(--navy-800);

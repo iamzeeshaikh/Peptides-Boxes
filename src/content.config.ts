@@ -36,6 +36,13 @@ const blog = defineCollection({
         }),
       )
       .min(3),
+    /**
+     * The article's own FAQ block. When present it replaces the route-keyed
+     * entry in src/data/page-faqs.json. Answers are plain text and may use
+     * the site's inline syntax (**bold**, [anchor](/path/)).
+     */
+    faqHeading: z.string().optional(),
+    faqs: z.array(z.object({ q: z.string(), a: z.string() })).min(10).optional(),
     /** Other articles worth reading next. */
     furtherReading: z
       .array(z.object({ slug: z.string(), title: z.string() }))
